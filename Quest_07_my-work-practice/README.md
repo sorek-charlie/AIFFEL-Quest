@@ -86,4 +86,4 @@ rules 경로 안내는 모델이 판단해서 여는 **부탁**이고, 하위 �
 
 **제출**
 - [x] GitHub에 Quest_07 폴더만 올림, README 링크가 모두 열리는지 확인 (2026-12-01)
-- [ ] 최종 보고 사이트에 README와 GitHub 링크 제출: https://github.com/sorek-charlie/AIFFEL-Quest/tree/main/Quest_07_my-work-practice
+- [x] 최종 보고 사이트에 README와 GitHub 링크 제출 (2026-12-01 19:05): https://github.com/sorek-charlie/AIFFEL-Quest/tree/main/Quest_07_my-work-practice
