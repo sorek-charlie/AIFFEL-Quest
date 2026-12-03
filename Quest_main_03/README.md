@@ -1,4 +1,4 @@
-# Main Quest 4 — 내 도메인에서 더 잘 대답하는 RAG 챗봇: 판매자 법령 길잡이
+# Main Quest 4 — 내 도메인에서 더 잘 대답하는 RAG 챗봇: 전자상거래 Claim 법령길잡이
 
 > **배포: https://law-note-ask.pages.dev** (로그인 없이 사용 · 링크만으로 접속 · IP당 시간 20회 · 하루 100회)
 > **기획: [PRD.md](PRD.md)**
