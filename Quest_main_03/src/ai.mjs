@@ -237,6 +237,35 @@ export function ollamaGenerate(model = "qwen3.5:4b", base = "http://127.0.0.1:11
   };
 }
 
+/**
+ * OpenAI 호환 서버 생성 (엔진 비교 실험 전용) — 강의 권장 "Colab vLLM + ngrok".
+ * base = ngrok 주소 (예: https://xxxx.ngrok-free.app), model = /v1/models의 id (비우면 첫 모델)
+ */
+export function openaiCompatGenerate(base, model = "") {
+  const root = base.replace(/\/+$/, "").replace(/\/v1$/, "");
+  const headers = { "content-type": "application/json", "ngrok-skip-browser-warning": "1" };
+  let resolved = model;
+  return async function generate(system, user, { maxTokens = 900, temperature = 0.2 } = {}) {
+    if (!resolved) {
+      const m = await fetch(`${root}/v1/models`, { headers }).then((r) => r.json());
+      resolved = m.data?.[0]?.id;
+      if (!resolved) throw new Error("vLLM 모델 목록이 비어 있음");
+    }
+    const res = await fetch(`${root}/v1/chat/completions`, {
+      method: "POST",
+      headers,
+      body: JSON.stringify({ model: resolved, messages: [{ role: "system", content: system }, { role: "user", content: user }], max_tokens: maxTokens, temperature, chat_template_kwargs: { enable_thinking: false } }),
+      signal: AbortSignal.timeout(300000),
+    });
+    if (!res.ok) throw httpError(`vllm ${resolved} ${res.status}: ${(await res.text()).slice(0, 200)}`, res.status);
+    const j = await res.json();
+    const c = j.choices?.[0];
+    const text = String(c?.message?.content || "").replace(/<think>[\s\S]*?<\/think>/g, "").trim();
+    if (!text) throw new Error("빈 응답");
+    return { text, complete: c?.finish_reason === "stop", model: `vllm:${resolved}` };
+  };
+}
+
 // 벡터 저장 형식: Float32 → base64 (Node · Workers 공통)
 export function decodeVectors(b64, count, dim) {
   const bin = atob(b64);

@@ -1,14 +1,14 @@
 // 세팅 비교 실험 (exp9~13): 서버 없이 src/rag.mjs를 직접 불러 같은 14문항을 세팅만 바꿔 돌린다.
 // 질문 확장 결과와 질문 임베딩은 .cache/에 저장해 모든 세팅이 같은 값을 쓴다 → 바꾼 세팅 하나만 차이가 난다.
 // 실행: node scripts/eval-experiments.mjs <세팅,세팅,...> [--tag=이름] [--retrieval-only]
-//   세팅: base(k=10 하이브리드) · k5 · k15 · cos(코사인만) · bm25(BM25만) · meta(메타데이터 필터) · rerank(재순위) · ollama(생성만 로컬 qwen3.5:4b)
+//   세팅: base(k=10 하이브리드) · k5 · k15 · cos(코사인만) · bm25(BM25만) · meta(메타데이터 필터) · rerank(재순위) · ollama(생성만 로컬 qwen3.5:4b) · vllm(생성만 Colab vLLM, --vllm=<ngrok 주소>)
 //   예: node scripts/eval-experiments.mjs cos,bm25,base,meta,rerank --retrieval-only --tag=article
 //       node scripts/eval-experiments.mjs base,k5,k15 --tag=article
 // 결과: results/exp-<tag>-<세팅>.json (+ 검색만이면 results/retrieval-<tag>.json)
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { makeAI, ollamaGenerate } from "../src/ai.mjs";
+import { makeAI, ollamaGenerate, openaiCompatGenerate } from "../src/ai.mjs";
 import { prepare, finalize, chunkIdOf } from "../src/rag.mjs";
 import { expandQuery } from "../src/retrieve.mjs";
 import { makeJudge, scoreRow, summarize } from "./lib/judge-eval.mjs";
@@ -19,6 +19,7 @@ const names = (process.argv[2] || "base").split(",");
 const TAG = process.argv.find((a) => a.startsWith("--tag="))?.split("=")[1] || "run";
 const RETRIEVAL_ONLY = process.argv.includes("--retrieval-only");
 const NO_EXPAND = process.argv.includes("--no-expand"); // 질문 확장(AI 조문 지목)을 끄고 검색 방식만 비교
+const VLLM_URL = process.argv.find((a) => a.startsWith("--vllm="))?.split("=")[1] || process.env.VLLM_URL || ""; // Colab vLLM + ngrok 주소
 const OLLAMA_MODEL = process.argv.find((a) => a.startsWith("--ollama="))?.split("=")[1] || "qwen3.5:4b";
 
 export const VARIANTS = {
@@ -29,6 +30,7 @@ export const VARIANTS = {
   bm25: { label: "BM25만", opts: { cosine: false } },
   meta: { label: "메타데이터 필터", opts: { metaFilter: true } },
   rerank: { label: "재순위(20+10 → LLM → 10)", opts: { rerank: true } },
+  vllm: { label: "생성 엔진 Colab vLLM (ngrok)", opts: {}, gen: "vllm" },
   ollama: { label: `생성 엔진 로컬 Ollama ${OLLAMA_MODEL}`, opts: {}, gen: "ollama" },
 };
 
@@ -63,7 +65,8 @@ const retrievalRows = {};
 for (const name of names) {
   const v = VARIANTS[name];
   if (!v) throw new Error(`알 수 없는 세팅: ${name}`);
-  const gen = v.gen === "ollama" ? ollamaGenerate(OLLAMA_MODEL) : ai.generate;
+  const gen = v.gen === "ollama" ? ollamaGenerate(OLLAMA_MODEL) : v.gen === "vllm" ? openaiCompatGenerate(VLLM_URL) : ai.generate;
+  if (v.gen === "vllm" && !VLLM_URL) throw new Error("--vllm=<ngrok 주소>가 필요합니다");
   const rows = [];
   let need = 0, inPool = 0, inCtx = 0, inTop5 = 0;
   for (const q of testset) {

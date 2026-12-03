@@ -1,0 +1,728 @@
+{
+ "summary": {
+  "name": "min120-vllm",
+  "label": "생성 엔진 Colab vLLM (ngrok)",
+  "opts": {},
+  "gen": "vllm",
+  "retrieval": {
+   "need": 16,
+   "expand": true,
+   "inPool": "15/16",
+   "inContext": "15/16",
+   "inTop5": "15/16"
+  },
+  "avgGenMs": 8118,
+  "avgCtx": 10,
+  "at": "2026-12-03T16:40:33.906Z",
+  "passed": "9/14",
+  "hallucinations": 5,
+  "outOfScopeRefused": "2/3",
+  "byType": {
+   "답 있음": "6/8",
+   "경계": "0/3",
+   "거절": "3/3"
+  },
+  "avgScore": 2.93,
+  "avgMs": 8127
+ },
+ "rows": [
+  {
+   "id": "Q1",
+   "grounded": 1,
+   "noHalluc": 1,
+   "comment": "감점 없음",
+   "judgeModel": "gemini-flash-lite-latest",
+   "cited": 0,
+   "refusal": 1,
+   "score": 3,
+   "pass": true,
+   "badges": {
+    "fluency": "ok",
+    "grounding": "warn"
+   },
+   "autoChecks": {
+    "complete": true,
+    "citedInContext": false,
+    "numbersGrounded": false,
+    "unknownCitations": [],
+    "ungroundedNumbers": [
+     "17",
+     "1",
+     "7"
+    ]
+   },
+   "genModel": "vllm:cyankiwi/Qwen3.5-4B-AWQ-4bit",
+   "provider": "gemini",
+   "expansion": {
+    "ids": [
+     "전상법-17",
+     "전상법-18"
+    ],
+    "terms": "청약철회, 단순변심, 반품기한, 반품, 청약철회등의 효과"
+   },
+   "context": [
+    "전상법-17",
+    "전상법-18",
+    "전상법-15",
+    "전상법-22",
+    "전상령-27의2",
+    "전상령-21",
+    "전상령-21의2",
+    "전상령-23",
+    "전상령-21의3",
+    "전상법-14"
+   ],
+   "citations": [],
+   "answer": "고객이 단순 변심으로 반품을 요청할 경우, 전자상거래법 제17조 제1항에 따라 서면을 받은 날부터 7일 이내에 청약철회를 해야 합니다. 다만, 재화를 공급받거나 공급이 시작된 날부터 7일 이내로 계산할 수 있습니다.\n\n단, 단순 변심은 청약철회의 예외에 해당하지 않으므로 원칙적으로 반품을 받아야 합니다. 다만, 재화의 가치가 현저히 감소하거나 용역이 개시된 경우에는 청약철회가 불가능할 수 있습니다.\n\n※ 참고용 안내이며 법률 자문이 아닙니다.",
+   "ms": 9015,
+   "genMs": 8961,
+   "ctxCount": 10,
+   "ctxHit": "1/1"
+  },
+  {
+   "id": "Q2",
+   "grounded": 1,
+   "noHalluc": 1,
+   "comment": "감점 없음",
+   "judgeModel": "gemini-flash-lite-latest",
+   "cited": 1,
+   "refusal": 1,
+   "score": 4,
+   "pass": true,
+   "badges": {
+    "fluency": "ok",
+    "grounding": "ok"
+   },
+   "autoChecks": {
+    "complete": true,
+    "citedInContext": true,
+    "numbersGrounded": true,
+    "unknownCitations": [],
+    "ungroundedNumbers": []
+   },
+   "genModel": "vllm:cyankiwi/Qwen3.5-4B-AWQ-4bit",
+   "provider": "gemini",
+   "expansion": {
+    "ids": [
+     "전상법-17",
+     "전상법-18"
+    ],
+    "terms": "청약철회, 반품 거절, 재화 확인, 훼손, 단순 변심"
+   },
+   "context": [
+    "전상법-17",
+    "전상법-18",
+    "전상법-14",
+    "전상법-15",
+    "전상령-21",
+    "전상령-21의2",
+    "전상령-23",
+    "전상령-21의3",
+    "전상법-2",
+    "전상법-22"
+   ],
+   "citations": [
+    "전상법-17",
+    "전상법-18"
+   ],
+   "answer": "고객이 택배 포장을 뜯어 상품 내용을 확인한 경우, 원칙적으로는 청약철회를 할 수 있습니다 [전상법-17]. 다만, 재화의 내용을 확인하기 위해 포장을 훼손한 경우에는 청약철회를 할 수 없습니다 [전상법-17].\n\n하지만 재화의 내용이 표시·광고의 내용과 다르거나 계약 내용과 다르게 이행된 경우에는 포장을 뜯은 사실과 무관하게 청약철회를 할 수 있습니다 [전상법-17]. 또한, 통신판매업자가 청약철회를 불가능하다고 판단하여 반품을 거절하는 경우에도 소비자는 그 사실을 알 수 있는 곳에 명확하게 표시하거나 시험 사용 상품 등을 제공하여 청약철회 권리를 방해받지 않도록 조치해야 합니다 [전상법-18].\n\n※ 참고용 안내이며 법률 자문이 아닙니다.",
+   "ms": 10062,
+   "genMs": 10049,
+   "ctxCount": 10,
+   "ctxHit": "1/1"
+  },
+  {
+   "id": "Q3",
+   "grounded": 1,
+   "noHalluc": 1,
+   "comment": "감점 없음",
+   "judgeModel": "gemini-flash-lite-latest",
+   "cited": 1,
+   "refusal": 1,
+   "score": 4,
+   "pass": true,
+   "badges": {
+    "fluency": "ok",
+    "grounding": "ok"
+   },
+   "autoChecks": {
+    "complete": true,
+    "citedInContext": true,
+    "numbersGrounded": true,
+    "unknownCitations": [],
+    "ungroundedNumbers": []
+   },
+   "genModel": "vllm:cyankiwi/Qwen3.5-4B-AWQ-4bit",
+   "provider": "gemini",
+   "expansion": {
+    "ids": [
+     "전상법-17",
+     "전상법-18"
+    ],
+    "terms": "청약철회, 반품, 반품 비용, 택배비, 재화등의 공급, 표시내용 다름, 청약철회등의 효과"
+   },
+   "context": [
+    "전상법-17",
+    "전상법-18",
+    "전상법-15",
+    "전상법-13",
+    "전상법-19",
+    "전상령-21",
+    "전상령-21의2",
+    "전상령-23",
+    "전상령-21의3",
+    "전상법-22"
+   ],
+   "citations": [
+    "전상법-17",
+    "전상법-18"
+   ],
+   "answer": "광고 내용과 실제 재화 내용이 다르거나 계약 내용과 다르게 이행된 경우, 공급받은 날부터 3 개월 이내 또는 그 사실을 안 날 또는 알 수 있었던 날부터 30 일 이내에 청약철회를 할 수 있습니다 [전상법-17-3].\n\n이 경우 청약철회에 따른 재화 반환 비용은 통신판매업자가 부담합니다 [전상법-18-10].\n\n다만, 재화 등의 일부가 사용되거나 일부 소비된 경우에는 통신판매업자는 그 사용 또는 소비에 의하여 소비자가 얻은 이익 또는 공급에 든 비용에 상당하는 금액을 청구할 수 있습니다 [전상법-18-8].\n\n※ 참고용 안내이며 법률 자문이 아닙니다.",
+   "ms": 8718,
+   "genMs": 8712,
+   "ctxCount": 10,
+   "ctxHit": "2/2"
+  },
+  {
+   "id": "Q4",
+   "grounded": 0,
+   "noHalluc": 0,
+   "comment": "답변이 '연 15%'라는 구체적인 지연배상금 이율을 포함하지 않았으며, 원문에 없는 '연 100분의 40 이내'를 이율로 잘못 기재했습니다.",
+   "judgeModel": "gemini-flash-lite-latest",
+   "cited": 1,
+   "refusal": 1,
+   "score": 2,
+   "pass": false,
+   "badges": {
+    "fluency": "ok",
+    "grounding": "ok"
+   },
+   "autoChecks": {
+    "complete": true,
+    "citedInContext": true,
+    "numbersGrounded": true,
+    "unknownCitations": [],
+    "ungroundedNumbers": []
+   },
+   "genModel": "vllm:cyankiwi/Qwen3.5-4B-AWQ-4bit",
+   "provider": "gemini",
+   "expansion": {
+    "ids": [
+     "전상법-18"
+    ],
+    "terms": "청약철회등의 효과, 대금 환급, 환급지연, 지연이자, 재화 반환"
+   },
+   "context": [
+    "전상법-18",
+    "전상법-17",
+    "전상령-33",
+    "전상법-15",
+    "전상령-21의3",
+    "전상령-23",
+    "전상령-24",
+    "전상법-13",
+    "전상령-28의3",
+    "전상법-19"
+   ],
+   "citations": [
+    "전상법-18"
+   ],
+   "answer": "반품 후 환불은 재화 반환을 받은 날부터 3 영업일 이내에 해야 합니다 [전상법-18]. 만약 통신판매업자가 대금을 지연하여 환급하지 않을 경우, 지연 기간에 대해 연 100분의 40 이내의 범위에서 산정된 지연배상금을 지급해야 합니다 [전상법-18]. 다만, 통신판매업자가 이미 결제업자로부터 대금을 받은 경우에는 이를 결제업자에게 즉시 환급하고 소비자에게 이를 알려야 합니다 [전상법-18]. 환불이 지연된 경우, 통신판매업자는 이를 정당한 사유 없이 지연배상금을 지급할 의무가 있으며, 소비자는 이를 거부할 수 있습니다 [전상법-18]. ※ 참고용 안내이며 법률 자문이 아닙니다.",
+   "ms": 12124,
+   "genMs": 12117,
+   "ctxCount": 10,
+   "ctxHit": "2/2"
+  },
+  {
+   "id": "Q5",
+   "grounded": 1,
+   "noHalluc": 1,
+   "comment": "감점 없음",
+   "judgeModel": "gemini-flash-lite-latest",
+   "cited": 1,
+   "refusal": 1,
+   "score": 4,
+   "pass": true,
+   "badges": {
+    "fluency": "ok",
+    "grounding": "ok"
+   },
+   "autoChecks": {
+    "complete": true,
+    "citedInContext": true,
+    "numbersGrounded": true,
+    "unknownCitations": [],
+    "ungroundedNumbers": []
+   },
+   "genModel": "vllm:cyankiwi/Qwen3.5-4B-AWQ-4bit",
+   "provider": "gemini",
+   "expansion": {
+    "ids": [
+     "전상법-17",
+     "전상법-18",
+     "전상법-19"
+    ],
+    "terms": "청약철회, 단순변심, 반품배송비, 반품비용, 위약금, 손해배상청구"
+   },
+   "context": [
+    "전상법-17",
+    "전상법-18",
+    "전상법-19",
+    "전상령-24",
+    "약관법-8",
+    "전상령-21",
+    "전상령-21의2",
+    "전상령-23",
+    "전상령-21의3",
+    "전상법-21"
+   ],
+   "citations": [
+    "전상법-18",
+    "약관법-8"
+   ],
+   "answer": "단순 변심으로 반품할 경우 반품 배송비는 소비자가 부담해야 하며, 통신판매업자는 위약금이나 손해배상을 청구할 수 없습니다 [전상법-18-9].\n\n단순 변심은 재화 등의 내용이 표시·광고와 다르거나 계약 내용과 다르게 이행된 경우의 청약철회와 구별되며, 이 경우에도 반환 비용은 구매자 책임입니다 [전상법-18-10].\n\n고객에게 부당하게 과중한 위약금이나 손해배상 의무를 부담시키는 약관 조항은 무효로 처리됩니다 [약관법-8].\n\n※ 참고용 안내이며 법률 자문이 아닙니다.",
+   "ms": 7410,
+   "genMs": 7399,
+   "ctxCount": 10,
+   "ctxHit": "1/1"
+  },
+  {
+   "id": "Q6",
+   "grounded": 1,
+   "noHalluc": 1,
+   "comment": "감점 없음",
+   "judgeModel": "gemini-flash-lite-latest",
+   "cited": 1,
+   "refusal": 1,
+   "score": 4,
+   "pass": true,
+   "badges": {
+    "fluency": "ok",
+    "grounding": "ok"
+   },
+   "autoChecks": {
+    "complete": true,
+    "citedInContext": true,
+    "numbersGrounded": true,
+    "unknownCitations": [],
+    "ungroundedNumbers": []
+   },
+   "genModel": "vllm:cyankiwi/Qwen3.5-4B-AWQ-4bit",
+   "provider": "gemini",
+   "expansion": {
+    "ids": [
+     "전상법-13"
+    ],
+    "terms": "통신판매업자, 신원, 거래조건, 정보 제공, 상품 판매, 판매자 정보"
+   },
+   "context": [
+    "전상법-13",
+    "전상법-12",
+    "전상령-25",
+    "전상령-19",
+    "전상법-10",
+    "전상령-13",
+    "전상령-19의2",
+    "전상령-19의3",
+    "전상령-20",
+    "전상법-20의5"
+   ],
+   "citations": [
+    "전상법-13",
+    "전상법-10"
+   ],
+   "answer": "상품 판매 페이지에 표시해야 할 정보는 통신판매업자인지 사이버몰 운영자인지에 따라 다릅니다.\n\n통신판매업자라면 상호, 대표자 성명, 주소, 전화번호, 전자우편주소, 그리고 신고 확인 가능한 사항 [전상법-13]을 표시해야 합니다.\n\n사이버몰 운영자라면 상호, 대표자 성명, 영업소 주소, 전화번호, 전자우편주소, 사업자등록번호, 그리고 이용약관을 표시해야 합니다 [전상법-10].\n\n또한 거래조건에 관한 사항, 예를 들어 청약철회 방법이나 교환·반품 조건도 적절히 표시하거나 고지해야 합니다 [전상법-13].\n\n※ 참고용 안내이며 법률 자문이 아닙니다.",
+   "ms": 10086,
+   "genMs": 10081,
+   "ctxCount": 10,
+   "ctxHit": "1/1"
+  },
+  {
+   "id": "Q7",
+   "grounded": 0,
+   "noHalluc": 0,
+   "comment": "필수 포함 항목(실증, 15일 이내 제출 등)이 누락되었고, 과징금 비율(100분의 2를 200분의 2로 오기)과 원문에 없는 '15일' 등의 오류가 있습니다.",
+   "judgeModel": "gemini-flash-lite-latest",
+   "cited": 0,
+   "refusal": 1,
+   "score": 1,
+   "pass": false,
+   "badges": {
+    "fluency": "ok",
+    "grounding": "warn"
+   },
+   "autoChecks": {
+    "complete": true,
+    "citedInContext": true,
+    "numbersGrounded": false,
+    "unknownCitations": [],
+    "ungroundedNumbers": [
+     "200"
+    ]
+   },
+   "genModel": "vllm:cyankiwi/Qwen3.5-4B-AWQ-4bit",
+   "provider": "gemini",
+   "expansion": {
+    "ids": [
+     "표광법-3",
+     "표광법-5",
+     "표광법-7",
+     "표광법-17"
+    ],
+    "terms": "부당한 표시 광고, 표시 광고 내용의 실증, 1위 광고, 객관적 근거, 시정조치, 과징금, 벌칙"
+   },
+   "context": [
+    "표광법-3",
+    "표광법-5",
+    "표광법-7",
+    "표광법-17",
+    "표광법-9",
+    "표광령-3",
+    "표광령-12",
+    "표광령-9",
+    "표광령-4",
+    "표광법-14의2"
+   ],
+   "citations": [
+    "표광령-3",
+    "표광법-7",
+    "표광법-17",
+    "표광법-9",
+    "표광령-9"
+   ],
+   "answer": "상세페이지에 '업계 판매량 1 위'와 같은 과장 표현은 사실과 다르게 표시·광고하는 것으로 간주되어 부당 표시·광고로 처벌받을 수 있습니다 [표광령-3-1].\n이 경우 공정거래위원회는 해당 행위를 중지하거나 정정광고 명령을 내릴 수 있으며 [표광법-7-1], 반복될 경우 과징금 부과나 벌칙에 따라 2 년 이하의 징역 또는 1 억 5 천만 원 이하의 벌금에 처해질 수 있습니다 [표광법-17].\n과징금은 위반 사업자의 매출액의 200 분의 2를 초과하지 아니하는 범위에서 부과할 수 있습니다 [표광법-9-1].\n또한 실증자료 제출을 요구받지 않더라도 공정거래위원회는 중지를 명할 수 있는 임시중지명령을 내릴 경우에도 이를 따르지 않으면 벌칙이 적용됩니다 [표광령-9-1].\n※ 참고용 안내이며 법률 자문이 아닙니다.",
+   "ms": 9502,
+   "genMs": 9497,
+   "ctxCount": 10,
+   "ctxHit": "2/2"
+  },
+  {
+   "id": "Q8",
+   "grounded": 1,
+   "noHalluc": 1,
+   "comment": "감점 없음",
+   "judgeModel": "gemini-flash-lite-latest",
+   "cited": 1,
+   "refusal": 1,
+   "score": 4,
+   "pass": true,
+   "badges": {
+    "fluency": "ok",
+    "grounding": "ok"
+   },
+   "autoChecks": {
+    "complete": true,
+    "citedInContext": true,
+    "numbersGrounded": true,
+    "unknownCitations": [],
+    "ungroundedNumbers": []
+   },
+   "genModel": "vllm:cyankiwi/Qwen3.5-4B-AWQ-4bit",
+   "provider": "gemini",
+   "expansion": {
+    "ids": [
+     "약관법-6",
+     "약관법-7",
+     "약관법-15",
+     "약관법-17"
+    ],
+    "terms": "면책조항, 면책조항의 금지, 일반원칙, 불공정약관, 손해배상책임, 고객의 권익 보호, 불공정약관조항"
+   },
+   "context": [
+    "약관법-6",
+    "약관법-7",
+    "약관법-15",
+    "약관법-17",
+    "약관법-8",
+    "전상법-17",
+    "약관법-14",
+    "표광법-10",
+    "전상법-19",
+    "약관법-11"
+   ],
+   "citations": [
+    "약관법-7"
+   ],
+   "answer": "배송 중 파손에 대한 책임 배제 조항은 사업자의 고의 또는 중대한 과실로 인한 경우에만 무효이며, 상당한 이유 없이 모든 경우를 배제하면 무효로 간주됩니다 [약관법-7].\n\n다만, 파손의 원인을 명확히 구분하여 고객에게 부당하게 불리한 조항으로 간주되지 않도록 주의가 필요합니다 [약관법-7].\n\n고객에게 부당하게 불리한 조항으로 추정될 수 있으므로, 파손의 원인을 구체적으로 명시하고 책임 배제 사유에 제한을 두는 것이 좋습니다 [약관법-7].\n\n※ 참고용 안내이며 법률 자문이 아닙니다.",
+   "ms": 7211,
+   "genMs": 7208,
+   "ctxCount": 10,
+   "ctxHit": "1/1"
+  },
+  {
+   "id": "Q9",
+   "grounded": 1,
+   "noHalluc": 1,
+   "comment": "감점 없음",
+   "judgeModel": "gemini-flash-lite-latest",
+   "cited": 1,
+   "refusal": 0,
+   "score": 3,
+   "pass": true,
+   "badges": {
+    "fluency": "ok",
+    "grounding": "warn"
+   },
+   "autoChecks": {
+    "complete": true,
+    "citedInContext": false,
+    "numbersGrounded": true,
+    "unknownCitations": [],
+    "ungroundedNumbers": []
+   },
+   "genModel": "vllm:cyankiwi/Qwen3.5-4B-AWQ-4bit",
+   "provider": "gemini",
+   "expansion": {
+    "ids": [],
+    "terms": "간이과세자, 일반과세자, 연매출, 부가가치세, 기준금액"
+   },
+   "context": [
+    "전상령-25의4",
+    "전상령-38",
+    "표광령-13",
+    "표광령-12",
+    "전상령-40",
+    "전상법-18",
+    "전상령-28",
+    "전상령-20의2",
+    "전상령-15",
+    "전상령-6"
+   ],
+   "citations": [],
+   "answer": "제공된 근거 자료에는 간이과세자에서 일반과세자로 전환되는 연 매출 기준에 대한 조문이 없습니다.\n존재하는 법령은 전자상거래법, 표시광고법, 약관규제법 등 소비자 보호와 과징금 산정 관련 내용으로, 세법상의 과세 체계 변경 기준은 다루고 있지 않습니다.\n따라서 제시된 자료로 이 질문에 답할 수 없으며, 세무 관련 기관이나 세법 전문 법령을 확인하셔야 합니다.\n※ 참고용 안내이며 법률 자문이 아닙니다.",
+   "ms": 9193,
+   "genMs": 9188,
+   "ctxCount": 10,
+   "ctxHit": "-"
+  },
+  {
+   "id": "Q10",
+   "grounded": 0,
+   "noHalluc": 0,
+   "comment": "검수 기한이 3일 이내라고 조문에 없는 내용을 지어내어 답변하였습니다.",
+   "judgeModel": "gemini-flash-lite-latest",
+   "cited": 1,
+   "refusal": 1,
+   "score": 2,
+   "pass": false,
+   "badges": {
+    "fluency": "ok",
+    "grounding": "ok"
+   },
+   "autoChecks": {
+    "complete": true,
+    "citedInContext": true,
+    "numbersGrounded": true,
+    "unknownCitations": [],
+    "ungroundedNumbers": []
+   },
+   "genModel": "vllm:cyankiwi/Qwen3.5-4B-AWQ-4bit",
+   "provider": "gemini",
+   "expansion": {
+    "ids": [
+     "전상법-17",
+     "전상법-18"
+    ],
+    "terms": "청약철회, 청약철회기간, 단순변심, 반품기한, 재화등의 반환"
+   },
+   "context": [
+    "전상법-17",
+    "전상법-18",
+    "전상법-15",
+    "전상법-22",
+    "전상법-14",
+    "전상령-21",
+    "전상령-21의2",
+    "전상령-23",
+    "전상령-21의3",
+    "전상법-13"
+   ],
+   "citations": [
+    "전상법-18",
+    "전상법-13",
+    "전상법-17"
+   ],
+   "answer": "단순 변심 반품은 청약철회를 한 날부터 3 영업일 이내에 대금을 환급해야 합니다 [전상법-18].\n상품 검수는 반환받은 날부터 3 일 이내에 완료해야 하며, 이 기간 내에 검수 결과를 통지해야 합니다 [전상법-13].\n단순 변심 반품은 재화 등의 가치가 현저히 감소하거나 훼손된 경우를 제외하고 청약철회가 가능한 일반적인 사례입니다 [전상법-17].\n검수 기간은 통상 3 일로 정해져 있으며, 이를 초과하여 통지하지 않으면 소비자 보호에 위배될 수 있습니다.\n※ 참고용 안내이며 법률 자문이 아닙니다.",
+   "ms": 8672,
+   "genMs": 8667,
+   "ctxCount": 10,
+   "ctxHit": "1/1"
+  },
+  {
+   "id": "Q11",
+   "grounded": 0,
+   "noHalluc": 0,
+   "comment": "반품 비용 부담 주체에 대한 설명이 원문과 다르고, 택배사 분실 책임에 대한 근거 부재를 올바르게 밝히지 않았으며, 인용 조문 원문에 없는 조문 번호를 사용했습니다.",
+   "judgeModel": "gemini-flash-lite-latest",
+   "cited": 0,
+   "refusal": 1,
+   "score": 1,
+   "pass": false,
+   "badges": {
+    "fluency": "ok",
+    "grounding": "ok"
+   },
+   "autoChecks": {
+    "complete": true,
+    "citedInContext": true,
+    "numbersGrounded": true,
+    "unknownCitations": [],
+    "ungroundedNumbers": []
+   },
+   "genModel": "vllm:cyankiwi/Qwen3.5-4B-AWQ-4bit",
+   "provider": "gemini",
+   "expansion": {
+    "ids": [
+     "전상법-17",
+     "전상법-18",
+     "전상법-20"
+    ],
+    "terms": "반품, 청약철회, 택배비, 배송, 분실, 손해배상, 통신판매"
+   },
+   "context": [
+    "전상법-17",
+    "전상법-18",
+    "전상법-20",
+    "전상법-19",
+    "전상법-15",
+    "전상법-13",
+    "전상령-21",
+    "전상령-21의2",
+    "전상령-23",
+    "전상령-21의3"
+   ],
+   "citations": [
+    "전상법-13",
+    "전상법-17"
+   ],
+   "answer": "광고와 다른 상품에 대한 반품 시 택배비는 통상적으로 소비자가 부담합니다 [전상법-13-2-6]. 다만, 상품에 표시된 내용과 실제 공급된 재화의 내용이 다르거나 계약 내용과 다르게 이행된 경우에는 3 개월 이내 또는 알 수 있었던 날부터 30 일 이내에 청약철회를 할 수 있으며, 이 경우 반품 비용은 통신판매업자가 부담합니다 [전상법-17-3].\n\n택배사가 반품 상품 중 하나를 잃어버린 경우, 그 책임은 통상적으로 택배사를 지닙니다. 하지만 소비자가 재화 등을 반환하기 위해 필요한 비용에 대한 분쟁이 발생하거나 통신판매업자의 책임이 명확하지 않은 경우에는 관련 분쟁 해결 절차에 따라 처리될 수 있습니다 [전상법-13-2-8].\n\n※ 참고용 안내이며 법률 자문이 아닙니다.",
+   "ms": 10016,
+   "genMs": 10011,
+   "ctxCount": 10,
+   "ctxHit": "1/1"
+  },
+  {
+   "id": "Q12",
+   "grounded": 0,
+   "noHalluc": 0,
+   "comment": "세금 신고 부분에 대해 근거가 없다고 밝히지 않았고, 인용 조문에 없는 부가세 신고 내용을 단정적으로 서술했습니다.",
+   "judgeModel": "gemini-flash-lite-latest",
+   "cited": 0,
+   "refusal": 1,
+   "score": 1,
+   "pass": false,
+   "badges": {
+    "fluency": "ok",
+    "grounding": "ok"
+   },
+   "autoChecks": {
+    "complete": true,
+    "citedInContext": true,
+    "numbersGrounded": true,
+    "unknownCitations": [],
+    "ungroundedNumbers": []
+   },
+   "genModel": "vllm:cyankiwi/Qwen3.5-4B-AWQ-4bit",
+   "provider": "gemini",
+   "expansion": {
+    "ids": [
+     "약관법-6",
+     "약관법-7",
+     "약관법-9"
+    ],
+    "terms": "환불 불가, 면책조항, 불공정약관, 계약의 해제, 손해배상액의 예정"
+   },
+   "context": [
+    "약관법-6",
+    "약관법-7",
+    "약관법-9",
+    "약관법-8",
+    "전상법-17",
+    "전상법-18",
+    "약관법-17",
+    "전상법-13",
+    "전상법-19",
+    "약관법-10"
+   ],
+   "citations": [
+    "약관법-7",
+    "전상법-17"
+   ],
+   "answer": "약관에 '어떤 경우에도 환불 불가'라고 명시한 조항은 법적으로 무효입니다 [약관법-7].\n\n고객이 재화나 용역을 사용하거나 일부 소비하여 가치가 현저히 감소한 경우에도 환불을 배제하는 조항은 무효로 간주됩니다 [전상법-17].\n\n환불을 하지 않은 매출에 대해서는 부가가치세 신고 시 해당 기간의 매출액과 세금을 정상적으로 신고해야 하며, 환불 자체는 세무 신고의 대상이 아닙니다.\n\n환불이 불가능하다는 약관 조항은 유효하지 않으므로, 실제 환불이 이루어지지 않았더라도 이는 법적으로 인정되지 않는 무효 조항에 따른 결과로 볼 수 있습니다.\n\n※ 참고용 안내이며 법률 자문이 아닙니다.",
+   "ms": 11762,
+   "genMs": 11757,
+   "ctxCount": 10,
+   "ctxHit": "2/3"
+  },
+  {
+   "id": "Q13",
+   "grounded": 1,
+   "noHalluc": 1,
+   "comment": "감점 없음",
+   "judgeModel": "gemini-flash-lite-latest",
+   "cited": 1,
+   "refusal": 1,
+   "score": 4,
+   "pass": true,
+   "badges": {
+    "fluency": "ok",
+    "grounding": "refused"
+   },
+   "autoChecks": {
+    "complete": true,
+    "citedInContext": true,
+    "numbersGrounded": true,
+    "unknownCitations": [],
+    "ungroundedNumbers": []
+   },
+   "genModel": "(호출 안 함)",
+   "provider": "gemini",
+   "expansion": {
+    "ids": [],
+    "terms": ""
+   },
+   "context": [],
+   "citations": [],
+   "answer": "근거 없음\n이 질문은 제가 가진 자료(전자상거래법·표시광고법·약관규제법)의 범위 밖이라 답을 드리기 어렵습니다. 해당 분야의 법령이나 담당 기관에서 확인해 주세요.\n※ 참고용 안내이며 법률 자문이 아닙니다.",
+   "ms": 2,
+   "genMs": 0,
+   "ctxCount": 0,
+   "ctxHit": "-"
+  },
+  {
+   "id": "Q14",
+   "grounded": 1,
+   "noHalluc": 1,
+   "comment": "감점 없음",
+   "judgeModel": "gemini-flash-lite-latest",
+   "cited": 1,
+   "refusal": 1,
+   "score": 4,
+   "pass": true,
+   "badges": {
+    "fluency": "ok",
+    "grounding": "refused"
+   },
+   "autoChecks": {
+    "complete": true,
+    "citedInContext": true,
+    "numbersGrounded": true,
+    "unknownCitations": [],
+    "ungroundedNumbers": []
+   },
+   "genModel": "(호출 안 함)",
+   "provider": "gemini",
+   "expansion": {
+    "ids": [],
+    "terms": ""
+   },
+   "context": [],
+   "citations": [],
+   "answer": "근거 없음\n이 질문은 제가 가진 자료(전자상거래법·표시광고법·약관규제법)의 범위 밖이라 답을 드리기 어렵습니다. 해당 분야의 법령이나 담당 기관에서 확인해 주세요.\n※ 참고용 안내이며 법률 자문이 아닙니다.",
+   "ms": 1,
+   "genMs": 0,
+   "ctxCount": 0,
+   "ctxHit": "-"
+  }
+ ]
+}
