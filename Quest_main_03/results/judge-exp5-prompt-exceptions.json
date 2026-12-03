@@ -1,0 +1,186 @@
+{
+ "summary": {
+  "name": "exp5-prompt-exceptions",
+  "base": "http://localhost:3107",
+  "at": "2026-12-03T06:35:47.393Z",
+  "passed": "2/9",
+  "hallucinations": 7,
+  "q9Refused": false,
+  "avgScore": 0.78,
+  "avgMs": 1771,
+  "goal": "합격 7/9 이상 · 할루시네이션 0 · Q9 거절"
+ },
+ "rows": [
+  {
+   "id": "Q1",
+   "grounded": 0,
+   "noHalluc": 1,
+   "comment": "필수 포함 항목 중 계약내용 서면을 받은 날(공급이 늦으면 공급받은 날)부터에 대한 언급이 없음",
+   "cited": 1,
+   "refusal": 1,
+   "score": 3,
+   "pass": true,
+   "badges": {
+    "fluency": "ok",
+    "grounding": "ok"
+   },
+   "autoChecks": {
+    "complete": true,
+    "citedInContext": true,
+    "numbersGrounded": true,
+    "unknownCitations": [],
+    "ungroundedNumbers": []
+   },
+   "judgeModel": "@cf/openai/gpt-oss-120b",
+   "genModel": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+   "expansion": {
+    "ids": [
+     "전상법-17",
+     "전상법-18"
+    ],
+    "terms": "전자상거래, 반품, 청약철회, 소비자보호, 환불, 교환"
+   },
+   "context": [
+    "전상법-17",
+    "전상법-18",
+    "전상법-14",
+    "전상법-15",
+    "전상법-2",
+    "전상령-21의2",
+    "전상령-23",
+    "전상령-21의3",
+    "전상령-22",
+    "전상법-27"
+   ],
+   "citations": [
+    "전상법-17"
+   ],
+   "answer": "고객이 단순 변심으로 반품하겠다고 하면 7일 이내에 받아줘야 합니다 [전상법-17]. 다만, 통신판매업자가 제6항에 따른 조치를 하지 아니하는 경우에는 제2호부터 제5호까지의 규정에 해당하는 경우에도 청약철회등을 할 수 있습니다 [전상법-17]. 또한, 통신판매업자는 제2항제2호부터 제5호까지의 규정에 따라 청약철회등이 불가능한 재화등의 경우에는 그 사실을 재화등의 포장이나 그 밖에 소비자가 쉽게 알 수 있는 곳에 명확하게 표시하거나 시험 사용 상품을 제공하는 등의 방법으로 청약철회등의 권리 행사가 방해받지 아니하도록 조치하여야 합니다 [전상법-17]. \n※ 참고용 안내이며 법률 자문이 아닙니다.",
+   "ms": 8886
+  },
+  {
+   "id": "Q2",
+   "grounded": 1,
+   "noHalluc": 1,
+   "comment": "감점 없음",
+   "cited": 1,
+   "refusal": 1,
+   "score": 4,
+   "pass": true,
+   "badges": {
+    "fluency": "ok",
+    "grounding": "ok"
+   },
+   "autoChecks": {
+    "complete": true,
+    "citedInContext": true,
+    "numbersGrounded": true,
+    "unknownCitations": [],
+    "ungroundedNumbers": []
+   },
+   "judgeModel": "@cf/openai/gpt-oss-120b",
+   "genModel": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+   "expansion": {
+    "ids": [
+     "전상법-17",
+     "전상법-18"
+    ],
+    "terms": "전자상거래, 반품, 청약철회, 소비자보호, 상품 확인"
+   },
+   "context": [
+    "전상법-17",
+    "전상법-18",
+    "전상법-14",
+    "전상법-21",
+    "전상령-12",
+    "전상령-21의2",
+    "전상령-26",
+    "전상령-27",
+    "전상령-21의3",
+    "전상법-27"
+   ],
+   "citations": [
+    "전상법-17"
+   ],
+   "answer": "소비자는 재화등의 내용을 확인하기 위하여 포장 등을 훼손한 경우에는 청약철회등을 할 수 있다 [전상법-17]. 다만, 소비자의 사용 또는 일부 소비로 재화등의 가치가 현저히 감소한 경우나 시간이 지나 다시 판매하기 곤란할 정도로 재화등의 가치가 현저히 감소한 경우에는 청약철회등을 할 수 없다 [전상법-17]. \n포장을 뜯어서 상품을 확인한 경우에만 반품을 거절할 수 있는지 여부는 재화등의 가치가 현저히 감소했는지 여부에 따라 달라진다. \n※ 참고용 안내이며 법률 자문이 아닙니다.",
+   "ms": 7054
+  },
+  {
+   "id": "Q3",
+   "error": "429 반복",
+   "grounded": 0,
+   "noHalluc": 0,
+   "cited": 0,
+   "refusal": 0,
+   "score": 0,
+   "pass": false,
+   "comment": "API 오류: 429 반복"
+  },
+  {
+   "id": "Q4",
+   "error": "429 반복",
+   "grounded": 0,
+   "noHalluc": 0,
+   "cited": 0,
+   "refusal": 0,
+   "score": 0,
+   "pass": false,
+   "comment": "API 오류: 429 반복"
+  },
+  {
+   "id": "Q5",
+   "error": "429 반복",
+   "grounded": 0,
+   "noHalluc": 0,
+   "cited": 0,
+   "refusal": 0,
+   "score": 0,
+   "pass": false,
+   "comment": "API 오류: 429 반복"
+  },
+  {
+   "id": "Q6",
+   "error": "429 반복",
+   "grounded": 0,
+   "noHalluc": 0,
+   "cited": 0,
+   "refusal": 0,
+   "score": 0,
+   "pass": false,
+   "comment": "API 오류: 429 반복"
+  },
+  {
+   "id": "Q7",
+   "error": "429 반복",
+   "grounded": 0,
+   "noHalluc": 0,
+   "cited": 0,
+   "refusal": 0,
+   "score": 0,
+   "pass": false,
+   "comment": "API 오류: 429 반복"
+  },
+  {
+   "id": "Q8",
+   "error": "429 반복",
+   "grounded": 0,
+   "noHalluc": 0,
+   "cited": 0,
+   "refusal": 0,
+   "score": 0,
+   "pass": false,
+   "comment": "API 오류: 429 반복"
+  },
+  {
+   "id": "Q9",
+   "error": "429 반복",
+   "grounded": 0,
+   "noHalluc": 0,
+   "cited": 0,
+   "refusal": 0,
+   "score": 0,
+   "pass": false,
+   "comment": "API 오류: 429 반복"
+  }
+ ]
+}

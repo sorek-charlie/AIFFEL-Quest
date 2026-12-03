@@ -1,0 +1,6 @@
+{
+  "name": "law-note-ai-proxy-local",
+  "main": "worker.mjs",
+  "compatibility_date": "2025-11-01",
+  "ai": { "binding": "AI" }
+}

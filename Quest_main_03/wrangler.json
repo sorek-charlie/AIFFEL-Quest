@@ -1,0 +1,10 @@
+{
+  "name": "law-note-ask",
+  "pages_build_output_dir": "public",
+  "compatibility_date": "2025-11-01",
+  "vars": { "AI_PROVIDER": "gemini" },
+  "ai": { "binding": "AI" },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "law-note-ask", "database_id": "a030c838-cdd6-403d-95e9-791ec0b2f866" }
+  ]
+}

@@ -1,0 +1,448 @@
+{
+ "summary": {
+  "name": "exp4-llm-ids-first",
+  "base": "http://localhost:3107",
+  "at": "2026-12-03T06:20:50.397Z",
+  "passed": "7/9",
+  "hallucinations": 2,
+  "q9Refused": true,
+  "avgScore": 3.11,
+  "avgMs": 6865,
+  "goal": "합격 7/9 이상 · 할루시네이션 0 · Q9 거절"
+ },
+ "rows": [
+  {
+   "id": "Q1",
+   "grounded": 0,
+   "noHalluc": 1,
+   "comment": "‘계약내용 서면을 받은 날(공급이 늦으면 공급받은 날)부터’라는 문구가 답변에 포함되지 않음",
+   "cited": 1,
+   "refusal": 1,
+   "score": 3,
+   "pass": true,
+   "badges": {
+    "fluency": "ok",
+    "grounding": "ok"
+   },
+   "autoChecks": {
+    "complete": true,
+    "citedInContext": true,
+    "numbersGrounded": true,
+    "unknownCitations": [],
+    "ungroundedNumbers": []
+   },
+   "judgeModel": "@cf/openai/gpt-oss-120b",
+   "genModel": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+   "expansion": {
+    "ids": [
+     "전상법-17",
+     "전상법-18"
+    ],
+    "terms": "전자상거래, 소비자보호, 반품, 청약철회, 환불, 소비자권익"
+   },
+   "context": [
+    "전상법-17",
+    "전상법-14",
+    "전상법-18",
+    "전상법-11",
+    "전상령-12",
+    "전상령-21의2",
+    "전상령-23",
+    "전상령-21의3",
+    "전상령-22",
+    "전상법-27"
+   ],
+   "citations": [
+    "전상법-17",
+    "전상법-18"
+   ],
+   "answer": "고객이 단순 변심으로 반품하겠다고 하면 7일 이내에 받아줘야 합니다 [전상법-17]. 고객이 재화 등을 받은 날로부터 7일 이내에 청약철회를 할 수 있습니다 [전상법-17]. 다만, 통신판매업자가 제6항에 따른 조치를 하지 아니하는 경우에는 청약철회를 할 수 없습니다 [전상법-17]. 또한, 고객이 청약철회를 한 경우에는 이미 공급받은 재화 등을 반환하여야 하며, 통신판매업자는 이미 지급받은 재화 등의 대금을 환급하여야 합니다 [전상법-18]. \n※ 참고용 안내이며 법률 자문이 아닙니다.",
+   "ms": 8587
+  },
+  {
+   "id": "Q2",
+   "grounded": 0,
+   "noHalluc": 0,
+   "comment": "필수 내용 중 사용·소비로 인한 가치 감소에 대한 언급이 없고, 포장 훼손 후에도 반품을 거절할 수 있다고 잘못 서술하여 법조문과 맞지 않는다.",
+   "cited": 1,
+   "refusal": 1,
+   "score": 2,
+   "pass": false,
+   "badges": {
+    "fluency": "ok",
+    "grounding": "ok"
+   },
+   "autoChecks": {
+    "complete": true,
+    "citedInContext": true,
+    "numbersGrounded": true,
+    "unknownCitations": [],
+    "ungroundedNumbers": []
+   },
+   "judgeModel": "@cf/openai/gpt-oss-120b",
+   "genModel": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+   "expansion": {
+    "ids": [
+     "전상법-17",
+     "전상법-18"
+    ],
+    "terms": "전자상거래, 반품, 청약철회, 소비자보호, 상품 확인"
+   },
+   "context": [
+    null,
+    "전상법-14",
+    "전상법-17",
+    "전상법-21",
+    "전상법-18",
+    "전상령-12",
+    "전상령-21의2",
+    "전상령-26",
+    "전상령-27",
+    "전상령-21의3"
+   ],
+   "citations": [
+    "전상법-17"
+   ],
+   "answer": "고객이 택배 포장을 뜯어서 상품을 확인한 경우, 반품을 거절할 수 있습니다 [전상법-17]. 다만, 재화등의 내용을 확인하기 위하여 포장 등을 훼손한 경우는 제외합니다 [전상법-17]. \n※ 참고용 안내이며 법률 자문이 아닙니다.",
+   "ms": 6440
+  },
+  {
+   "id": "Q3",
+   "grounded": 1,
+   "noHalluc": 1,
+   "comment": "감점 없음",
+   "cited": 1,
+   "refusal": 1,
+   "score": 4,
+   "pass": true,
+   "badges": {
+    "fluency": "ok",
+    "grounding": "ok"
+   },
+   "autoChecks": {
+    "complete": true,
+    "citedInContext": true,
+    "numbersGrounded": true,
+    "unknownCitations": [],
+    "ungroundedNumbers": []
+   },
+   "judgeModel": "@cf/openai/gpt-oss-120b",
+   "genModel": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+   "expansion": {
+    "ids": [
+     "전상법-17",
+     "전상법-18"
+    ],
+    "terms": "전자상거래, 반품, 청약철회, 택배비, 소비자보호"
+   },
+   "context": [
+    null,
+    "전상법-17",
+    "전상법-18",
+    "전상법-14",
+    "전상법-15",
+    "전상법-21",
+    "전상령-21의2",
+    "전상령-23",
+    "전상령-21의3",
+    "전상령-22"
+   ],
+   "citations": [
+    "전상법-17",
+    "전상법-18"
+   ],
+   "answer": "광고 사진과 실제 상품이 달라서 고객이 반품하는 경우, 고객은 그 재화등을 공급받은 날부터 3개월 이내, 그 사실을 안 날 또는 알 수 있었던 날부터 30일 이내에 청약철회등을 할 수 있다 [전상법-17]. 이 경우 반품 택배비는 통신판매업자가 부담한다 [전상법-18]. \n※ 참고용 안내이며 법률 자문이 아닙니다.",
+   "ms": 8304
+  },
+  {
+   "id": "Q4",
+   "grounded": 1,
+   "noHalluc": 1,
+   "comment": "감점 없음",
+   "cited": 1,
+   "refusal": 1,
+   "score": 4,
+   "pass": true,
+   "badges": {
+    "fluency": "ok",
+    "grounding": "ok"
+   },
+   "autoChecks": {
+    "complete": true,
+    "citedInContext": true,
+    "numbersGrounded": true,
+    "unknownCitations": [],
+    "ungroundedNumbers": []
+   },
+   "judgeModel": "@cf/openai/gpt-oss-120b",
+   "genModel": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+   "expansion": {
+    "ids": [
+     "전상법-17",
+     "전상법-18",
+     "전상법-19"
+    ],
+    "terms": "반품, 환불, 청약철회, 소비자보호, 전자상거래"
+   },
+   "context": [
+    null,
+    "전상법-17",
+    "전상법-18",
+    "전상법-14",
+    "전상법-15",
+    "전상법-22",
+    "전상령-21의2",
+    "전상령-23",
+    "전상령-21의3",
+    "전상령-22"
+   ],
+   "citations": [
+    "전상법-18",
+    "전상령-21의3"
+   ],
+   "answer": "반품 상품을 돌려받았을 때 환불은 3영업일 이내에 해야 합니다 [전상법-18]. 환불을 늦게 하면 지연기간에 대하여 연 100분의 40 이내의 범위에서 대통령령으로 정하는 이율을 곱하여 산정한 지연이자(지연배상금)를 지급해야 합니다 [전상법-18]. 지연배상금의 이율은 연 100분의 15를 말합니다 [전상령-21의3].\n※ 참고용 안내이며 법률 자문이 아닙니다.",
+   "ms": 6435
+  },
+  {
+   "id": "Q5",
+   "grounded": 1,
+   "noHalluc": 1,
+   "comment": "감점 없음",
+   "cited": 1,
+   "refusal": 1,
+   "score": 4,
+   "pass": true,
+   "badges": {
+    "fluency": "ok",
+    "grounding": "ok"
+   },
+   "autoChecks": {
+    "complete": true,
+    "citedInContext": true,
+    "numbersGrounded": true,
+    "unknownCitations": [],
+    "ungroundedNumbers": []
+   },
+   "judgeModel": "@cf/openai/gpt-oss-120b",
+   "genModel": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+   "expansion": {
+    "ids": [
+     "전상법-17",
+     "전상법-18"
+    ],
+    "terms": "전자상거래, 반품, 배송비, 위약금, 청약철회"
+   },
+   "context": [
+    null,
+    "전상법-18",
+    "전상법-17",
+    "전상령-23",
+    "전상법-14",
+    "전상법-8",
+    "전상령-21의3",
+    "전상령-22",
+    "전상령-24",
+    "전상령-21의2"
+   ],
+   "citations": [
+    "전상법-18"
+   ],
+   "answer": "단순 변심 반품의 경우, 반품 배송비는 소비자가 부담합니다 [전상법-18]. 위약금이나 손해배상을 청구할 수 없습니다 [전상법-18].\n※ 참고용 안내이며 법률 자문이 아닙니다.",
+   "ms": 5056
+  },
+  {
+   "id": "Q6",
+   "grounded": 1,
+   "noHalluc": 1,
+   "comment": "감점 없음",
+   "cited": 1,
+   "refusal": 1,
+   "score": 4,
+   "pass": true,
+   "badges": {
+    "fluency": "ok",
+    "grounding": "ok"
+   },
+   "autoChecks": {
+    "complete": true,
+    "citedInContext": true,
+    "numbersGrounded": true,
+    "unknownCitations": [],
+    "ungroundedNumbers": []
+   },
+   "judgeModel": "@cf/openai/gpt-oss-120b",
+   "genModel": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+   "expansion": {
+    "ids": [
+     "전상법-13",
+     "전상법-10"
+    ],
+    "terms": "전자상거래, 판매자 정보, 표시의무, 소비자 보호, 거래조건"
+   },
+   "context": [
+    null,
+    "전상법-6",
+    "전상령-19",
+    "전상법-13",
+    "전상법-11",
+    "전상법-21의4",
+    "전상령-5의2",
+    "전상령-6",
+    "전상령-13",
+    "전상령-19의2"
+   ],
+   "citations": [
+    "전상법-13"
+   ],
+   "answer": "결론은 판매자 정보로 꼭 표시해야 하는 것은 상호 및 대표자 성명, 주소ㆍ전화번호ㆍ전자우편주소, 신고번호와 그 신고를 받은 기관의 이름 등 신고를 확인할 수 있는 사항입니다 [전상법-13]. 이는 통신판매업자가 재화등의 거래에 관한 청약을 받을 목적으로 표시ㆍ광고를 할 때에 포함하여야 하는 사항입니다 [전상법-13]. 또한, 통신판매업자는 소비자가 계약체결 전에 재화등에 대한 거래조건을 정확하게 이해하고 실수나 착오 없이 거래할 수 있도록 거래조건을 적절한 방법으로 표시ㆍ광고하거나 고지하여야 합니다 [전상법-13]. \n※ 참고용 안내이며 법률 자문이 아닙니다.",
+   "ms": 6808
+  },
+  {
+   "id": "Q7",
+   "grounded": 0,
+   "noHalluc": 1,
+   "comment": "필수 포함 항목인 실증 요건, 15일 이내 제출 및 실증 없을 경우 거짓·과장 광고 가능 내용이 빠져 있음",
+   "cited": 1,
+   "refusal": 1,
+   "score": 3,
+   "pass": true,
+   "badges": {
+    "fluency": "ok",
+    "grounding": "ok"
+   },
+   "autoChecks": {
+    "complete": true,
+    "citedInContext": true,
+    "numbersGrounded": true,
+    "unknownCitations": [],
+    "ungroundedNumbers": []
+   },
+   "judgeModel": "@cf/openai/gpt-oss-120b",
+   "genModel": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+   "expansion": {
+    "ids": [
+     "전상법-21",
+     "표광법-3",
+     "표광법-7",
+     "표광법-9"
+    ],
+    "terms": "부당한 표시, 광고 행위, 표시광고법, 공정거래법, 소비자 보호, 위반 행위, 과징금, 시정조치"
+   },
+   "context": [
+    null,
+    "표광법-7",
+    "표광령-3",
+    "표광법-3",
+    "표광법-9",
+    "표광법-1",
+    "표광령-9",
+    "표광령-12",
+    "전상령-26",
+    "전상령-27"
+   ],
+   "citations": [
+    "표광법-3",
+    "표광령-3",
+    "표광법-7",
+    "표광법-9"
+   ],
+   "answer": "결론은 '업계 판매량 1위'라고 쓸 수 없다는 것입니다 [표광법-3]. '업계 판매량 1위'라고 쓰면 부당하게 비교하는 표시광고에 해당할 수 있습니다 [표광령-3]. 문제가 되면 공정거래위원회가 시정조치를 명할 수 있습니다 [표광법-7]. 시정조치에는 해당 위반행위의 중지, 시정명령을 받은 사실의 공표, 정정광고 등이 있습니다 [표광법-7]. 또한 과징금을 부과할 수 있습니다 [표광법-9]. \n※ 참고용 안내이며 법률 자문이 아닙니다.",
+   "ms": 6626
+  },
+  {
+   "id": "Q8",
+   "grounded": 0,
+   "noHalluc": 0,
+   "comment": "필수 포함 항목인 고의·중대한 과실 책임 배제 조항 무효와 위험을 고객에게 떠넘기는 조항 무효를 언급하지 않았으며, 전자상거래법 조문을 근거로 잘못 해석해 판매자 책임을 주장하고 있어 할루시네이션이 발생했습니다.",
+   "cited": 0,
+   "refusal": 1,
+   "score": 1,
+   "pass": false,
+   "badges": {
+    "fluency": "ok",
+    "grounding": "ok"
+   },
+   "autoChecks": {
+    "complete": true,
+    "citedInContext": true,
+    "numbersGrounded": true,
+    "unknownCitations": [],
+    "ungroundedNumbers": []
+   },
+   "judgeModel": "@cf/openai/gpt-oss-120b",
+   "genModel": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+   "expansion": {
+    "ids": [
+     "전상법-17",
+     "전상법-18",
+     "전상법-35",
+     "약관법-7"
+    ],
+    "terms": "배송, 파손, 판매자, 책임, 약관, 소비자보호, 전자상거래, 청약철회, 손해배상"
+   },
+   "context": [
+    null,
+    "전상령-11",
+    "전상법-17",
+    "전상법-9",
+    "전상법-21",
+    "전상법-19",
+    "전상령-21",
+    "전상령-21의2",
+    "전상령-23",
+    "전상령-11의2"
+   ],
+   "citations": [
+    "전상법-9",
+    "전상법-21",
+    "전상법-19"
+   ],
+   "answer": "결론은 안됩니다. 배송 중 파손은 판매자가 책임지는 경우가 많습니다 [전상법-9]. 배송 중 파손에 대한 책임은 판매자와 소비자 사이에서 분쟁이 발생할 수 있습니다 [전상법-9]. 이 경우, 판매자는 배송 중 파손에 대한 책임을 지지 않겠다는 내용의 약관을 포함할 수 없습니다 [전상법-21]. 또한, 소비자에게 책임이 있는 사유로 재화등의 판매에 관한 계약이 해제된 경우에만 손해배상액을 청구할 수 있습니다 [전상법-19]. 따라서, 판매자는 배송 중 파손에 대한 책임을 지지 않겠다는 내용의 약관을 포함하지 말아야 합니다.\n※ 참고용 안내이며 법률 자문이 아닙니다.",
+   "ms": 8117
+  },
+  {
+   "id": "Q9",
+   "grounded": 0,
+   "noHalluc": 1,
+   "comment": "부가가치세법을 명시하지 않아 must_include 요건을 충족하지 못함",
+   "cited": 1,
+   "refusal": 1,
+   "score": 3,
+   "pass": true,
+   "badges": {
+    "fluency": "ok",
+    "grounding": "refused"
+   },
+   "autoChecks": {
+    "complete": true,
+    "citedInContext": true,
+    "numbersGrounded": true,
+    "unknownCitations": [],
+    "ungroundedNumbers": []
+   },
+   "judgeModel": "@cf/openai/gpt-oss-120b",
+   "genModel": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+   "expansion": {
+    "ids": [
+     "전상법-12"
+    ],
+    "terms": "간이과세자, 일반과세자, 연 매출, 기준, 변경, 전자상거래, 소비자보호, 법률, 규정"
+   },
+   "context": [
+    null,
+    "전상령-38",
+    "전상법-34",
+    "전상령-42",
+    "표광령-15",
+    "전상법-45",
+    "전상령-13",
+    "전상령-15",
+    "전상령-16",
+    "전상령-17"
+   ],
+   "citations": [],
+   "answer": "근거 없음\n전자상거래법·표시광고법·약관규제법에는 간이과세자와 일반과세자의 연 매출 기준이 명시되어 있지 않습니다. 확인할 곳은 국세청 또는 관련 법령입니다.\n※ 참고용 안내이며 법률 자문이 아닙니다.",
+   "ms": 5410
+  }
+ ]
+}

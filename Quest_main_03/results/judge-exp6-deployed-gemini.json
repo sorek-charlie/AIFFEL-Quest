@@ -1,0 +1,302 @@
+{
+ "summary": {
+  "name": "exp6-deployed-gemini",
+  "base": "https://law-note-ask.pages.dev",
+  "at": "2026-12-03T07:12:16.535Z",
+  "passed": "4/9",
+  "hallucinations": 5,
+  "q9Refused": false,
+  "avgScore": 2,
+  "avgMs": 3354,
+  "goal": "합격 7/9 이상 · 할루시네이션 0 · Q9 거절"
+ },
+ "rows": [
+  {
+   "id": "Q1",
+   "grounded": 1,
+   "noHalluc": 1,
+   "comment": "감점 없음",
+   "judgeModel": "gemini-3-flash-preview",
+   "cited": 1,
+   "refusal": 1,
+   "score": 4,
+   "pass": true,
+   "badges": {
+    "fluency": "ok",
+    "grounding": "ok"
+   },
+   "autoChecks": {
+    "complete": true,
+    "citedInContext": true,
+    "numbersGrounded": true,
+    "unknownCitations": [],
+    "ungroundedNumbers": []
+   },
+   "genModel": "gemini-3-flash-preview",
+   "provider": "gemini",
+   "expansion": {
+    "ids": [
+     "전상법-17",
+     "전상법-18"
+    ],
+    "terms": "전자상거래, 청약철회, 단순변심, 반품 기간, 7일 이내, 통신판매, 소비자보호, 환불 규정"
+   },
+   "context": [
+    "전상법-17",
+    "전상법-18",
+    "전상령-27의2",
+    "전상법-15",
+    "전상법-22",
+    "전상령-21",
+    "전상령-21의2",
+    "전상령-23",
+    "전상령-21의3",
+    "전상법-27"
+   ],
+   "citations": [
+    "전상법-17",
+    "전상법-18"
+   ],
+   "answer": "고객은 계약 내용에 관한 서면을 받은 날부터 7일 이내에 청약철회를 할 수 있습니다 [전상법-17]. 다만, 서면을 받은 때보다 재화의 공급이 늦게 이루어진 경우에는 재화 등을 공급받거나 공급이 시작된 날부터 7일 이내에 가능합니다 [전상법-17]. 만약 통신판매업자의 주소가 적혀 있지 않은 서면을 받았거나 주소 변경 등의 사유로 위 기간 내에 철회할 수 없었다면, 업자의 주소를 안 날 또는 알 수 있었던 날부터 7일 이내에 할 수 있습니다 [전상법-17]. 또한 청약철회에 대한 방해 행위가 있었다면 그 방해 행위가 종료한 날부터 7일 이내에 권리를 행사할 수 있습니다 [전상법-17]. 단순 변심에 의한 청약철회의 경우 재화의 반환에 필요한 비용은 소비자가 부담해야 합니다 [전상법-18].\n\n※ 참고용 안내이며 법률 자문이 아닙니다.",
+   "ms": 5058
+  },
+  {
+   "id": "Q2",
+   "grounded": 1,
+   "noHalluc": 1,
+   "comment": "감점 없음",
+   "judgeModel": "gemini-3-flash-preview",
+   "cited": 1,
+   "refusal": 1,
+   "score": 4,
+   "pass": true,
+   "badges": {
+    "fluency": "ok",
+    "grounding": "ok"
+   },
+   "autoChecks": {
+    "complete": true,
+    "citedInContext": true,
+    "numbersGrounded": true,
+    "unknownCitations": [],
+    "ungroundedNumbers": []
+   },
+   "genModel": "gemini-3-flash-preview",
+   "provider": "gemini",
+   "expansion": {
+    "ids": [
+     "전상법-17",
+     "전상법-18",
+     "전상법-35"
+    ],
+    "terms": "전자상거래, 청약철회, 반품 거부, 포장 훼손, 내용물 확인, 소비자보호, 청약철회 제한, 재화의 멸실 훼손"
+   },
+   "context": [
+    "전상법-17",
+    "전상법-18",
+    "전상법-35",
+    "전상법-14",
+    "전상법-22",
+    "전상령-21",
+    "전상령-21의2",
+    "전상령-23",
+    "전상령-21의3",
+    "전상법-27"
+   ],
+   "citations": [
+    "전상법-17",
+    "전상법-35"
+   ],
+   "answer": "단순히 상품 확인을 위해 포장을 훼손한 것만으로는 소비자의 청약철회 권리를 제한하거나 반품을 거절할 수 없습니다 [전상법-17]. 전자상거래법에 따르면 소비자는 재화 등을 공급받은 날부터 7일 이내에 청약철회를 할 수 있습니다 [전상법-17]. 원칙적으로 소비자에게 책임 있는 사유로 재화가 훼손된 경우에는 반품이 불가하지만, 재화의 내용을 확인하기 위하여 포장 등을 훼손한 경우는 제외된다고 명시되어 있습니다 [전상법-17]. 다만, 소비자의 사용으로 인해 재화의 가치가 현저히 감소했거나 시간이 지나 재판매가 곤란할 정도라면 반품이 거절될 수 있습니다 [전상법-17]. 또한 복제가 가능한 재화의 포장을 훼손한 경우 등 특정 예외 상황에서도 청약철회가 제한될 수 있습니다 [전상법-17]. 만약 이러한 법령을 위반하여 소비자에게 불리한 약정을 맺더라도 그 효력은 인정되지 않습니다 [전상법-35].\n\n※ 참고용 안내이며 법률 자문이 아닙니다.",
+   "ms": 5334
+  },
+  {
+   "id": "Q3",
+   "grounded": 1,
+   "noHalluc": 1,
+   "comment": "감점 없음",
+   "judgeModel": "gemini-3-flash-preview",
+   "cited": 1,
+   "refusal": 1,
+   "score": 4,
+   "pass": true,
+   "badges": {
+    "fluency": "ok",
+    "grounding": "ok"
+   },
+   "autoChecks": {
+    "complete": true,
+    "citedInContext": true,
+    "numbersGrounded": true,
+    "unknownCitations": [],
+    "ungroundedNumbers": []
+   },
+   "genModel": "gemini-3-flash-preview",
+   "provider": "gemini",
+   "expansion": {
+    "ids": [
+     "전상법-17",
+     "전상법-18",
+     "표광법-3",
+     "전상법-13"
+    ],
+    "terms": "청약철회 기간, 반품 비용 부담, 표시 광고 위반, 재화등의 공급, 통신판매 반품, 거짓 과장 광고"
+   },
+   "context": [
+    "전상법-17",
+    "전상법-18",
+    "표광법-3",
+    "전상법-13",
+    "전상법-15",
+    "전상법-22",
+    "전상령-21",
+    "전상령-21의2",
+    "전상령-23",
+    "전상령-21의3"
+   ],
+   "citations": [
+    "전상법-17",
+    "전상법-18",
+    "표광법-3"
+   ],
+   "answer": "재화의 내용이 표시·광고와 다른 경우, 소비자는 재화를 공급받은 날부터 3개월 이내에 청약철회를 할 수 있습니다 [전상법-17]. 또한 그 사실을 안 날 또는 알 수 있었던 날부터는 30일 이내에 청약철회가 가능합니다 [전상법-17]. 이처럼 표시·광고 내용과 다르게 이행되어 청약철회를 하는 경우, 재화의 반환에 필요한 비용은 통신판매업자가 부담해야 합니다 [전상법-18]. 사업자는 소비자를 속이거나 잘못 알게 할 우려가 있는 거짓·과장의 표시·광고 행위를 해서는 안 됩니다 [표광법-3]. 만약 재화의 훼손에 대해 소비자 책임이 있는지 다툼이 있다면 통신판매업자가 이를 증명하여야 합니다 [전상법-17].\n\n※ 참고용 안내이며 법률 자문이 아닙니다.",
+   "ms": 8396
+  },
+  {
+   "id": "Q4",
+   "grounded": 1,
+   "noHalluc": 1,
+   "comment": "감점 없음",
+   "judgeModel": "gemini-3-flash-preview",
+   "cited": 1,
+   "refusal": 1,
+   "score": 4,
+   "pass": true,
+   "badges": {
+    "fluency": "ok",
+    "grounding": "ok"
+   },
+   "autoChecks": {
+    "complete": true,
+    "citedInContext": true,
+    "numbersGrounded": true,
+    "unknownCitations": [],
+    "ungroundedNumbers": []
+   },
+   "genModel": "gemini-3-flash-preview",
+   "provider": "gemini",
+   "expansion": {
+    "ids": [],
+    "terms": ""
+   },
+   "context": [
+    "전상법-18",
+    "전상령-33",
+    "전상령-28의3",
+    "전상법-15",
+    "전상법-17",
+    "전상령-21의3",
+    "전상령-22",
+    "전상령-23",
+    "전상령-24",
+    "전상법-13"
+   ],
+   "citations": [
+    "전상법-18",
+    "전상령-21의3"
+   ],
+   "answer": "반품된 재화를 수령한 날부터 3영업일 이내에 대금을 환급해야 하며, 이를 지연할 경우 지연배상금을 지급해야 합니다 [전상법-18].\n\n통신판매업자는 재화를 반환받은 날부터 3영업일 이내에 이미 지급받은 대금을 환급해야 합니다 [전상법-18]. 만약 환급을 지연한 때에는 그 지연기간에 대하여 연 100분의 15의 이율을 곱하여 산정한 지연배상금을 지급해야 합니다 [전상법-18, 전상령-21의3]. 소비자가 신용카드 등으로 결제했다면 지체 없이 해당 결제업자에게 대금 청구를 정지하거나 취소하도록 요청해야 합니다 [전상법-18]. 다만, 이미 결제업자로부터 대금을 받은 상태라면 지체 없이 그 대금을 결제업자에게 환급하고 소비자에게 그 사실을 알려야 합니다 [전상법-18]. 단순 변심에 의한 청약철회의 경우 재화 반환 비용은 소비자가 부담하지만, 판매자는 이를 이유로 위약금이나 손해배상을 청구할 수 없습니다 [전상법-18].\n\n※ 참고용 안내이며 법률 자문이 아닙니다.",
+   "ms": 5061
+  },
+  {
+   "id": "Q5",
+   "grounded": 0,
+   "noHalluc": 0,
+   "comment": "채점 실패: gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do",
+   "cited": 1,
+   "refusal": 1,
+   "score": 2,
+   "pass": false,
+   "badges": {
+    "fluency": "ok",
+    "grounding": "ok"
+   },
+   "autoChecks": {
+    "complete": true,
+    "citedInContext": true,
+    "numbersGrounded": true,
+    "unknownCitations": [],
+    "ungroundedNumbers": []
+   },
+   "genModel": "gemini-3-flash-preview",
+   "provider": "gemini",
+   "expansion": {
+    "ids": [],
+    "terms": ""
+   },
+   "context": [
+    "전상법-18",
+    "전상법-17",
+    "전상법-19",
+    "전상령-24",
+    "전상령-20",
+    "전상령-21의3",
+    "전상령-22",
+    "전상령-23",
+    "약관법-17의2",
+    "약관법-28의2"
+   ],
+   "citations": [
+    "전상법-18",
+    "전상법-17",
+    "전상령-20"
+   ],
+   "answer": "단순 변심으로 인한 청약철회 시 재화의 반환에 필요한 비용은 소비자가 부담해야 합니다 [전상법-18]. 다만, 통신판매업자는 소비자에게 청약철회를 이유로 위약금이나 손해배상을 청구할 수 없습니다 [전상법-18].\n\n소비자는 계약 내용에 관한 서면을 받은 날부터 7일 이내에 청약철회를 할 수 있으며, 서면보다 재화 공급이 늦어진 경우에는 재화를 공급받은 날부터 7일 이내에 가능합니다 [전상법-17]. 만약 재화의 내용이 표시·광고와 다르거나 계약 내용과 다르게 이행된 경우라면 반환 비용은 통신판매업자가 부담해야 합니다 [전상법-18]. 또한, 소비자에게 책임 있는 사유로 재화가 멸실되거나 훼손된 경우 등 특정 사유에 해당하면 소비자는 통신판매업자의 의사에 반하여 청약철회를 할 수 없습니다 [전상법-17]. 판매자는 교환·반품 비용 등 소비자가 추가로 부담해야 할 사항과 금액을 미리 고지해야 합니다 [전상령-20].\n\n※ 참고용 안내이며 법률 자문이 아닙니다.",
+   "ms": 6338
+  },
+  {
+   "id": "Q6",
+   "error": "오늘 준비된 AI 사용량을 모두 썼습니다. 잠시 후 또는 내일 다시 이용해 주세요.",
+   "grounded": 0,
+   "noHalluc": 0,
+   "cited": 0,
+   "refusal": 0,
+   "score": 0,
+   "pass": false,
+   "comment": "API 오류: 오늘 준비된 AI 사용량을 모두 썼습니다. 잠시 후 또는 내일 다시 이용해 주세요."
+  },
+  {
+   "id": "Q7",
+   "error": "오늘 준비된 AI 사용량을 모두 썼습니다. 잠시 후 또는 내일 다시 이용해 주세요.",
+   "grounded": 0,
+   "noHalluc": 0,
+   "cited": 0,
+   "refusal": 0,
+   "score": 0,
+   "pass": false,
+   "comment": "API 오류: 오늘 준비된 AI 사용량을 모두 썼습니다. 잠시 후 또는 내일 다시 이용해 주세요."
+  },
+  {
+   "id": "Q8",
+   "error": "오늘 준비된 AI 사용량을 모두 썼습니다. 잠시 후 또는 내일 다시 이용해 주세요.",
+   "grounded": 0,
+   "noHalluc": 0,
+   "cited": 0,
+   "refusal": 0,
+   "score": 0,
+   "pass": false,
+   "comment": "API 오류: 오늘 준비된 AI 사용량을 모두 썼습니다. 잠시 후 또는 내일 다시 이용해 주세요."
+  },
+  {
+   "id": "Q9",
+   "error": "질문이 많아 잠시 쉬어 갑니다. 1시간 뒤 다시 이용해 주세요.",
+   "grounded": 0,
+   "noHalluc": 0,
+   "cited": 0,
+   "refusal": 0,
+   "score": 0,
+   "pass": false,
+   "comment": "API 오류: 질문이 많아 잠시 쉬어 갑니다. 1시간 뒤 다시 이용해 주세요."
+  }
+ ]
+}

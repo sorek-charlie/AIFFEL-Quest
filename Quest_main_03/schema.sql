@@ -1,0 +1,15 @@
+CREATE TABLE IF NOT EXISTS ask_usage (key TEXT PRIMARY KEY, count INTEGER NOT NULL, expires INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS ask_feedback (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  at INTEGER NOT NULL,
+  vote TEXT NOT NULL,
+  rating INTEGER,
+  reason TEXT NOT NULL,
+  question TEXT NOT NULL,
+  answer TEXT NOT NULL,
+  citations TEXT NOT NULL,
+  grounding TEXT NOT NULL,
+  provider TEXT NOT NULL DEFAULT '',
+  judge_score INTEGER,
+  judge TEXT NOT NULL DEFAULT ''
+);
