@@ -1,10 +1,37 @@
 # Main Quest 4 — 내 도메인에서 더 잘 대답하는 RAG 챗봇: 전자상거래 Claim 법령길잡이
 
 > **배포: https://law-note-ask.pages.dev** (로그인 없이 사용 · 링크만으로 접속 · IP당 시간 20회 · 하루 100회)
-> **기획: [PRD.md](PRD.md)**
+> **기획: [PRD.md](PRD.md)** · **시스템 구성도: [docs/시스템구성도.html](docs/시스템구성도.html)**
 >
 > 결론: 온라인 판매자의 반품 · 환불 · 광고 · 약관 질문에 **법 조문 203개만 근거로** 답하고, 답을 **스트리밍**으로 보여 주며(중지 가능), 답마다 **출처 원문 · 코드 검증 · AI 판정 점수**를 함께 띄우는 챗봇.
 > 배포본 Q1~Q14 자동 채점 **14/14 합격 · 할루시네이션 0 · 자료 밖 3/3 거절** — 단, **사람이 다시 읽어 보니 Q7에 숫자 오류 1건** (13/14). 원인과 고친 것은 3장 실패 표.
+
+## 0. 시스템 구성도
+
+원본(HTML): [docs/시스템구성도.html](docs/시스템구성도.html) — 아래 그림은 그 페이지의 각 절을 이미지로 옮긴 것이다.
+
+### 전체 흐름도 — 질문 하나가 답까지 가는 길
+![전체 흐름도](docs/architecture/01-overview.png)
+
+### 요청 한 번 따라가기 — [답변 받기] 버튼
+![요청 따라가기](docs/architecture/02-request-flow.png)
+
+### 요청 네 갈래 — 상세 연결
+![요청 네 갈래](docs/architecture/03-request-paths.png)
+
+<details>
+<summary>1~8절 펼쳐 보기 — 프런트엔드 · 네트워크 · 백엔드 파이프라인 · 데이터 · 기술 스택 · 배포 · AI · 평가 · 한 장 요약</summary>
+
+![프런트엔드](docs/architecture/04-frontend.png)
+![네트워크 · 보호](docs/architecture/05-network.png)
+![백엔드 · RAG 파이프라인](docs/architecture/06-backend-pipeline.png)
+![데이터](docs/architecture/07-data.png)
+![기술 스택](docs/architecture/08-stack.png)
+![배포 · 운영](docs/architecture/09-deploy.png)
+![AI · 평가](docs/architecture/10-ai-eval.png)
+![한 장 요약](docs/architecture/11-summary.png)
+
+</details>
 
 ## 1. 도메인
 
