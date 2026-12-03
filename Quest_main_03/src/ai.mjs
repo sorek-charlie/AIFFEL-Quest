@@ -218,6 +218,25 @@ export function makeAI({ provider = "gemini", binding, geminiKey, proxy = "http:
   return { provider, ...cfg, embed, generate, generateStream, run };
 }
 
+/**
+ * 로컬 Ollama 생성 (엔진 비교 실험 전용 — 배포본은 쓰지 않음). 강의 권장 구조 "로컬 Ollama vs API 엔진" 비교용.
+ * qwen3.5는 생각(thinking) 모델이라 think:false로 끈다. 실행: ollama serve (기본 127.0.0.1:11434)
+ */
+export function ollamaGenerate(model = "qwen3.5:4b", base = "http://127.0.0.1:11434") {
+  return async function generate(system, user, { maxTokens = 900, temperature = 0.2 } = {}) {
+    const res = await fetch(`${base}/api/chat`, {
+      method: "POST",
+      body: JSON.stringify({ model, stream: false, think: false, messages: [{ role: "system", content: system }, { role: "user", content: user }], options: { temperature, num_predict: maxTokens, num_ctx: 16384 } }),
+      signal: AbortSignal.timeout(600000),
+    });
+    if (!res.ok) throw httpError(`ollama ${model} ${res.status}: ${(await res.text()).slice(0, 200)}`, res.status);
+    const j = await res.json();
+    const text = String(j.message?.content || "").replace(/<think>[\s\S]*?<\/think>/g, "").trim();
+    if (!text) throw new Error("빈 응답");
+    return { text, complete: j.done_reason === "stop", model: `ollama:${model}` };
+  };
+}
+
 // 벡터 저장 형식: Float32 → base64 (Node · Workers 공통)
 export function decodeVectors(b64, count, dim) {
   const bin = atob(b64);

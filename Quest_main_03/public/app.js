@@ -133,7 +133,8 @@ function waiting(q) {
 
 // ---------- 공통 조각 ----------
 function flashArticle(id) {
-  const art = result.querySelector(`.article[data-id="${CSS.escape(id)}"]`);
+  // 120자 미만 조문은 이웃 조문과 한 청크라서 data-ids(공백 구분)로 찾는다
+  const art = result.querySelector(`.article[data-ids~="${CSS.escape(id)}"]`);
   if (!art) return;
   art.scrollIntoView({ block: "nearest", behavior: reduce.matches ? "auto" : "smooth" });
   art.classList.add("flash");
@@ -146,7 +147,7 @@ function lawsCard(list, { title = "관련 법", note = "" } = {}) {
     h("h3", {}, icon("book"), title, h("span", { class: "badge" }, `${list.length}개 조문`)));
   if (note) card.append(h("p", { class: "meta", style: "margin:-4px 0 10px" }, note));
   if (list.length)
-    card.append(...list.map((c) => h("div", { class: "article", "data-id": c.id },
+    card.append(...list.map((c) => h("div", { class: "article", "data-id": c.id, "data-ids": (c.ids || [c.id]).join(" ") },
       h("h4", {}, h("span", { class: "id" }, c.id), `${c.law} ${c.article}${c.title ? `(${c.title})` : ""}`),
       h("pre", {}, c.excerpt),
       h("a", { href: c.source_url, target: "_blank", rel: "noopener noreferrer" }, "국가법령정보센터에서 보기 ↗"))));

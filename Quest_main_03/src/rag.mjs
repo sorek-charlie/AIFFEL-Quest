@@ -6,7 +6,7 @@ import chunks from "../data/chunks.json" with { type: "json" };
 import indexGemini from "../data/index-gemini.json" with { type: "json" };
 import indexWorkers from "../data/index-workers.json" with { type: "json" };
 import { decodeVectors } from "./ai.mjs";
-import { buildBm25, buildRefs, search, expandQuery } from "./retrieve.mjs";
+import { buildBm25, buildRefs, search, expandQuery, aliasMap, memberIds, lawFilterFor, rerank as rerankLLM } from "./retrieve.mjs";
 
 export const REFUSAL_MARK = "근거 없음";
 export const DISCLAIMER = "※ 참고용 안내이며 법률 자문이 아닙니다.";
@@ -24,12 +24,17 @@ export const SYSTEM = `당신은 한국 온라인 판매자를 돕는 법령 안
 
 const WEAK_NOTE = "주의: 질문과 가장 가까운 조문의 유사도가 낮습니다. 근거가 분명한 부분만 짧게 답하고, 근거가 없는 부분은 가진 자료에 없다고 말합니다.";
 
-const byId = new Map(chunks.map((c) => [c.id, c]));
+// 조문 ID → 청크. 120자 미만 조문은 이웃 조문과 합친 청크(ids)에 들어 있어, 조문 ID로 인용해도 찾을 수 있게 한다.
+const alias = aliasMap(chunks);
+const byId = new Map(chunks.flatMap((c) => memberIds(c).map((id) => [id, c])));
+/** 조문 ID → 그 조문이 들어 있는 청크의 ID */
+export const chunkIdOf = (id) => alias.get(id) || id;
 const cache = new Map();
 function corpus(ai) {
   if (!cache.has(ai.provider)) {
     const idx = ai.provider === "workers" ? indexWorkers : indexGemini;
     if (idx.dim !== ai.embedDim) throw new Error(`인덱스 차원(${idx.dim})과 임베딩 모델(${ai.embedDim})이 다릅니다`);
+    if (idx.count !== chunks.length) throw new Error(`${ai.index}(${idx.count}개)가 chunks.json(${chunks.length}개)과 맞지 않습니다 — node scripts/build-index.mjs ${ai.provider}`);
     cache.set(ai.provider, { chunks, vectors: decodeVectors(idx.vectors, idx.count, idx.dim), bm25: buildBm25(chunks), refs: buildRefs(chunks), model: idx.model });
   }
   return cache.get(ai.provider);
@@ -54,7 +59,7 @@ export const idsIn = (s) => [...new Set([...s.matchAll(BRACKET)].flatMap((m) => 
 export function sourceOf(id) {
   const x = byId.get(id);
   if (!x) return null;
-  return { id: x.id, law: x.law, article: x.article, title: x.title, source_url: x.source_url, excerpt: x.text.split("\n").slice(1).join("\n") };
+  return { id: x.id, ids: memberIds(x), law: x.law, article: x.article, title: x.title, source_url: x.source_url, excerpt: x.text.split("\n").slice(1).join("\n") };
 }
 /** 판정용: 조문 전문 */
 export const textOf = (id) => byId.get(id)?.text || "";
@@ -87,7 +92,9 @@ export function structure(text, refused) {
  * 1~3단계: 범위 판정 · 확장 · 검색 · 근거 조립.
  * 범위 밖이면 { done: 최종 결과 }를, 아니면 생성에 필요한 { system, user, ... }를 돌려준다.
  */
-export async function prepare(question, ai, { expand = true, refs = true, hybrid = true, maxContext = 10, weakMargin = WEAK_MARGIN } = {}) {
+export const DEFAULTS = { expand: true, refs: true, hybrid: true, cosine: true, maxContext: 10, rerank: false, metaFilter: false };
+export async function prepare(question, ai, opts = {}) {
+  const { expand, refs, hybrid, cosine, maxContext, rerank, metaFilter, weakMargin = WEAK_MARGIN, expansion: given } = { ...DEFAULTS, ...opts };
   const t0 = Date.now();
   const c = corpus(ai);
 
@@ -121,35 +128,38 @@ export async function prepare(question, ai, { expand = true, refs = true, hybrid
   }
 
   // 2) 질문 확장 → 3) 검색
-  const expansion = expand ? await expandQuery(question, ai.generate, chunks) : { ids: [], terms: "" };
+  const expansion = given || (expand ? await expandQuery(question, ai.generate, chunks) : { ids: [], terms: "" });
   const query = expansion.terms ? `${question}\n검색어: ${expansion.terms}` : question;
   const [qVec] = expansion.terms ? await ai.embed([query], "query") : [rawVec];
-  const r = search({ ...c, refs: refs ? c.refs : null }, qVec, query, { hybrid, extraIds: expansion.ids });
+  const laws = metaFilter ? lawFilterFor(question) : null;
+  // 재순위를 쓰면 후보를 넉넉히(코사인 20 + BM25 10) 모은 뒤 줄인다 — 강의: "20개쯤 뽑고 재순위로 추리기"
+  const pool = rerank ? { kCos: 20, kBm: 10 } : { kCos: Math.max(10, maxContext), kBm: Math.max(5, Math.ceil(maxContext / 2)) };
+  const r = search({ ...c, refs: refs ? c.refs : null }, qVec, query, { ...pool, hybrid, cosine, laws, extraIds: expansion.ids });
   const retrieved = r.results;
 
-  // 생성 근거: AI가 지목한 조문 → 코사인 상위 5 → 그 조문들을 인용하는 시행령(참조) → BM25 상위 2, 최대 maxContext개
+  // 생성 근거: AI가 지목한 조문 → 코사인 상위 5 → 그 조문들을 인용하는 시행령(참조) → BM25 상위 2 → (자리가 남으면) 나머지 코사인 · BM25, 최대 maxContext개
   const cosTop = retrieved.filter((x) => x.via === "cos").map((x) => x.id);
+  const bmTop = retrieved.filter((x) => x.via === "bm25").map((x) => x.id);
   const heads = [...expansion.ids, ...cosTop.slice(0, 3)];
   const refIds = refs ? heads.flatMap((id) => c.refs.get(id) || []).slice(0, 4) : [];
-  const ctxIds = [
-    ...new Set([
-      ...expansion.ids,
-      ...cosTop.slice(0, 5),
-      ...refIds,
-      ...retrieved.filter((x) => x.via === "bm25").slice(0, 2).map((x) => x.id),
-    ]),
-  ].slice(0, maxContext);
+  let ctxIds = [...new Set([...expansion.ids, ...cosTop.slice(0, 5), ...refIds, ...bmTop.slice(0, 2), ...cosTop.slice(5), ...bmTop.slice(2)])].slice(0, maxContext);
+  let reranked = null;
+  if (rerank) {
+    const cand = [...new Set(retrieved.map((x) => x.id))].map((id) => byId.get(id)).filter(Boolean);
+    reranked = await rerankLLM(question, cand, ai.generate, maxContext);
+    if (reranked) ctxIds = reranked;
+  }
   const evidence = ctxIds.map((id) => byId.get(id)).filter(Boolean);
   const user = `${weak ? WEAK_NOTE + "\n\n" : ""}[근거]\n${evidence.map(block).join("\n\n---\n\n")}\n\n[질문]\n${question}`;
-  return { t0, base, expansion, retrieved, ctxIds, topCos: r.topCos, system: SYSTEM, user, sources: ctxIds.map(sourceOf).filter(Boolean) };
+  return { t0, base: { ...base, laws, reranked: !!reranked }, expansion, retrieved, ctxIds, topCos: r.topCos, system: SYSTEM, user, sources: ctxIds.map(sourceOf).filter(Boolean) };
 }
 
 /** 5단계: 생성된 글을 검증하고 화면용 결과로 만든다 */
 export function finalize(p, { text, complete, model, aborted = false }) {
   const refused = text.startsWith(REFUSAL_MARK);
   const citedIds = idsIn(text);
-  const unknownCitations = citedIds.filter((id) => !p.ctxIds.includes(id));
-  const cited = citedIds.map(sourceOf).filter(Boolean);
+  const unknownCitations = citedIds.filter((id) => !p.ctxIds.includes(chunkIdOf(id)));
+  const cited = [...new Map(citedIds.map(sourceOf).filter(Boolean).map((s) => [s.id, s])).values()];
   const citedText = citedIds.map(textOf).join("\n");
   const body = text.replace(/\[[^\]]*\]/g, "").replace(/※.*$/m, "");
   const ungroundedNumbers = refused ? [] : [...new Set(body.match(/\d+(?:\.\d+)?/g) || [])].filter((n) => n !== "0" && !citedText.includes(n));

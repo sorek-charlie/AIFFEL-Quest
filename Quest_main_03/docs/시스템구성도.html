@@ -107,7 +107,7 @@
 
 <header class="top">
   <h1>시스템 구성도 — 전자상거래 Claim 법령길잡이</h1>
-  <p>Main Quest 4 RAG 챗봇 · 배포 <code>https://law-note-ask.pages.dev</code> · 저장소 <code>sorek-charlie/AIFFEL-Quest/Quest_main_03</code> · 2026-12-03 기준</p>
+  <p>Main Quest 3 RAG 챗봇 · 배포 <code>https://law-note-ask.pages.dev</code> · 저장소 <code>sorek-charlie/AIFFEL-Quest/Quest_main_03</code> · 2026-12-03 기준</p>
 </header>
 
 <!-- 0 -->
@@ -136,7 +136,7 @@
         <span class="tag t-post">POST</span><code>/api/judge</code> 자동 판정<br>
         <span class="tag t-post">POST</span><code>/api/feedback</code> 만족도 저장</small></div>
       <div class="box"><b>RAG 엔진 src/</b><small><code>rag.mjs</code> prepare → 생성 → finalize · <code>retrieve.mjs</code> 하이브리드 검색 · <code>ai.mjs</code> 제공자 스위치 · <code>judge.mjs</code> · <code>limits.mjs</code></small></div>
-      <div class="box amber"><b>정적 데이터 (함수와 함께 배포)</b><small><code>chunks.json</code> 조문 203개 · 280KB<br><code>index-gemini.json</code> 768차원 · 835KB<br><code>index-workers.json</code> 1024차원 (대안)</small></div>
+      <div class="box amber"><b>정적 데이터 (함수와 함께 배포)</b><small><code>chunks.json</code> 조문 203개 → 120자 청크 185개 · 271KB<br><code>index-gemini.json</code> 768차원 · 743KB<br><code>index-workers.json</code> 1024차원 (대안)</small></div>
       <div class="box mint"><b>D1 (SQLite) · law-note-ask</b><small><code>ask_usage</code> 횟수 제한 · <code>ask_feedback</code> 만족도 + 판정</small></div>
     </div>
 
@@ -263,13 +263,13 @@
 <!-- 4 -->
 <section class="s">
   <h2><span class="num">4</span>데이터 — 정적 JSON 4개 + D1 표 2개</h2>
-  <p class="lead">설계 원칙: ① 법령은 원문 사본에서만 ② 조 1개 = 청크 1개(원칙과 예외가 한 조각에) ③ 문서와 질문은 같은 임베딩 모델 ④ 사람 평가와 자동 판정은 같은 행에.</p>
+  <p class="lead">설계 원칙: ① 법령은 원문 사본에서만 ② 조 1개 = 청크 1개(원칙과 예외가 한 조각에), 단 120자 미만 조문은 다음 조문과 합침(교안 기준) ③ 문서와 질문은 같은 임베딩 모델 ④ 사람 평가와 자동 판정은 같은 행에.</p>
   <div class="grid2">
     <div class="tbl"><table>
       <thead><tr><th>정적 파일 (data/)</th><th>내용</th></tr></thead>
       <tbody>
         <tr><td><code>laws/*.md</code> 5개</td><td>법제처 원문 사본 · 머리말에 시행일 · 출처 URL</td></tr>
-        <tr><td><code>chunks.json</code></td><td>203개 · <code>id · law · article · title · effective · source_url · text</code></td></tr>
+        <tr><td><code>chunks.json</code></td><td>185개 (조문 203개 중 120자 미만 18개는 다음 조문과 합침) · <code>id · ids · law · article · title · effective · source_url · text</code></td></tr>
         <tr><td><code>index-gemini.json</code></td><td>768차원 Float32 → base64 · L2 정규화</td></tr>
         <tr><td><code>index-workers.json</code></td><td>1024차원 (bge-m3) · 전환용</td></tr>
         <tr><td><code>testset.json</code></td><td>Q1~Q14 · 정답 조문 · 꼭 들어갈 내용 · 거절 여부</td></tr>
@@ -351,7 +351,7 @@
     </div>
     <div class="card mini">
       <h3>평가 도구 (scripts/)</h3>
-      <p><code>eval-retrieval.mjs</code> 검색만 · <code>eval-judge.mjs</code> Q1~Q14 생성 + 채점 · <code>reverify.mjs</code> 저장 답변을 현재 검증 규칙으로 재검사 · <code>feedback-report.mjs</code> 만족도 ↔ 판정 일치율</p>
+      <p><code>eval-retrieval.mjs</code> 검색만 · <code>eval-judge.mjs</code> Q1~Q14 생성 + 채점 · <code>reverify.mjs</code> 저장 답변을 현재 검증 규칙으로 재검사 · <code>feedback-report.mjs</code> 만족도 ↔ 판정 일치율 · <code>eval-experiments.mjs</code> 세팅 비교(근거 개수 · 검색 방식 · 재순위 · 메타데이터 필터 · 로컬 Ollama) · <code>ai-feedback-sim.mjs</code> AI 모의 피드백</p>
     </div>
   </div>
   <div class="tbl" style="margin-top:14px"><table>
@@ -362,6 +362,17 @@
       <tr><td>자료 밖 거절</td><td>3/3</td><td>3/3 (0.3~0.4초, LLM 호출 없음)</td></tr>
       <tr><td>검색 재현율</td><td>정답 조문 11개 중 10개</td><td>10/11</td></tr>
       <tr><td>응답 시간</td><td>—</td><td>평균 2.9초 · 첫 글자 약 2~3초</td></tr>
+    </tbody>
+  </table></div>
+  <div class="tbl" style="margin-top:14px"><table>
+    <thead><tr><th>추가 실험 (2026-12-03 강의 반영)</th><th>합격 · 할루시네이션 · 평균</th><th>결정</th></tr></thead>
+    <tbody>
+      <tr><td>근거 5 / 10 / 15개</td><td>14/14 · 0 · 3.93 / 3.93 / 4.00</td><td>10개 유지 (5개는 Q4 시행령 누락, 15개는 느림)</td></tr>
+      <tr><td>재순위 (20+10 → LLM → 10)</td><td>14/14 · 0 · 3.93 · 정답 근거 16/16</td><td>옵션 (점수 같고 느림)</td></tr>
+      <tr><td>메타데이터 필터</td><td>13/14 · 0 · 3.86</td><td>옵션 (효과 없음)</td></tr>
+      <tr><td>엔진: 로컬 Ollama qwen3.5:4b</td><td>12/14 · 1 · 3.21 · 113초</td><td>Gemini 유지</td></tr>
+      <tr><td>120자 청크 (교안)</td><td>14/14 · 0 · 3.93 · 검색 15/16</td><td>채택</td></tr>
+      <tr><td>AI 모의 피드백 10건 (사람 아님)</td><td>만족 3.8 · 판정 일치 4/5</td><td>판정은 근거성만 봄 → "핵심 답했나" 항목 필요</td></tr>
     </tbody>
   </table></div>
 </section>
@@ -376,7 +387,7 @@
       <tr><td>네트워크 · 보호</td><td>HTTPS · 로그인 없음 · IP · 하루 횟수 제한(D1) · 키는 서버에만</td><td><code>src/limits.mjs</code></td></tr>
       <tr><td>백엔드</td><td>Pages Functions API 3개 — ask(SSE) · judge · feedback</td><td><code>functions/api/</code></td></tr>
       <tr><td>RAG 엔진</td><td>범위 판정 · 질문 확장 · 하이브리드 검색 · 참조 확장 · 생성 · 코드 검증 · 구조화</td><td><code>src/rag.mjs</code> · <code>retrieve.mjs</code> · <code>ai.mjs</code></td></tr>
-      <tr><td>데이터</td><td>조문 203개 + 768차원 벡터(정적 JSON) · D1 표 2개</td><td><code>data/</code> · <code>schema.sql</code></td></tr>
+      <tr><td>데이터</td><td>조문 203개(120자 청크 185개) + 768차원 벡터(정적 JSON) · D1 표 2개</td><td><code>data/</code> · <code>schema.sql</code></td></tr>
       <tr><td>AI</td><td>Gemini(배포) · Workers AI(전환), 판정은 다른 모델</td><td><code>src/ai.mjs</code> · <code>src/judge.mjs</code></td></tr>
       <tr><td>배포</td><td>Cloudflare Pages law-note-ask · wrangler 직접 배포</td><td><code>wrangler.json</code></td></tr>
       <tr><td>평가</td><td>Q1~Q14 · 루브릭 4개 · exp0~8c · 사람 확인</td><td><code>scripts/</code> · <code>results/</code> · README 3장</td></tr>

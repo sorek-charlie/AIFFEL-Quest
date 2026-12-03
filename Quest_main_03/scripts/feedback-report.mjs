@@ -10,7 +10,7 @@ import { fileURLToPath } from "node:url";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const where = process.argv.includes("--local") ? "--local" : "--remote";
 const sql = "SELECT id, at, rating, vote, reason, question, grounding, judge_score, judge FROM ask_feedback ORDER BY id DESC LIMIT 200";
-const out = execFileSync("npx", ["wrangler", "d1", "execute", "law-note-ask", where, "--json", "--command", sql], { cwd: ROOT, encoding: "utf8", shell: true });
+const out = execFileSync("npx", ["wrangler", "d1", "execute", "law-note-ask", where, "--json", "--command", JSON.stringify(sql)], { cwd: ROOT, encoding: "utf8", shell: true });
 const rows = JSON.parse(out.slice(out.indexOf("[")))[0].results.map((r) => {
   const j = r.judge ? JSON.parse(r.judge) : {};
   return {
