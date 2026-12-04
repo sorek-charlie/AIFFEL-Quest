@@ -19,23 +19,37 @@ const judge = makeJudge(JUDGE_PROVIDER);
 
 async function askApi(question) {
   for (let attempt = 0; attempt < 3; attempt++) {
-    const res = await fetch(`${BASE}/api/ask`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ question }) });
+    let res;
+    try {
+      res = await fetch(`${BASE}/api/ask`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ question }) });
+    } catch (e) {
+      // 네트워크 끊김(ECONNRESET 등)은 잠시 뒤 다시 시도
+      if (attempt < 2) { await sleep(5000); continue; }
+      return { ok: false, error: `네트워크 오류 ${e.cause?.code || e.message}` };
+    }
     const d = await res.json().catch(() => ({ ok: false, error: `응답 오류 ${res.status}` }));
     if (res.status === 429 && attempt < 2) { await sleep(30000); continue; }
     return d;
   }
 }
 
+// 문항마다 중간 저장 → 끊겨도 다시 실행하면 채점된 문항(오류 아닌 것)은 건너뛴다
+const PARTIAL = join(ROOT, "results", `judge-${NAME}.partial.json`);
+const done = existsSync(PARTIAL) ? JSON.parse(readFileSync(PARTIAL, "utf8")).filter((r) => !r.error) : [];
 const rows = [];
 for (const q of testset) {
+  const prev = done.find((r) => r.id === q.id);
+  if (prev) { rows.push(prev); console.log(q.id, "이전 결과 사용"); continue; }
   const a = await askApi(q.question);
   if (!a?.ok) {
     rows.push({ id: q.id, error: a?.error, grounded: 0, noHalluc: 0, cited: 0, refusal: 0, score: 0, pass: false, comment: "API 오류: " + a?.error });
+    writeFileSync(PARTIAL, JSON.stringify(rows, null, 1));
     console.log(q.id, "API 오류", a?.error);
     continue;
   }
   const row = await scoreRow(q, a, judge);
   rows.push(row);
+  writeFileSync(PARTIAL, JSON.stringify(rows, null, 1));
   console.log(`${q.id} ${row.score}/4 ${row.pass ? "합격" : "불합격"} — ${row.comment}`);
 }
 
