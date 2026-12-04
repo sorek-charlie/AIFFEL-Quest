@@ -110,7 +110,7 @@ topicBtns.push(scopeBtn);
 $("#topics").append(...topicBtns);
 
 // ---------- 2. 질문 ----------
-function onInput() { $("#count").textContent = `${input.value.length} / 300`; }
+function onInput() { $("#count").textContent = `${input.value.length} / 1000`; }
 input.addEventListener("input", onInput);
 input.addEventListener("keydown", (e) => {
   if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); form.requestSubmit(); }
@@ -265,10 +265,11 @@ function renderAnswer(r, q) {
     if (r.badges.grounding === "warn") left.append(h("div", { class: "sub" }, helpCard()));
   }
 
-  result.replaceChildren(backBtn(), head, h("div", { class: "grid" }, left, lawsCard(r.citations)),
+  const reply = r.refused ? null : h("section", { class: "card reply-card", "aria-label": "고객 회신 메일 초안" });
+  result.replaceChildren(backBtn(), head, h("div", { class: "grid" }, left, lawsCard(r.citations)), ...(reply ? [reply] : []),
     h("p", { class: "disclaimer" }, s.disclaimer || "※ 참고용 안내이며 법률 자문이 아닙니다."));
   main.scrollTop = 0;
-  return { judge, judgeLine };
+  return { judge, judgeLine, reply };
 }
 
 // ---------- 자동 판정 (LLM-as-a-Judge): 답변 뒤에 따로 부르고, 실패해도 답변은 그대로 ----------
@@ -292,6 +293,35 @@ async function runJudge(r, q, ui, state) {
     set("warn", "판정 실패");
     ui.judgeLine.replaceChildren(h("span", {}, `${e.message} 답변은 그대로예요. `),
       h("button", { type: "button", class: "linkish", onclick: () => runJudge(r, q, ui, state) }, "판정 다시 하기"));
+  }
+}
+
+// ---------- 고객 회신 메일 초안 2개: 답변 뒤에 따로 부르고, 실패해도 답변은 그대로 ----------
+// 판매자가 고객 메일을 붙여 넣고 묻는 경우가 많아서, 검증된 답변을 고객에게 보낼 말로 바꿔 제안한다.
+async function runReply(r, q, box) {
+  if (!box) return;
+  const title = h("h3", {}, icon("list"), "고객에게 이렇게 답해 보세요", h("span", { class: "m" }, " · 회신 메일 초안 2가지"));
+  box.replaceChildren(title, h("p", { class: "muted" }, "답변을 바탕으로 회신 초안을 쓰는 중…"));
+  try {
+    const res = await fetch("/api/reply", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ question: q, answer: r.answer }) });
+    const d = await res.json().catch(() => ({ ok: false, error: "회신 초안 응답을 읽지 못했어요." }));
+    if (!d.ok) throw new Error(d.error || "회신 초안 실패");
+    const opt = (o, i) => {
+      const full = `제목: ${o.subject}
+
+${o.body}`;
+      const copy = h("button", { type: "button", class: "linkish" }, "복사");
+      copy.addEventListener("click", async () => { await navigator.clipboard?.writeText(full); copy.textContent = "복사했어요"; setTimeout(() => (copy.textContent = "복사"), 1500); });
+      return h("article", { class: "reply-opt" },
+        h("div", { class: "reply-top" }, h("span", { class: "tag" }, `${i + 1}안 · ${o.label}`), copy),
+        h("p", { class: "reply-subj" }, o.subject),
+        h("p", { class: "reply-body" }, o.body));
+    };
+    box.replaceChildren(title, h("div", { class: "reply-grid" }, d.options.map(opt)),
+      h("p", { class: "muted reply-note" }, "보내기 전에 [고객명] 같은 자리표시를 채우고, 주문 상황에 맞는지 꼭 확인해 주세요. 답변에 없는 약속은 넣지 않았어요."));
+  } catch (e) {
+    box.replaceChildren(title, h("p", { class: "muted" }, `${e.message} 답변은 그대로예요. `,
+      h("button", { type: "button", class: "linkish", onclick: () => runReply(r, q, box) }, "다시 만들기")));
   }
 }
 
@@ -416,6 +446,7 @@ async function submit(text) {
       placeRate();
       $("#provider").textContent = final.provider === "workers" ? "Cloudflare Workers AI" : "Google Gemini";
       runJudge(final, q, ui, state);
+      runReply(final, q, ui.reply);
     } else errorCard(failed || "답변이 중간에 끊겼어요. 다시 시도해 주세요.", q);
   } catch (e) {
     stopTimer();

@@ -13,7 +13,7 @@ export async function onRequestPost({ request, env }) {
   } catch {
     return json({ ok: false, error: "JSON 형식으로 보내 주세요." }, 400);
   }
-  const question = typeof b.question === "string" ? b.question.trim().slice(0, 300) : "";
+  const question = typeof b.question === "string" ? b.question.trim().slice(0, 1000) : "";
   const answer = typeof b.answer === "string" ? b.answer.trim().slice(0, 4000) : "";
   const context = Array.isArray(b.context) ? b.context.filter((x) => typeof x === "string" && ID.test(x)).slice(0, 12) : [];
   if (question.length < 2 || answer.length < 2) return json({ ok: false, error: "질문과 답변이 필요합니다." }, 400);

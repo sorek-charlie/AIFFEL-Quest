@@ -17,7 +17,7 @@ export async function onRequestPost({ request, env }) {
   const judgeScore = j && Number.isFinite(+j.score) ? Math.max(0, Math.min(100, Math.round(+j.score))) : null;
   const judge = j ? JSON.stringify({ score: judgeScore, grounded: j.grounded, noHalluc: j.noHalluc, cited: j.cited, refusal: j.refusal, comment: s(j.comment, 200), model: s(j.judgeModel, 60) }) : "";
   await env.DB.prepare("INSERT INTO ask_feedback (at,vote,rating,reason,question,answer,citations,grounding,provider,judge_score,judge) VALUES (?,?,?,?,?,?,?,?,?,?,?)")
-    .bind(Date.now(), b.vote, rating, s(b.reason, 500), s(b.question, 300), s(b.answer, 4000), s(b.citations, 300), s(b.grounding, 20), s(b.provider, 20), judgeScore, judge)
+    .bind(Date.now(), b.vote, rating, s(b.reason, 500), s(b.question, 1000), s(b.answer, 4000), s(b.citations, 300), s(b.grounding, 20), s(b.provider, 20), judgeScore, judge)
     .run();
   return json({ ok: true, stored: true });
 }

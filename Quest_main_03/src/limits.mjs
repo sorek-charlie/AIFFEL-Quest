@@ -1,9 +1,11 @@
 // 무료 한도 보호 (D1 ask_usage). DB가 없으면(로컬 등) 제한하지 않는다.
 //   질문(ask): IP당 시간 20회 · 전체 하루 100회
 //   판정(judge): IP당 시간 30회 · 전체 하루 150회 — 답변 하나에 판정 1회 + 재시도 여유
+//   회신 초안(reply): IP당 시간 20회 · 전체 하루 100회 — 답변 하나에 1회
 export const LIMITS = {
   ask: { perIpHour: 20, perDay: 100, prefix: "" },
   judge: { perIpHour: 30, perDay: 150, prefix: "j" },
+  reply: { perIpHour: 20, perDay: 100, prefix: "r" },
 };
 export const PER_IP_HOUR = LIMITS.ask.perIpHour;
 export const PER_DAY = LIMITS.ask.perDay;

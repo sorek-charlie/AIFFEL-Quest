@@ -20,7 +20,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
     return json({ ok: false, error: "JSON 형식으로 보내 주세요." }, 400);
   }
   const question = typeof body.question === "string" ? body.question.trim() : "";
-  if (question.length < 2 || question.length > 300) return json({ ok: false, error: "질문은 2~300자로 입력해 주세요." }, 400);
+  if (question.length < 2 || question.length > 1000) return json({ ok: false, error: "질문은 2~1000자로 입력해 주세요." }, 400);
 
   const limited = await limit(request, env);
   if (limited) return limited;

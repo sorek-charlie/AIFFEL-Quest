@@ -251,3 +251,19 @@ body.has-result .welcome-wrap { display: none; }
 .judge-line .m { color: var(--faint); }
 .linkish { border: 0; background: none; padding: 0; color: var(--blue-ink); font-size: 13px; text-decoration: underline; cursor: pointer; }
 @media (max-width: 760px) { .checks { gap: 6px; } .pill { padding: 6px 8px; } .pill .k { font-size: 11px; } .pill .v { font-size: 12.5px; } }
+
+/* 고객 회신 메일 초안 */
+/* 회신 카드가 있으면 결과 영역을 한 화면에 맞추지 않고 아래로 스크롤 (답변 · 관련 법 카드가 눌려 사라지지 않게) */
+.main:has(.reply-card) { overflow-y: auto; }
+.result:has(.reply-card) { flex: none; }
+.result:has(.reply-card) .grid { flex: none; }
+.result:has(.reply-card) .col { overflow: visible; }
+.reply-card { padding: 18px 20px; flex: none; }
+.reply-card h3 .m { font-weight: 400; color: var(--faint); font-size: 13px; }
+.reply-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 12px; }
+.reply-opt { border: 1px solid var(--line); border-radius: var(--r); padding: 14px 16px; }
+.reply-top { display: flex; justify-content: space-between; align-items: center; }
+.reply-subj { font-weight: 600; margin: 10px 0 6px; }
+.reply-body { white-space: pre-line; margin: 0; line-height: 1.7; font-size: 14.5px; }
+.reply-note { margin-top: 12px; font-size: 12.5px; }
+@media (max-width: 760px) { .reply-grid { grid-template-columns: 1fr; } }
