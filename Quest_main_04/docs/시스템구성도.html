@@ -124,7 +124,7 @@
 
     <div class="zone z-web">
       <div class="zt">브라우저 — 정적 화면 (public/)</div>
-      <div class="box blue"><b>넓은 화면: 한 질문 = 한 화면</b><small>왼쪽 30% ① 주제 버튼 ② 질문 · [답변 받기]/[중지] ③ 만족도<br>오른쪽 70% 결론 · 확인 3가지 · 답변 · 예외 · 관련 법 · 고객 회신 초안</small></div>
+      <div class="box blue"><b>넓은 화면: 한 질문 = 한 화면</b><small>왼쪽 30% ① 고객 클레임 TOP 10 버튼 ② 질문 · [답변 받기]/[중지] ③ 만족도<br>오른쪽 70% 결론 · 확인 3가지 · 답변 · 예외 · 관련 법 · 고객 회신 초안</small></div>
       <div class="box blue"><b>핸드폰: 세 화면</b><small>메인 → 질문하기 → 답변(아래 만족도)<br>#ask · #answer + 뒤로 가기</small></div>
       <div class="box"><b>index.html · app.js · style.css</b><small>프레임워크 없음 (바닐라 JS)<br>모델 출력은 textContent로만</small></div>
     </div>
@@ -194,7 +194,7 @@
     <thead><tr><th>영역</th><th>하는 일</th><th>코드</th></tr></thead>
     <tbody>
       <tr><td>상단</td><td>이름 · 자료 범위(조문 203개) · "참고용 안내"</td><td><code>index.html .topbar</code></td></tr>
-      <tr><td>① 주제 고르기</td><td>세팅 버튼 6개(반품·청약철회 · 환불 · 반품 배송비 · 광고 문구 · 판매 약관 · 판매자 정보) → 추천 질문 → 바로 질문</td><td><code>TOPICS</code> · <code>pickTopic()</code></td></tr>
+      <tr><td>① 주제 고르기</td><td><b>고객 클레임 TOP 10</b> 버튼 — 고객의 말투(예: "포장 뜯었다고 반품을 거절해요")로, 누르면 고객 문장이 질문 칸에 들어가고 바로 답변 + 회신 초안. 10개 모두 3번씩 시험해 3/3 정상 답변인 것만 둠</td><td><code>TOPICS</code> · <code>pickTopic()</code></td></tr>
       <tr><td>② 질문</td><td>1000자(고객 메일 붙여 넣기) · Enter 보내기 · 답변 중에는 같은 버튼이 [중지]</td><td><code>submit()</code> · <code>setBusy()</code></td></tr>
       <tr><td>기다림 · 스트리밍</td><td>4단계 타임라인 → <code>meta</code>가 오면 찾은 조문을 오른쪽에 먼저 → 글자가 흘러 들어옴</td><td><code>waiting()</code> · <code>renderLive()</code> · <code>readEvents()</code></td></tr>
       <tr><td>답변</td><td>결론 + 확인 3가지(문장 완성 · 출처 근거 · AI 판정) · 답변 · 예외(노란 칸) · 관련 법 원문 · 조문 칩 누르면 원문 강조</td><td><code>renderAnswer()</code> · <code>checkStrip()</code> · <code>lawsCard()</code></td></tr>
