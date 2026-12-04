@@ -1,4 +1,4 @@
-# Main Quest 3 — 내 도메인에서 더 잘 대답하는 RAG 챗봇: 전자상거래 Claim 법령길잡이
+# Main Quest 4 — 내 도메인에서 더 잘 대답하는 RAG 챗봇: 전자상거래 Claim 법령길잡이
 
 > **배포: https://law-note-ask.pages.dev** (로그인 없이 사용 · 링크만으로 접속 · IP당 시간 20회 · 하루 100회)
 > **저장소: https://github.com/sorek-charlie/AIFFEL-Quest/tree/main/Quest_main_03** · **기획: [PRD.md](PRD.md)** · **시스템 구성도: [docs/시스템구성도.html](docs/시스템구성도.html)**
@@ -295,12 +295,12 @@ Workers AI로 전환: **먼저 `npm run ai-proxy` 후 `node scripts/build-index.
 
 ## 7. 2026-12-03 강의 반영 대조표
 
-강의(04 프롬프트 엔지니어링 · Main Quest 3 안내)에서 Notion 과제 본문 외에 말로 덧붙인 요구 · 권장 사항과 이 저장소의 대응.
+강의(04 프롬프트 엔지니어링 · Main Quest 4 안내)에서 Notion 과제 본문 외에 말로 덧붙인 요구 · 권장 사항과 이 저장소의 대응.
 
 | # | 강의 내용 | 반영 |
 |---|---|---|
 | 1 | 제출: GitHub 저장소(PRD 포함) + 접속 가능한 배포 URL | 저장소 [sorek-charlie/AIFFEL-Quest/Quest_main_03](https://github.com/sorek-charlie/AIFFEL-Quest/tree/main/Quest_main_03) · 배포 https://law-note-ask.pages.dev · PRD.md 포함 |
-| 2 | 과제명 Main Quest 3 | 제목 · 구성도 표기 수정 (처음엔 "Main Quest 4"로 잘못 씀) |
+| 2 | 과제명 | 제출 과제는 **Main Quest 4** — 제목 · 구성도 표기를 Main Quest 4로 맞춤 (폴더 · 저장소 경로 `Quest_main_03`은 링크가 깨지지 않게 그대로 둠) |
 | 3 | 사람 피드백을 남기고 자동 판정과 함께 읽기 | 수집 경로는 배포본에 있음. 실제 피드백 전 **AI 모의 피드백 10건**으로 리허설 — 일치 4/5, 판정의 사각지대 발견 (3장) |
 | 4 | 근거 개수 · 검색 방식 · 가중치를 바꿔 가며 성능 변화를 표로 | exp9 검색 방식(코사인 / BM25 / 하이브리드) · exp10 근거 5 / 10 / 15개 (3장) |
 | 5 | (심화) 20개쯤 넉넉히 뽑고 재순위로 추리기 | exp12 재순위 — 정답 근거 16/16으로 최고, 점수는 같고 느려서 옵션으로 둠 |
