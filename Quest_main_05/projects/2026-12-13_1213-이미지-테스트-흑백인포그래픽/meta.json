@@ -1,0 +1,266 @@
+{
+  "id": "vid_mxlr327gp1om",
+  "folder": "2026-12-13_1213-이미지-테스트-흑백인포그래픽",
+  "title": "이미지 테스트",
+  "style": "mono",
+  "styleName": "흑백 인포그래픽",
+  "topic": "temp",
+  "date": "2026-12-13",
+  "createdAt": 1797160709356,
+  "updatedAt": 1797160721802,
+  "status": "done",
+  "archived": false,
+  "clips": [
+    {
+      "images": [
+        {
+          "id": "web_2faa6a8e2734",
+          "url": "/imagedb/%EC%84%9C%EB%B2%84%C2%B7%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0/2faa6a8e2734.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "Doug Letterman",
+          "landingUrl": "https://www.flickr.com/photos/47335827@N00/4311944402",
+          "title": "Google's first server rack"
+        },
+        {
+          "id": "web_32cf50cd41f0",
+          "url": "/imagedb/%EC%84%9C%EB%B2%84%C2%B7%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0/32cf50cd41f0.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "QuakeCon",
+          "landingUrl": "https://www.flickr.com/photos/55146159@N00/9432563705",
+          "title": "MVC-250S.yossman.2000-08-02.quakecon2000.server-racks-go-online"
+        },
+        {
+          "id": "web_0018aca0fc2d",
+          "url": "/imagedb/%EC%84%9C%EB%B2%84%C2%B7%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0/0018aca0fc2d.jpg",
+          "kind": "web",
+          "license": "cc0",
+          "creator": "Derrick Coetzee from Berkeley, CA, USA",
+          "landingUrl": "https://commons.wikimedia.org/w/index.php?curid=17445570",
+          "title": "Technician with laptop working on server rack at NERSC"
+        },
+        {
+          "id": "web_0696b0425957",
+          "url": "/imagedb/%EC%84%9C%EB%B2%84%C2%B7%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0/0696b0425957.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "Eric Fischer",
+          "landingUrl": "https://www.flickr.com/photos/24431382@N03/6729743495",
+          "title": "Jason Scott with an Internet Archive server rack"
+        }
+      ],
+      "id": "01_00-00_데이터센터-서버-가동",
+      "file": "scenes/01_00-00_데이터센터-서버-가동.html",
+      "title": "데이터센터-서버-가동",
+      "at": 0,
+      "duration": 3.9,
+      "size": 8629,
+      "spec": {
+        "title": "데이터센터-서버-가동",
+        "layout": "photo",
+        "icons": [
+          "server",
+          "db",
+          "bolt"
+        ],
+        "count": 6,
+        "highlight": 2,
+        "keyword": "데이터센터 서버",
+        "zoom": "in",
+        "note": "AI가 실제로 돌아가는 물리적 장소를 보여 주기 위해 서버 랙 사진으로 켄 번즈 줌인하고, 보조 카드로 서버·데이터·연산을 짚는다",
+        "useImages": true,
+        "imageQuery": "서버 데이터센터 랙",
+        "imagePrompt": "Long aisle of glowing server racks in a modern data center with blue status lights, no text or logos"
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "id": "zoom",
+          "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+          "ok": true,
+          "detail": "zoom=in"
+        },
+        {
+          "id": "still",
+          "label": "1.5초 이상 멈춤 없음",
+          "ok": true,
+          "detail": "최대 공백 1.20초"
+        },
+        {
+          "id": "number",
+          "label": "화면에 장면 번호 없음",
+          "ok": true,
+          "detail": "없음"
+        },
+        {
+          "id": "safe",
+          "label": "세이프 존(6%) 안",
+          "ok": true,
+          "detail": "모두 안쪽"
+        },
+        {
+          "id": "font",
+          "label": "키워드 글자 크기 ≥ 28px",
+          "ok": true,
+          "detail": "46px"
+        },
+        {
+          "id": "length",
+          "label": "장면 길이 2.5~14초",
+          "ok": true,
+          "detail": "3.9초"
+        }
+      ],
+      "status": "review",
+      "memo": "",
+      "version": 1,
+      "paragraph": "AI 에이전트는 데이터센터의 서버 위에서 돌아갑니다. 수천 대의 서버가 밤낮없이 계산을 합니다."
+    },
+    {
+      "images": [],
+      "id": "02_00-06_노트북-코딩과-팀-회의",
+      "file": "scenes/02_00-06_노트북-코딩과-팀-회의.html",
+      "title": "노트북-코딩과-팀-회의",
+      "at": 6.5,
+      "duration": 3.5,
+      "size": 8165,
+      "spec": {
+        "title": "노트북-코딩과-팀-회의",
+        "layout": "compare",
+        "icons": [
+          "terminal",
+          "user",
+          "folder"
+        ],
+        "count": 4,
+        "highlight": 1,
+        "keyword": "개발과 회의",
+        "zoom": "pan",
+        "note": "개인 코딩과 팀 회의라는 두 장면을 좌우로 나란히 놓고, 방향을 정하는 회의 쪽 패널로 팬해 두 역할을 대비한다",
+        "useImages": true,
+        "imageQuery": "노트북 코드 회의 팀워크",
+        "imagePrompt": "A developer coding on a laptop at a desk beside a small team discussing plans around a meeting table, no text or logos"
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "id": "zoom",
+          "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+          "ok": true,
+          "detail": "zoom=pan"
+        },
+        {
+          "id": "still",
+          "label": "1.5초 이상 멈춤 없음",
+          "ok": true,
+          "detail": "최대 공백 1.20초"
+        },
+        {
+          "id": "number",
+          "label": "화면에 장면 번호 없음",
+          "ok": true,
+          "detail": "없음"
+        },
+        {
+          "id": "safe",
+          "label": "세이프 존(6%) 안",
+          "ok": true,
+          "detail": "모두 안쪽"
+        },
+        {
+          "id": "font",
+          "label": "키워드 글자 크기 ≥ 28px",
+          "ok": true,
+          "detail": "46px"
+        },
+        {
+          "id": "length",
+          "label": "장면 길이 2.5~14초",
+          "ok": true,
+          "detail": "3.5초"
+        }
+      ],
+      "status": "review",
+      "memo": "",
+      "version": 1,
+      "paragraph": "개발자는 노트북 앞에서 코드를 짜고, 팀은 회의실에서 방향을 정합니다."
+    },
+    {
+      "images": [],
+      "id": "03_00-11_로봇-서류-정리-보고서",
+      "file": "scenes/03_00-11_로봇-서류-정리-보고서.html",
+      "title": "로봇-서류-정리-보고서",
+      "at": 11.2,
+      "duration": 3.5,
+      "size": 8850,
+      "spec": {
+        "title": "로봇-서류-정리-보고서",
+        "layout": "flow",
+        "icons": [
+          "doc",
+          "folder",
+          "chart"
+        ],
+        "count": 4,
+        "highlight": 3,
+        "keyword": "자동 보고서",
+        "zoom": "out",
+        "note": "흩어진 서류가 로봇을 거쳐 폴더로 정리되고 보고서로 완성되는 과정을 흐름으로 보여 준 뒤, 줌아웃해 전체 자동화 흐름을 드러낸다",
+        "useImages": true,
+        "imageQuery": "로봇 AI 문서 서류",
+        "imagePrompt": "A friendly robot neatly sorting stacks of paper documents into folders on an office desk, no text or logos"
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "id": "zoom",
+          "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+          "ok": true,
+          "detail": "zoom=out"
+        },
+        {
+          "id": "still",
+          "label": "1.5초 이상 멈춤 없음",
+          "ok": true,
+          "detail": "최대 공백 0.46초"
+        },
+        {
+          "id": "number",
+          "label": "화면에 장면 번호 없음",
+          "ok": true,
+          "detail": "없음"
+        },
+        {
+          "id": "safe",
+          "label": "세이프 존(6%) 안",
+          "ok": true,
+          "detail": "모두 안쪽"
+        },
+        {
+          "id": "font",
+          "label": "키워드 글자 크기 ≥ 28px",
+          "ok": true,
+          "detail": "46px"
+        },
+        {
+          "id": "length",
+          "label": "장면 길이 2.5~14초",
+          "ok": true,
+          "detail": "3.5초"
+        }
+      ],
+      "status": "review",
+      "memo": "",
+      "version": 1,
+      "paragraph": "마지막으로 로봇이 서류를 정리하고 보고서를 만들어 줍니다."
+    }
+  ],
+  "model": "opus",
+  "engine": "claude",
+  "request": "",
+  "keyword": "",
+  "jobId": "job_mxlr327gl9mw",
+  "totalSec": 15.2,
+  "duration": 10.9
+}

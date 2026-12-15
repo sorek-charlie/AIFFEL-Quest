@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>소렉스튜디오 — 에이전트 · 하네스 구성도</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Pretendard","Malgun Gothic","Apple SD Gothic Neo",sans-serif;background:#f4f4f2;color:#161616;padding:36px}
+.sheet{max-width:1480px;margin:0 auto;background:#fff;border-radius:20px;padding:40px 44px;box-shadow:0 10px 40px rgba(0,0,0,.06)}
+h1{font-size:30px;letter-spacing:-.6px}
+.sub{color:#6b6b6b;margin:8px 0 26px;font-size:15px;line-height:1.6}
+.answer{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:30px}
+.answer div{background:#f6f6f4;border-radius:12px;padding:16px 18px;font-size:14px;line-height:1.6}
+.answer b{display:block;font-size:15px;margin-bottom:4px}
+.layout{display:grid;grid-template-columns:1fr 330px;gap:26px}
+.harness{border:2.5px dashed #9a8cf0;border-radius:18px;padding:22px 22px 18px;position:relative;background:#fbfaff}
+.harness>.tag{position:absolute;top:-14px;left:20px;background:#7c5cff;color:#fff;font-size:13px;font-weight:700;padding:4px 12px;border-radius:8px}
+.lane{display:flex;align-items:stretch;gap:0;margin-top:8px}
+.box{border-radius:14px;padding:14px 16px;font-size:13.5px;line-height:1.5;background:#fff;border:1.5px solid #ddd}
+.box h3{font-size:15.5px;margin-bottom:4px}
+.box .f{font-family:Consolas,monospace;font-size:12px;color:#7a7a7a}
+.arrow{align-self:center;width:38px;text-align:center;color:#999;font-size:22px;flex:none}
+.user{background:#111;color:#fff;border-color:#111}
+.user .f{color:#bbb}
+.orch{background:#fff4ea;border-color:#e8833a}
+.llm{background:#efe9ff;border-color:#7c5cff}
+.code{background:#eef7f1;border-color:#22a565}
+.store{background:#eef3fb;border-color:#5b8def}
+.grow{flex:1}
+.row2{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:16px}
+.loop{margin-top:10px;font-size:13px;color:#c2410c;text-align:center;font-weight:600}
+.axes{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:22px}
+.axis{border-radius:12px;padding:12px 13px;font-size:12.5px;line-height:1.55;background:#fff;border:1.5px solid #e4e4e4}
+.axis b{display:block;font-size:14px;margin-bottom:4px}
+.axis i{font-style:normal;display:inline-block;font-size:11px;background:#7c5cff;color:#fff;border-radius:6px;padding:1px 7px;margin-bottom:6px}
+.side h2{font-size:17px;margin-bottom:10px}
+.part{border-left:4px solid #7c5cff;background:#f8f8f7;border-radius:0 10px 10px 0;padding:10px 14px;margin-bottom:9px;font-size:13px;line-height:1.55}
+.part b{font-size:14px}
+.legend{display:flex;gap:16px;flex-wrap:wrap;margin-top:22px;font-size:12.5px;color:#555}
+.legend span{display:flex;align-items:center;gap:6px}
+.legend em{width:14px;height:14px;border-radius:4px;display:inline-block;border:1.5px solid}
+.note{margin-top:18px;font-size:13px;color:#6b6b6b;line-height:1.6;background:#fffbea;border-radius:10px;padding:12px 16px}
+</style></head><body><div class="sheet">
+<h1>소렉스튜디오 — 에이전트 · 하네스 구성도</h1>
+<p class="sub">원고 → 기획 → 생성 → 검증 → 저장. 모델(Claude)은 바깥 구조(하네스) 안에서 "장면 명세 작성"만 맡고, 나머지 흐름·검사·기록은 코드가 강제합니다.</p>
+
+<div class="answer">
+  <div><b>Q. 메인+서브? 멀티에이전트?</b>둘 다 아닙니다. <b style="display:inline">코드 오케스트레이터 + LLM 생성 담당 1개 + 스크립트 검증자</b> 구조입니다. 강의 4장의 "담당–검증 짝(생성·검증 패턴)"을 가장 작게 구현한 형태입니다.</div>
+  <div><b>Q. 서브에이전트 파일은?</b><code>.claude/agents/</code>의 scene-writer·scene-verifier는 역할 정의서입니다. 실제 실행에서는 서버가 Claude를 직접 부르고(writer), 검증은 LLM이 아니라 <code>verify.js</code>가 판정합니다.</div>
+  <div><b>Q. 하네스 구성품은?</b>권한 · 도구 · 검증 · 상태 · 관측의 5축(교재 정의) + 지침(CLAUDE.md·SKILL.md). 아래 점선 상자 전체가 하네스입니다.</div>
+</div>
+
+<div class="layout"><div>
+<div class="harness"><span class="tag">하네스 (server.js + agent/*) — 모델 바깥의 구조</span>
+  <div class="lane">
+    <div class="box user" style="width:170px"><h3>사용자 · 대시보드</h3>새 영상 만들기 · 수정 요청 · 확정/검토/수정<div class="f">public/app.js</div></div>
+    <div class="arrow">→</div>
+    <div class="box orch grow"><h3>① 오케스트레이터 (메인 · 코드)</h3>작업 큐 1개씩 실행 · 원고를 문단=장면으로 분할 · 6.5자/초로 타임코드 계산 · 각 단계 호출 · 취소 처리<div class="f">agent/pipeline.js</div></div>
+    <div class="arrow">→</div>
+    <div class="box llm" style="width:250px"><h3>② 생성 담당 (LLM)</h3>Claude Code <code>claude -p --model opus</code> 또는 Codex <code>codex exec</code> (실행 엔진에서 선택)<br>입력: 원고 + SKILL.md + 편집 기억<br>출력: 장면 명세 JSON만<div class="f">역할 정의: .claude/agents/scene-writer.md</div></div>
+  </div>
+  <div class="row2">
+    <div class="box code"><h3>③ 렌더러 (도구)</h3>명세 → 1920×1080 HTML 모션. 스타일 5종 × 기법 7종(사진 포함), 1.5초마다 새 움직임 자동 배치<div class="f">agent/render.js</div></div>
+    <div class="box code"><h3>④ 검증자 (스크립트)</h3>PASS / REDO 판정: 줌 ≥1 · 멈춤 ≤1.5초 · 장면 번호 없음 · 세이프존 6% · 글자 ≥28px · 길이 2.5~14초<div class="f">agent/verify.js · 역할: scene-verifier.md</div></div>
+    <div class="box store"><h3>⑤ 저장 · 상태</h3>장면 클립 · 원고 · meta.json · versions(되돌리기) / 영상·작업·기억 DB<div class="f">projects/ · data/*.json</div></div>
+  </div>
+  <div class="row2" style="grid-template-columns:1fr 1fr">
+    <div class="box store"><h3>이미지 DB (말을 이미지로)</h3>주제 폴더 25개 · 약 1000장. 명세의 imageQuery로 태그 검색 → 장면에 사진을 넣고 출처를 credits.txt로 저장<div class="f">imagedb/ · index.json · agent/imagedb.js</div></div>
+    <div class="box llm"><h3>Codex 이미지 생성 (두 번째 모델)</h3>DB에 맞는 사진이 없으면 Claude가 쓴 imagePrompt로 <code>codex exec</code>가 그림을 생성 → 'Codex생성' 폴더에 등록, 다음부터 재사용<div class="f">imagedb.generateWithCodex</div></div>
+  </div>
+  <div class="loop">↺ REDO면 ③ 재생성으로 되돌림 — 재시도 상한 2회, 넘으면 WARN과 함께 저장 (무한 핑퐁 방지)</div>
+  <div class="row2" style="grid-template-columns:1fr 1fr">
+    <div class="box llm"><h3>수정 요청 루프</h3>클립 메모 → 이전 버전 보관 → Claude가 수정 명세 + <b>일반 규칙 한 문장</b> 반환 → 렌더·검증 → 편집 기억에 규칙 저장</div>
+    <div class="box store"><h3>편집 기억 (누적 학습)</h3>쌓인 규칙(최근 60줄)이 다음 모든 생성·수정 프롬프트에 자동 주입 → 쓸수록 품질이 올라가는 구조<div class="f">data/memory.json</div></div>
+  </div>
+  <div class="axes">
+    <div class="axis"><i>권한</i><b>할 수 있는 것 제한</b>Claude는 텍스트(JSON)만 출력, 파일·명령 도구 없음. 서버는 127.0.0.1에서만 열림, 결과는 폴더 안에만 저장</div>
+    <div class="axis"><i>도구</i><b>손발</b>render.js(렌더), 이미지 DB 검색, Codex 이미지 생성, 폴더 열기, 되돌리기. Claude 실패 시 로컬 엔진으로 자동 전환</div>
+    <div class="axis"><i>검증</i><b>기계적 강제</b>verify.js 6개 규칙 + 재시도 상한 2회. 사람 눈이 아니라 스크립트가 판정</div>
+    <div class="axis"><i>상태</i><b>기억 · 파일</b>data/*.json, 편집 기억, versions/, meta.json. 대화가 아니라 파일로 남음</div>
+    <div class="axis"><i>관측</i><b>실행 기록</b>작업 로그(단계별 시각), 대시보드 실시간 진행, 검증 결과 탭, 이력·분포</div>
+  </div>
+</div>
+<div class="legend"><span><em style="background:#fff4ea;border-color:#e8833a"></em>오케스트레이션(코드)</span><span><em style="background:#efe9ff;border-color:#7c5cff"></em>LLM(Claude Code)</span><span><em style="background:#eef7f1;border-color:#22a565"></em>결정적 도구·검증(스크립트)</span><span><em style="background:#eef3fb;border-color:#5b8def"></em>상태·저장</span></div>
+</div>
+
+<div class="side">
+  <h2>에이전트 5부품 (강의 3·4장)</h2>
+  <div class="part"><b>CLAUDE.md — 지침</b><br>의도·입력·출력·제약, 규칙. 폴더 루트</div>
+  <div class="part"><b>스킬 — 업무 매뉴얼</b><br>.claude/skills/motion-scene/SKILL.md. 명세 형식·기법 고르는 법. 매 호출 프롬프트에 포함</div>
+  <div class="part"><b>서브에이전트 — 담당·검증</b><br>scene-writer(생성), scene-verifier(검증) 역할 정의</div>
+  <div class="part"><b>검증 룰</b><br>verify.js — 통과/실패가 나오는 점검 수단</div>
+  <div class="part"><b>MCP / 외부 연결</b><br>MCP는 사용 안 함. 대신 두 가지만 밖과 연결: ① <code>tools/collect_images.py</code>가 Openverse에서 CC0·퍼블릭 도메인·CC BY 사진만 한 번 수집해 로컬 폴더로 저장 ② Codex CLI가 이미지 생성. 영상을 만들 때는 로컬 DB만 읽음</div>
+  <h2 style="margin-top:20px">결정적 vs 비결정적</h2>
+  <div class="part" style="border-color:#22a565"><b>결정적 (반드시 실행)</b><br>장면 분할, 타임코드, 렌더 배치, 검증 6규칙, 재시도 상한, 버전 보관</div>
+  <div class="part" style="border-color:#7c5cff"><b>비결정적 (모델 판단)</b><br>문단별 연출 기법·아이콘·강조·줌 선택, 이미지 검색어·생성 프롬프트, 수정 요청 해석, 학습 규칙 문장</div>
+  <div class="note">지금은 Claude(장면 명세) + Codex(이미지 생성) 두 모델이 각자 한 가지 일만 맡고, 순서는 코드가 정합니다. 진짜 멀티에이전트로 키우려면: 검증자도 LLM 리뷰어로 하나 더 두고(스크립트 검사 + 시각 리뷰), 레퍼런스 조사·썸네일 담당을 서브에이전트로 분리하면 됩니다.</div>
+</div></div>
+</div></body></html>

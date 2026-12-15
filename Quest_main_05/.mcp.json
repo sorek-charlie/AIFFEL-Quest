@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "photo-art": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["mcp/photo-art-server.js"]
+    }
+  }
+}

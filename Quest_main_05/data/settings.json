@@ -1,0 +1,9 @@
+{
+  "engine": "claude",
+  "model": "opus",
+  "claudeCmd": "claude",
+  "codexCmd": "codex",
+  "charsPerSec": 6.5,
+  "port": 4545,
+  "maxRetry": 2
+}

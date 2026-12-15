@@ -1,0 +1,293 @@
+{
+  "id": "vid_mxlr4ogzy0eq",
+  "folder": "2026-12-13_1213-이미지-테스트2-흑백인포그래픽",
+  "title": "이미지 테스트2",
+  "style": "mono",
+  "styleName": "흑백 인포그래픽",
+  "topic": "temp",
+  "date": "2026-12-13",
+  "createdAt": 1797160784867,
+  "updatedAt": 1797160874789,
+  "status": "done",
+  "archived": false,
+  "clips": [
+    {
+      "images": [
+        {
+          "id": "web_2faa6a8e2734",
+          "url": "/imagedb/%EC%84%9C%EB%B2%84%C2%B7%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0/2faa6a8e2734.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "Doug Letterman",
+          "landingUrl": "https://www.flickr.com/photos/47335827@N00/4311944402",
+          "title": "Google's first server rack"
+        },
+        {
+          "id": "web_32cf50cd41f0",
+          "url": "/imagedb/%EC%84%9C%EB%B2%84%C2%B7%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0/32cf50cd41f0.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "QuakeCon",
+          "landingUrl": "https://www.flickr.com/photos/55146159@N00/9432563705",
+          "title": "MVC-250S.yossman.2000-08-02.quakecon2000.server-racks-go-online"
+        },
+        {
+          "id": "web_0018aca0fc2d",
+          "url": "/imagedb/%EC%84%9C%EB%B2%84%C2%B7%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0/0018aca0fc2d.jpg",
+          "kind": "web",
+          "license": "cc0",
+          "creator": "Derrick Coetzee from Berkeley, CA, USA",
+          "landingUrl": "https://commons.wikimedia.org/w/index.php?curid=17445570",
+          "title": "Technician with laptop working on server rack at NERSC"
+        },
+        {
+          "id": "web_0696b0425957",
+          "url": "/imagedb/%EC%84%9C%EB%B2%84%C2%B7%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0/0696b0425957.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "Eric Fischer",
+          "landingUrl": "https://www.flickr.com/photos/24431382@N03/6729743495",
+          "title": "Jason Scott with an Internet Archive server rack"
+        }
+      ],
+      "id": "01_00-00_데이터센터-서버-위의-AI",
+      "file": "scenes/01_00-00_데이터센터-서버-위의-AI.html",
+      "title": "데이터센터-서버-위의-AI",
+      "at": 0,
+      "duration": 3.9,
+      "size": 8577,
+      "spec": {
+        "title": "데이터센터-서버-위의-AI",
+        "layout": "photo",
+        "icons": [
+          "server",
+          "db",
+          "bolt"
+        ],
+        "count": 3,
+        "highlight": 0,
+        "keyword": "데이터센터",
+        "zoom": "out",
+        "useImages": true,
+        "imageQuery": "서버 데이터센터 랙",
+        "imagePrompt": "A vast modern data center aisle with endless rows of glowing server racks, cool blue lighting, no text or logos.",
+        "note": "서버 한 대에서 줌아웃해 수천 대 규모를 드러내 '밤낮없는 계산'의 스케일을 보탠다"
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "id": "zoom",
+          "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+          "ok": true,
+          "detail": "zoom=out"
+        },
+        {
+          "id": "still",
+          "label": "1.5초 이상 멈춤 없음",
+          "ok": true,
+          "detail": "최대 공백 1.20초"
+        },
+        {
+          "id": "number",
+          "label": "화면에 장면 번호 없음",
+          "ok": true,
+          "detail": "없음"
+        },
+        {
+          "id": "safe",
+          "label": "세이프 존(6%) 안",
+          "ok": true,
+          "detail": "모두 안쪽"
+        },
+        {
+          "id": "font",
+          "label": "키워드 글자 크기 ≥ 28px",
+          "ok": true,
+          "detail": "46px"
+        },
+        {
+          "id": "length",
+          "label": "장면 길이 2.5~14초",
+          "ok": true,
+          "detail": "3.9초"
+        }
+      ],
+      "status": "review",
+      "memo": "",
+      "version": 1,
+      "paragraph": "AI 에이전트는 데이터센터의 서버 위에서 돌아갑니다. 수천 대의 서버가 밤낮없이 계산을 합니다."
+    },
+    {
+      "images": [
+        {
+          "id": "web_003051de95fb",
+          "url": "/imagedb/%ED%9A%8C%EC%9D%98%C2%B7%ED%8C%80%EC%9B%8C%ED%81%AC/003051de95fb.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "Österreichisches Außenministerium",
+          "landingUrl": "https://www.flickr.com/photos/88775815@N04/16895639454",
+          "title": "Business meets Diplomacy"
+        },
+        {
+          "id": "web_039a02cdcc57",
+          "url": "/imagedb/%ED%9A%8C%EC%9D%98%C2%B7%ED%8C%80%EC%9B%8C%ED%81%AC/039a02cdcc57.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "Rotary Club of Nagpur",
+          "landingUrl": "https://www.flickr.com/photos/65145438@N07/16722711245",
+          "title": "Business Meeting"
+        }
+      ],
+      "id": "02_00-06_노트북-코딩과-팀-회의",
+      "file": "scenes/02_00-06_노트북-코딩과-팀-회의.html",
+      "title": "노트북-코딩과-팀-회의",
+      "at": 6.5,
+      "duration": 3.5,
+      "size": 7939,
+      "spec": {
+        "title": "노트북-코딩과-팀-회의",
+        "layout": "compare",
+        "icons": [
+          "terminal",
+          "user"
+        ],
+        "count": 3,
+        "highlight": 1,
+        "keyword": "개발과 회의",
+        "zoom": "in",
+        "useImages": true,
+        "imageQuery": "노트북 코드 회의 팀워크",
+        "imagePrompt": "A developer typing code on a laptop at a desk beside a small team discussing around a meeting table, natural light, no text or logos.",
+        "note": "개인 작업(코드)과 팀 작업(방향 결정)을 나란히 두고 결론 쪽인 회의 패널로 줌인한다"
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "id": "zoom",
+          "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+          "ok": true,
+          "detail": "zoom=in"
+        },
+        {
+          "id": "still",
+          "label": "1.5초 이상 멈춤 없음",
+          "ok": true,
+          "detail": "최대 공백 1.20초"
+        },
+        {
+          "id": "number",
+          "label": "화면에 장면 번호 없음",
+          "ok": true,
+          "detail": "없음"
+        },
+        {
+          "id": "safe",
+          "label": "세이프 존(6%) 안",
+          "ok": true,
+          "detail": "모두 안쪽"
+        },
+        {
+          "id": "font",
+          "label": "키워드 글자 크기 ≥ 28px",
+          "ok": true,
+          "detail": "46px"
+        },
+        {
+          "id": "length",
+          "label": "장면 길이 2.5~14초",
+          "ok": true,
+          "detail": "3.5초"
+        }
+      ],
+      "status": "review",
+      "memo": "",
+      "version": 1,
+      "paragraph": "개발자는 노트북 앞에서 코드를 짜고, 팀은 회의실에서 방향을 정합니다."
+    },
+    {
+      "images": [
+        {
+          "id": "codex_mxlr4ykmpb3",
+          "url": "/imagedb/Codex%EC%83%9D%EC%84%B1/cx_mxlr4ykmpb3.png",
+          "kind": "codex",
+          "license": "codex-generated",
+          "creator": "Codex (OpenAI 이미지 생성)",
+          "title": "A sleepy cat dozing on a sunny windowsill next to a steaming coffee cup in the warm afternoon light, no text or logos."
+        }
+      ],
+      "id": "03_00-11_창가에서-조는-고양이",
+      "file": "scenes/03_00-11_창가에서-조는-고양이.html",
+      "title": "창가에서-조는-고양이",
+      "at": 11.2,
+      "duration": 3.5,
+      "size": 8073,
+      "spec": {
+        "title": "창가에서-조는-고양이",
+        "layout": "photo",
+        "icons": [
+          "clock",
+          "image",
+          "user"
+        ],
+        "count": 3,
+        "highlight": -1,
+        "keyword": "지친 오후",
+        "zoom": "pan",
+        "useImages": true,
+        "imageQuery": "고양이 창가 커피",
+        "imagePrompt": "A sleepy cat dozing on a sunny windowsill next to a steaming coffee cup in the warm afternoon light, no text or logos.",
+        "note": "DB에 없는 고양이 장면이라 Codex로 생성하고, 느린 팬으로 나른한 오후 분위기를 보탠다"
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "id": "zoom",
+          "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+          "ok": true,
+          "detail": "zoom=pan"
+        },
+        {
+          "id": "still",
+          "label": "1.5초 이상 멈춤 없음",
+          "ok": true,
+          "detail": "최대 공백 1.20초"
+        },
+        {
+          "id": "number",
+          "label": "화면에 장면 번호 없음",
+          "ok": true,
+          "detail": "없음"
+        },
+        {
+          "id": "safe",
+          "label": "세이프 존(6%) 안",
+          "ok": true,
+          "detail": "모두 안쪽"
+        },
+        {
+          "id": "font",
+          "label": "키워드 글자 크기 ≥ 28px",
+          "ok": true,
+          "detail": "46px"
+        },
+        {
+          "id": "length",
+          "label": "장면 길이 2.5~14초",
+          "ok": true,
+          "detail": "3.5초"
+        }
+      ],
+      "status": "review",
+      "memo": "",
+      "version": 1,
+      "paragraph": "지친 오후, 고양이 한 마리가 창가에서 커피잔 옆에 앉아 졸고 있습니다."
+    }
+  ],
+  "model": "opus",
+  "engine": "claude",
+  "request": "",
+  "keyword": "",
+  "jobId": "job_mxlr4ogzopth",
+  "totalSec": 15.8,
+  "duration": 10.9
+}

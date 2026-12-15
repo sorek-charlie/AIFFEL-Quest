@@ -1,0 +1,413 @@
+{
+  "id": "vid_mxlpx1rviznz",
+  "folder": "2026-12-13_1213-클로드코드-에이전트-구조-아이코닉",
+  "title": "클로드코드 에이전트 구조",
+  "style": "iconic",
+  "styleName": "아이코닉",
+  "topic": "MCP",
+  "date": "2026-12-13",
+  "createdAt": 1797158749243,
+  "updatedAt": 1797158749468,
+  "status": "done",
+  "archived": false,
+  "clips": [
+    {
+      "id": "01_00-00_에이전트는-결과를-뽑는-도구가-아니라",
+      "file": "scenes/01_00-00_에이전트는-결과를-뽑는-도구가-아니라.html",
+      "title": "에이전트는-결과를-뽑는-도구가-아니라",
+      "at": 0,
+      "duration": 2.9,
+      "size": 8708,
+      "spec": {
+        "title": "에이전트는-결과를-뽑는-도구가-아니라",
+        "layout": "stack",
+        "icons": [
+          "gear",
+          "check",
+          "chart"
+        ],
+        "count": 6,
+        "highlight": 1,
+        "keyword": "",
+        "zoom": "in",
+        "note": "로컬 엔진 자동 연출"
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "id": "zoom",
+          "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+          "ok": true,
+          "detail": "zoom=in"
+        },
+        {
+          "id": "still",
+          "label": "1.5초 이상 멈춤 없음",
+          "ok": true,
+          "detail": "최대 공백 0.49초"
+        },
+        {
+          "id": "number",
+          "label": "화면에 장면 번호 없음",
+          "ok": true,
+          "detail": "없음"
+        },
+        {
+          "id": "safe",
+          "label": "세이프 존(6%) 안",
+          "ok": true,
+          "detail": "모두 안쪽"
+        },
+        {
+          "id": "font",
+          "label": "키워드 글자 크기 ≥ 28px",
+          "ok": true,
+          "detail": "키워드 없음"
+        },
+        {
+          "id": "length",
+          "label": "장면 길이 2.5~14초",
+          "ok": true,
+          "detail": "2.9초"
+        }
+      ],
+      "status": "review",
+      "memo": "",
+      "version": 1,
+      "paragraph": "에이전트는 결과를 한 번 뽑는 도구가 아니라, 규칙과 검증이 쌓일수록 좋아지는 일하는 구조입니다."
+    },
+    {
+      "id": "02_00-06_요청이-들어오면-에이전트는-CLAUD",
+      "file": "scenes/02_00-06_요청이-들어오면-에이전트는-CLAUD.html",
+      "title": "요청이-들어오면-에이전트는-CLAUD",
+      "at": 6.5,
+      "duration": 4.8,
+      "size": 7278,
+      "spec": {
+        "title": "요청이-들어오면-에이전트는-CLAUD",
+        "layout": "flow",
+        "icons": [
+          "chart",
+          "server",
+          "gear",
+          "check"
+        ],
+        "count": 3,
+        "highlight": 2,
+        "keyword": "",
+        "zoom": "out",
+        "note": "로컬 엔진 자동 연출"
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "id": "zoom",
+          "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+          "ok": true,
+          "detail": "zoom=out"
+        },
+        {
+          "id": "still",
+          "label": "1.5초 이상 멈춤 없음",
+          "ok": true,
+          "detail": "최대 공백 0.70초"
+        },
+        {
+          "id": "number",
+          "label": "화면에 장면 번호 없음",
+          "ok": true,
+          "detail": "없음"
+        },
+        {
+          "id": "safe",
+          "label": "세이프 존(6%) 안",
+          "ok": true,
+          "detail": "모두 안쪽"
+        },
+        {
+          "id": "font",
+          "label": "키워드 글자 크기 ≥ 28px",
+          "ok": true,
+          "detail": "키워드 없음"
+        },
+        {
+          "id": "length",
+          "label": "장면 길이 2.5~14초",
+          "ok": true,
+          "detail": "4.8초"
+        }
+      ],
+      "status": "review",
+      "memo": "",
+      "version": 1,
+      "paragraph": "요청이 들어오면 에이전트는 CLAUDE.md 지침을 먼저 읽고, MCP로 바깥 데이터를 가져오고, 스킬 매뉴얼대로 일한 다음, 검증 룰에 걸리면 되돌아갑니다."
+    },
+    {
+      "id": "03_00-17_수십-개의-오픈소스-가운데-매일",
+      "file": "scenes/03_00-17_수십-개의-오픈소스-가운데-매일.html",
+      "title": "수십-개의-오픈소스-가운데-매일",
+      "at": 17.2,
+      "duration": 3.3,
+      "size": 12783,
+      "spec": {
+        "title": "수십-개의-오픈소스-가운데-매일",
+        "layout": "grid",
+        "icons": [
+          "clock",
+          "github",
+          "github"
+        ],
+        "count": 8,
+        "highlight": 1,
+        "keyword": "",
+        "zoom": "pan",
+        "note": "로컬 엔진 자동 연출"
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "id": "zoom",
+          "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+          "ok": true,
+          "detail": "zoom=pan"
+        },
+        {
+          "id": "still",
+          "label": "1.5초 이상 멈춤 없음",
+          "ok": true,
+          "detail": "최대 공백 0.51초"
+        },
+        {
+          "id": "number",
+          "label": "화면에 장면 번호 없음",
+          "ok": true,
+          "detail": "없음"
+        },
+        {
+          "id": "safe",
+          "label": "세이프 존(6%) 안",
+          "ok": true,
+          "detail": "모두 안쪽"
+        },
+        {
+          "id": "font",
+          "label": "키워드 글자 크기 ≥ 28px",
+          "ok": true,
+          "detail": "키워드 없음"
+        },
+        {
+          "id": "length",
+          "label": "장면 길이 2.5~14초",
+          "ok": true,
+          "detail": "3.3초"
+        }
+      ],
+      "status": "review",
+      "memo": "",
+      "version": 1,
+      "paragraph": "수십 개의 오픈소스 가운데 매일 쓰는 것은 딱 다섯 개뿐이었습니다. 많은 도구 중에 무엇을 고를지가 먼저입니다."
+    },
+    {
+      "id": "04_00-24_챗봇은-매번-사람이-확인하고-에이전트",
+      "file": "scenes/04_00-24_챗봇은-매번-사람이-확인하고-에이전트.html",
+      "title": "챗봇은-매번-사람이-확인하고-에이전트",
+      "at": 24.5,
+      "duration": 3.3,
+      "size": 8460,
+      "spec": {
+        "title": "챗봇은-매번-사람이-확인하고-에이전트",
+        "layout": "stack",
+        "icons": [
+          "user",
+          "check",
+          "check"
+        ],
+        "count": 6,
+        "highlight": 2,
+        "keyword": "",
+        "zoom": "in",
+        "note": "로컬 엔진 자동 연출"
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "id": "zoom",
+          "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+          "ok": true,
+          "detail": "zoom=in"
+        },
+        {
+          "id": "still",
+          "label": "1.5초 이상 멈춤 없음",
+          "ok": true,
+          "detail": "최대 공백 0.55초"
+        },
+        {
+          "id": "number",
+          "label": "화면에 장면 번호 없음",
+          "ok": true,
+          "detail": "없음"
+        },
+        {
+          "id": "safe",
+          "label": "세이프 존(6%) 안",
+          "ok": true,
+          "detail": "모두 안쪽"
+        },
+        {
+          "id": "font",
+          "label": "키워드 글자 크기 ≥ 28px",
+          "ok": true,
+          "detail": "키워드 없음"
+        },
+        {
+          "id": "length",
+          "label": "장면 길이 2.5~14초",
+          "ok": true,
+          "detail": "3.3초"
+        }
+      ],
+      "status": "review",
+      "memo": "",
+      "version": 1,
+      "paragraph": "챗봇은 매번 사람이 확인하고, 에이전트는 쓸수록 사람의 손이 덜 갑니다. 같은 결과라도 일하는 방식이 다릅니다."
+    },
+    {
+      "id": "05_00-31_캐러셀과-모션을-만들-때마다-이미지와",
+      "file": "scenes/05_00-31_캐러셀과-모션을-만들-때마다-이미지와.html",
+      "title": "캐러셀과-모션을-만들-때마다-이미지와",
+      "at": 31.8,
+      "duration": 2.7,
+      "size": 8718,
+      "spec": {
+        "title": "캐러셀과-모션을-만들-때마다-이미지와",
+        "layout": "stack",
+        "icons": [
+          "folder",
+          "image",
+          "db"
+        ],
+        "count": 6,
+        "highlight": 1,
+        "keyword": "",
+        "zoom": "out",
+        "note": "로컬 엔진 자동 연출"
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "id": "zoom",
+          "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+          "ok": true,
+          "detail": "zoom=out"
+        },
+        {
+          "id": "still",
+          "label": "1.5초 이상 멈춤 없음",
+          "ok": true,
+          "detail": "최대 공백 0.46초"
+        },
+        {
+          "id": "number",
+          "label": "화면에 장면 번호 없음",
+          "ok": true,
+          "detail": "없음"
+        },
+        {
+          "id": "safe",
+          "label": "세이프 존(6%) 안",
+          "ok": true,
+          "detail": "모두 안쪽"
+        },
+        {
+          "id": "font",
+          "label": "키워드 글자 크기 ≥ 28px",
+          "ok": true,
+          "detail": "키워드 없음"
+        },
+        {
+          "id": "length",
+          "label": "장면 길이 2.5~14초",
+          "ok": true,
+          "detail": "2.7초"
+        }
+      ],
+      "status": "review",
+      "memo": "",
+      "version": 1,
+      "paragraph": "캐러셀과 모션을 만들 때마다 이미지와 장면이 폴더에 쌓이고, 편집 기억도 함께 누적됩니다."
+    },
+    {
+      "id": "06_00-37_로컬호스트-대시보드-화면에서-버튼만",
+      "file": "scenes/06_00-37_로컬호스트-대시보드-화면에서-버튼만.html",
+      "title": "로컬호스트-대시보드-화면에서-버튼만",
+      "at": 37.8,
+      "duration": 2.5,
+      "size": 7357,
+      "spec": {
+        "title": "로컬호스트-대시보드-화면에서-버튼만",
+        "layout": "browser",
+        "icons": [
+          "search",
+          "doc",
+          "mail"
+        ],
+        "count": 4,
+        "highlight": 2,
+        "keyword": "",
+        "zoom": "pan",
+        "note": "로컬 엔진 자동 연출"
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "id": "zoom",
+          "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+          "ok": true,
+          "detail": "zoom=pan"
+        },
+        {
+          "id": "still",
+          "label": "1.5초 이상 멈춤 없음",
+          "ok": true,
+          "detail": "최대 공백 0.60초"
+        },
+        {
+          "id": "number",
+          "label": "화면에 장면 번호 없음",
+          "ok": true,
+          "detail": "없음"
+        },
+        {
+          "id": "safe",
+          "label": "세이프 존(6%) 안",
+          "ok": true,
+          "detail": "모두 안쪽"
+        },
+        {
+          "id": "font",
+          "label": "키워드 글자 크기 ≥ 28px",
+          "ok": true,
+          "detail": "키워드 없음"
+        },
+        {
+          "id": "length",
+          "label": "장면 길이 2.5~14초",
+          "ok": true,
+          "detail": "2.5초"
+        }
+      ],
+      "status": "review",
+      "memo": "",
+      "version": 1,
+      "paragraph": "로컬호스트 대시보드 화면에서 버튼만 누르면 에이전트에게 일을 시킬 수 있습니다."
+    }
+  ],
+  "model": "로컬 엔진",
+  "engine": "local",
+  "request": "",
+  "keyword": "",
+  "jobId": "job_mxlpx1rvyz9f",
+  "totalSec": 43.2,
+  "duration": 19.5
+}

@@ -1,0 +1,22 @@
+{
+  "name": "rain-studio-local",
+  "version": "1.0.0",
+  "private": true,
+  "description": "소렉스튜디오 — 원고로 모션을 만드는 로컬 대시보드 에이전트 (Claude Code 연동)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "start:tunnel": "node server.js --mode tunnel",
+    "start:api": "node server.js --mode api",
+    "start:demo": "node server.js --mode demo",
+    "verify": "node agent/verify.js",
+    "art": "python tools/artify.py",
+    "mcp:photo-art": "node mcp/photo-art-server.js",
+    "pdf": "node tools/build_diagram_pdf.js",
+    "github:check": "node tools/github_sync.js",
+    "tunnel": "tools\\start_tunnel.cmd",
+    "build:exe": "tools\\build_exe.cmd",
+    "eval": "node tools/eval.js"
+  },
+  "engines": { "node": ">=18" }
+}

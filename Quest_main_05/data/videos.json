@@ -1,0 +1,2672 @@
+[
+  {
+    "id": "vid_mxluhg3mhweg",
+    "folder": "2026-12-13_1213-제목없음-아이코닉",
+    "title": "제목없음",
+    "style": "iconic",
+    "styleName": "아이코닉",
+    "topic": "temp",
+    "date": "2026-12-13",
+    "createdAt": 1797166419394,
+    "updatedAt": 1797166525295,
+    "status": "done",
+    "archived": false,
+    "clips": [
+      {
+        "images": [
+          {
+            "id": "codex_mxlr4ykmpb3",
+            "url": "/imagedb/Codex%EC%83%9D%EC%84%B1/cx_mxlr4ykmpb3.png",
+            "kind": "codex",
+            "license": "codex-generated",
+            "creator": "Codex (OpenAI 이미지 생성)",
+            "title": "A sleepy cat dozing on a sunny windowsill next to a steaming coffee cup in the warm afternoon light, no text or logos."
+          }
+        ],
+        "id": "01_00-00_창틀-고양이-표현주의-유화",
+        "file": "scenes/01_00-00_창틀-고양이-표현주의-유화.html",
+        "title": "창틀-고양이-표현주의-유화",
+        "at": 0,
+        "duration": 10.3,
+        "size": 8588,
+        "spec": {
+          "title": "창틀-고양이-표현주의-유화",
+          "layout": "photo",
+          "icons": [
+            "image",
+            "bolt",
+            "gear"
+          ],
+          "count": 3,
+          "highlight": 0,
+          "keyword": "표현주의 유화",
+          "zoom": "in",
+          "note": "실제 고양이 사진 대신 원고가 묘사한 표현주의 유화 그림 자체를 크게 보여 주고, 켄 번즈 줌인으로 소용돌이치는 털 붓터치에 다가가 말로만 듣던 화풍을 눈으로 이해시킨다",
+          "useImages": true,
+          "imageQuery": "표현주의 유화 고양이 그림",
+          "imagePrompt": "An expressionist oil painting on canvas of a cat lounging lazily on a windowsill, thick visible impasto brushstrokes, fur rendered in dynamic swirling strokes, bold saturated contrasting colors, distorted abstracted window frame and background in early 20th-century expressionist style, painterly texture filling the whole frame, no text or logos."
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=in"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "10.3초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 2,
+        "paragraph": "창틀에서 나른하게 쉬고 있는 고양이를 생동감 넘치는 유화로 그려보세요. 왜곡되고 표현력 있는 붓터치와 대담하고 선명한 색상으로 표현하세요. 고양이의 털은 역동적이고 소용돌이치는 붓터치로 표현하고, 창틀과 배경은 20세기 표현주의 스타일로 추상화하세요.",
+        "history": [
+          {
+            "version": 1,
+            "file": "versions/01_00-00_창틀-고양이-표현주의-유화_v1.html",
+            "spec": {
+              "title": "창틀-고양이-표현주의-유화",
+              "layout": "photo",
+              "icons": [
+                "image",
+                "bolt",
+                "gear"
+              ],
+              "count": 3,
+              "highlight": 0,
+              "keyword": "표현주의 유화",
+              "zoom": "in",
+              "note": "완성될 그림의 모습을 사진으로 크게 보여 주고, 켄 번즈 줌인으로 소용돌이치는 붓터치 질감에 다가가 말로만 듣던 화풍을 눈으로 이해시킨다",
+              "useImages": true,
+              "imageQuery": "고양이 창틀 유화 그림",
+              "imagePrompt": "A vivid expressionist oil painting of a cat lounging lazily on a windowsill, with distorted, expressive swirling brushstrokes in the fur, bold saturated colors, and an abstracted early 20th-century expressionist window frame and background, no text or logos."
+            },
+            "at": 1797166513858
+          }
+        ]
+      }
+    ],
+    "model": "opus",
+    "engine": "claude",
+    "account": "acc_mxoicuiat586",
+    "purpose": "broll",
+    "startPct": "",
+    "endPct": "",
+    "request": "",
+    "keyword": "",
+    "jobId": "job_mxluhg3mhcpf",
+    "totalSec": 17.2,
+    "duration": 10.3
+  },
+  {
+    "id": "vid_mxluhg3kmr0o",
+    "folder": "2026-12-13_1213-제목없음-퍼플릭",
+    "title": "제목없음",
+    "style": "puplic",
+    "styleName": "퍼플릭",
+    "topic": "temp",
+    "date": "2026-12-13",
+    "createdAt": 1797166419392,
+    "updatedAt": 1797166440228,
+    "status": "done",
+    "archived": false,
+    "clips": [
+      {
+        "images": [
+          {
+            "id": "codex_mxlr4ykmpb3",
+            "url": "/imagedb/Codex%EC%83%9D%EC%84%B1/cx_mxlr4ykmpb3.png",
+            "kind": "codex",
+            "license": "codex-generated",
+            "creator": "Codex (OpenAI 이미지 생성)",
+            "title": "A sleepy cat dozing on a sunny windowsill next to a steaming coffee cup in the warm afternoon light, no text or logos."
+          }
+        ],
+        "id": "01_00-00_창틀-고양이-유화-그리기",
+        "file": "scenes/01_00-00_창틀-고양이-유화-그리기.html",
+        "title": "창틀-고양이-유화-그리기",
+        "at": 0,
+        "duration": 10.3,
+        "size": 8586,
+        "spec": {
+          "title": "창틀-고양이-유화-그리기",
+          "layout": "photo",
+          "icons": [
+            "image",
+            "bolt",
+            "gear"
+          ],
+          "count": 3,
+          "highlight": 0,
+          "keyword": "표현주의 고양이 유화",
+          "zoom": "in",
+          "note": "훅 장면이라 완성된 표현주의 유화 한 장을 크게 보여 준다. 소용돌이치는 털 붓터치 쪽으로 켄 번즈 줌인을 해서 원고의 '역동적인 붓터치'를 눈으로 보이게 하고, 보조 카드 3장으로 이미지·대담한 색·스타일 변환을 짚는다.",
+          "useImages": true,
+          "imageQuery": "고양이 유화 창틀 그림",
+          "imagePrompt": "A vivid expressionist oil painting of a cat lounging lazily on a sunlit windowsill, with distorted, expressive swirling brushstrokes in the fur, bold saturated colors, and an abstracted early 20th-century expressionist window frame and background, no text or logos."
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=in"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "10.3초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "창틀에서 나른하게 쉬고 있는 고양이를 생동감 넘치는 유화로 그려보세요. 왜곡되고 표현력 있는 붓터치와 대담하고 선명한 색상으로 표현하세요. 고양이의 털은 역동적이고 소용돌이치는 붓터치로 표현하고, 창틀과 배경은 20세기 표현주의 스타일로 추상화하세요."
+      }
+    ],
+    "model": "opus",
+    "engine": "claude",
+    "account": "acc_mxoicuiat586",
+    "purpose": "broll",
+    "startPct": "",
+    "endPct": "",
+    "request": "",
+    "keyword": "",
+    "jobId": "job_mxluhg3kwidz",
+    "totalSec": 17.2,
+    "duration": 10.3
+  },
+  {
+    "id": "vid_mxluhg3hzuzq",
+    "folder": "2026-12-13_1213-제목없음-파스텔",
+    "title": "제목없음",
+    "style": "pastel",
+    "styleName": "파스텔",
+    "topic": "temp",
+    "date": "2026-12-13",
+    "createdAt": 1797166419389,
+    "updatedAt": 1797166450111,
+    "status": "done",
+    "archived": false,
+    "clips": [
+      {
+        "images": [
+          {
+            "id": "codex_mxlr4ykmpb3",
+            "url": "/imagedb/Codex%EC%83%9D%EC%84%B1/cx_mxlr4ykmpb3.png",
+            "kind": "codex",
+            "license": "codex-generated",
+            "creator": "Codex (OpenAI 이미지 생성)",
+            "title": "A sleepy cat dozing on a sunny windowsill next to a steaming coffee cup in the warm afternoon light, no text or logos."
+          }
+        ],
+        "id": "01_00-00_창틀-고양이-표현주의-유화",
+        "file": "scenes/01_00-00_창틀-고양이-표현주의-유화.html",
+        "title": "창틀-고양이-표현주의-유화",
+        "at": 0,
+        "duration": 10.3,
+        "size": 8491,
+        "spec": {
+          "title": "창틀-고양이-표현주의-유화",
+          "layout": "photo",
+          "icons": [
+            "image",
+            "bolt",
+            "gear"
+          ],
+          "count": 3,
+          "highlight": 0,
+          "keyword": "표현주의 유화 고양이",
+          "zoom": "in",
+          "note": "훅 장면이라 그림 속 고양이로 천천히 줌인하고, 붓터치·색·배경 추상화 세 요소를 보조 카드로 차례로 띄운다",
+          "useImages": true,
+          "imageQuery": "고양이 창틀 유화 그림",
+          "imagePrompt": "A vivid expressionist oil painting of a cat lounging lazily on a windowsill, with swirling dynamic brushstrokes in its fur, bold saturated colors, and an abstracted distorted window frame and background in early 20th-century expressionist style, no text"
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=in"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "10.3초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "창틀에서 나른하게 쉬고 있는 고양이를 생동감 넘치는 유화로 그려보세요. 왜곡되고 표현력 있는 붓터치와 대담하고 선명한 색상으로 표현하세요. 고양이의 털은 역동적이고 소용돌이치는 붓터치로 표현하고, 창틀과 배경은 20세기 표현주의 스타일로 추상화하세요."
+      }
+    ],
+    "model": "opus",
+    "engine": "claude",
+    "account": "acc_mxoicuiat586",
+    "purpose": "broll",
+    "startPct": "",
+    "endPct": "",
+    "request": "",
+    "keyword": "",
+    "jobId": "job_mxluhg3hpejx",
+    "totalSec": 17.2,
+    "duration": 10.3
+  },
+  {
+    "id": "vid_mxluhg3ebo4g",
+    "folder": "2026-12-13_1213-제목없음-흑백인포그래픽",
+    "title": "제목없음",
+    "style": "mono",
+    "styleName": "흑백 인포그래픽",
+    "topic": "temp",
+    "date": "2026-12-13",
+    "createdAt": 1797166419386,
+    "updatedAt": 1797166460904,
+    "status": "done",
+    "archived": false,
+    "clips": [
+      {
+        "images": [
+          {
+            "id": "codex_mxlr4ykmpb3",
+            "url": "/imagedb/Codex%EC%83%9D%EC%84%B1/cx_mxlr4ykmpb3.png",
+            "kind": "codex",
+            "license": "codex-generated",
+            "creator": "Codex (OpenAI 이미지 생성)",
+            "title": "A sleepy cat dozing on a sunny windowsill next to a steaming coffee cup in the warm afternoon light, no text or logos."
+          }
+        ],
+        "id": "01_00-00_창틀-고양이-표현주의-유화",
+        "file": "scenes/01_00-00_창틀-고양이-표현주의-유화.html",
+        "title": "창틀-고양이-표현주의-유화",
+        "at": 0,
+        "duration": 10.3,
+        "size": 8427,
+        "spec": {
+          "title": "창틀-고양이-표현주의-유화",
+          "layout": "photo",
+          "icons": [
+            "image",
+            "bolt",
+            "search"
+          ],
+          "count": 3,
+          "highlight": 0,
+          "keyword": "표현주의 유화",
+          "zoom": "in",
+          "note": "훅 장면이라 고양이 유화를 크게 보여 주고 켄 번즈 줌인으로 소용돌이치는 붓터치까지 다가가 프롬프트가 만든 결과를 바로 이해시킨다",
+          "useImages": true,
+          "imageQuery": "고양이 유화 창틀 그림",
+          "imagePrompt": "A vivid expressionist oil painting of a cat lounging lazily on a windowsill, with distorted expressive brushstrokes, bold saturated colors, swirling dynamic fur texture, and an abstracted early 20th-century expressionist window frame and background, no text or logos."
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=in"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "46px"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "10.3초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "창틀에서 나른하게 쉬고 있는 고양이를 생동감 넘치는 유화로 그려보세요. 왜곡되고 표현력 있는 붓터치와 대담하고 선명한 색상으로 표현하세요. 고양이의 털은 역동적이고 소용돌이치는 붓터치로 표현하고, 창틀과 배경은 20세기 표현주의 스타일로 추상화하세요."
+      }
+    ],
+    "model": "opus",
+    "engine": "claude",
+    "account": "acc_mxoicuiat586",
+    "purpose": "broll",
+    "startPct": "",
+    "endPct": "",
+    "request": "",
+    "keyword": "",
+    "jobId": "job_mxluhg3ewb31",
+    "totalSec": 17.2,
+    "duration": 10.3
+  },
+  {
+    "id": "vid_mxlu1z8pei4s",
+    "folder": "2026-12-13_1213-코덱스-엔진-테스트2-흑백인포그래픽",
+    "title": "코덱스 엔진 테스트2",
+    "style": "mono",
+    "styleName": "흑백 인포그래픽",
+    "topic": "temp",
+    "date": "2026-12-13",
+    "createdAt": 1797165697705,
+    "updatedAt": 1797165748424,
+    "status": "done",
+    "archived": false,
+    "clips": [
+      {
+        "images": [
+          {
+            "id": "web_08db6e4c3c0b",
+            "url": "/imagedb/%EB%A9%94%EC%9D%BC%C2%B7%ED%8E%B8%EC%A7%80/08db6e4c3c0b.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "Aranami",
+            "landingUrl": "https://www.flickr.com/photos/51526368@N03/5115761269",
+            "title": "USPS logo on packaging display, APC in background"
+          },
+          {
+            "id": "web_0e41330e47c1",
+            "url": "/imagedb/%EB%A9%94%EC%9D%BC%C2%B7%ED%8E%B8%EC%A7%80/0e41330e47c1.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "oskay",
+            "landingUrl": "https://www.flickr.com/photos/17425845@N00/8515541118",
+            "title": "Important Envelopes 14"
+          },
+          {
+            "id": "web_19e390c3cfb3",
+            "url": "/imagedb/%EB%A9%94%EC%9D%BC%C2%B7%ED%8E%B8%EC%A7%80/19e390c3cfb3.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "InExtremiss",
+            "landingUrl": "https://www.flickr.com/photos/47896503@N06/4387663002",
+            "title": "SILVER BALLS SET"
+          },
+          {
+            "id": "web_25fcdd9d1698",
+            "url": "/imagedb/%EB%A9%94%EC%9D%BC%C2%B7%ED%8E%B8%EC%A7%80/25fcdd9d1698.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "Tim Pierce",
+            "landingUrl": "https://www.flickr.com/photos/48439369@N00/3941304064",
+            "title": "First sleepaway class trip"
+          },
+          {
+            "id": "web_29ac8fa88971",
+            "url": "/imagedb/%EB%A9%94%EC%9D%BC%C2%B7%ED%8E%B8%EC%A7%80/29ac8fa88971.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "Aranami",
+            "landingUrl": "https://www.flickr.com/photos/51526368@N03/5115760281",
+            "title": "Both Priority and Express Mail envelopes are here"
+          },
+          {
+            "id": "web_39311bf55481",
+            "url": "/imagedb/%EB%A9%94%EC%9D%BC%C2%B7%ED%8E%B8%EC%A7%80/39311bf55481.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "oskay",
+            "landingUrl": "https://www.flickr.com/photos/17425845@N00/8514420577",
+            "title": "Important Envelopes 15"
+          }
+        ],
+        "id": "01_00-00_메일이-쌓이고-시간이-흐름",
+        "file": "scenes/01_00-00_메일이-쌓이고-시간이-흐름.html",
+        "title": "메일이-쌓이고-시간이-흐름",
+        "at": 0,
+        "duration": 3.7,
+        "size": 8653,
+        "spec": {
+          "title": "메일이-쌓이고-시간이-흐름",
+          "layout": "stack",
+          "icons": [
+            "mail",
+            "mail",
+            "mail",
+            "clock"
+          ],
+          "count": 4,
+          "highlight": -1,
+          "keyword": "",
+          "zoom": "out",
+          "note": "첫 1.5초 안에 메일 카드가 쌓이기 시작하고, 화면이 넓어지면 옆에 나타난 시계의 바늘이 반 바퀴 돌아 일정 확인에 든 30분을 보여 준다.",
+          "useImages": true,
+          "imageQuery": "메일 편지 시계",
+          "imagePrompt": "A monochrome photograph of a tall stack of blank envelopes beside a numberless analog clock on a white desk, with no text or logos."
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=out"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "3.7초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "아침마다 메일함에는 수십 통의 메일이 쌓입니다. 일정 확인만 해도 30분이 훌쩍 지나갑니다."
+      },
+      {
+        "images": [
+          {
+            "id": "web_0965cae56bb7",
+            "url": "/imagedb/%EC%9D%BC%EC%A0%95%C2%B7%EC%BA%98%EB%A6%B0%EB%8D%94/0965cae56bb7.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "Pedronet",
+            "landingUrl": "https://www.flickr.com/photos/40271931@N00/331699037",
+            "title": "Advent Calendar"
+          },
+          {
+            "id": "web_09af88496d2a",
+            "url": "/imagedb/%EC%9D%BC%EC%A0%95%C2%B7%EC%BA%98%EB%A6%B0%EB%8D%94/09af88496d2a.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "aol_1979",
+            "landingUrl": "https://www.flickr.com/photos/16939576@N07/1806322521",
+            "title": "February (anime calendar)"
+          },
+          {
+            "id": "web_164f7130c611",
+            "url": "/imagedb/%EC%9D%BC%EC%A0%95%C2%B7%EC%BA%98%EB%A6%B0%EB%8D%94/164f7130c611.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "Joe Lanman",
+            "landingUrl": "https://www.flickr.com/photos/33843597@N00/366168841",
+            "title": "Calendar Card"
+          },
+          {
+            "id": "web_16db9d3a2dd7",
+            "url": "/imagedb/%EC%9D%BC%EC%A0%95%C2%B7%EC%BA%98%EB%A6%B0%EB%8D%94/16db9d3a2dd7.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "Joe Lanman",
+            "landingUrl": "https://www.flickr.com/photos/33843597@N00/366190064",
+            "title": "Calendar Card - January"
+          },
+          {
+            "id": "web_17039cd6e7af",
+            "url": "/imagedb/%EC%9D%BC%EC%A0%95%C2%B7%EC%BA%98%EB%A6%B0%EB%8D%94/17039cd6e7af.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "danielmoyle",
+            "landingUrl": "https://www.flickr.com/photos/56844027@N05/6796366063",
+            "title": "Valentine's Day 2012 Calendar"
+          }
+        ],
+        "id": "02_00-06_메일을-골라-일정을-등록",
+        "file": "scenes/02_00-06_메일을-골라-일정을-등록.html",
+        "title": "메일을-골라-일정을-등록",
+        "at": 6.2,
+        "duration": 3.5,
+        "size": 9314,
+        "spec": {
+          "title": "메일을-골라-일정을-등록",
+          "layout": "flow",
+          "icons": [
+            "mail",
+            "search",
+            "doc",
+            "check"
+          ],
+          "count": 4,
+          "highlight": -1,
+          "keyword": "",
+          "zoom": "pan",
+          "note": "첫 1.5초 안에 여러 메일 가운데 중요한 것만 다음 단계로 이동하고, 카메라가 요약 카드를 지나 빈 캘린더 칸에 일정이 들어가는 동작을 따라간다.",
+          "useImages": true,
+          "imageQuery": "메일 문서 일정 캘린더",
+          "imagePrompt": "A monochrome overhead photograph of an open envelope, a blank note card, and an unmarked calendar grid on a white surface, with no text or logos."
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=pan"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 0.46초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "3.5초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "에이전트에게 맡기면 중요한 메일만 골라 요약하고, 캘린더에 일정을 넣어 줍니다."
+      },
+      {
+        "images": [
+          {
+            "id": "web_0a3dab7f57f2",
+            "url": "/imagedb/%EC%82%AC%EB%AC%B4%EC%8B%A4%C2%B7%EC%B1%85%EC%83%81/0a3dab7f57f2.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "Channy Yun",
+            "landingUrl": "https://www.flickr.com/photos/91793590@N00/2634935191",
+            "title": "My office desk"
+          },
+          {
+            "id": "web_0f13833862cd",
+            "url": "/imagedb/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%C2%B7%EC%A0%84%EA%B5%AC/0f13833862cd.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "Phil Roeder",
+            "landingUrl": "https://www.flickr.com/photos/88876166@N00/5146978533",
+            "title": "11.3.2010 <light bulb> 292/365"
+          },
+          {
+            "id": "web_145e2bb7118d",
+            "url": "/imagedb/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%C2%B7%EC%A0%84%EA%B5%AC/145e2bb7118d.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "Anton Fomkin",
+            "landingUrl": "https://www.flickr.com/photos/32598846@N07/5243218781",
+            "title": "Three energy saving light bulbs"
+          },
+          {
+            "id": "web_1c9e3b29341f",
+            "url": "/imagedb/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%C2%B7%EC%A0%84%EA%B5%AC/1c9e3b29341f.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "gfairchild",
+            "landingUrl": "https://www.flickr.com/photos/36770908@N08/3385695335",
+            "title": "light bulb"
+          }
+        ],
+        "id": "03_00-11_남는-시간에-기획에-집중",
+        "file": "scenes/03_00-11_남는-시간에-기획에-집중.html",
+        "title": "남는-시간에-기획에-집중",
+        "at": 11.5,
+        "duration": 3.5,
+        "size": 8637,
+        "spec": {
+          "title": "남는-시간에-기획에-집중",
+          "layout": "photo",
+          "icons": [
+            "clock",
+            "doc",
+            "bolt"
+          ],
+          "count": 3,
+          "highlight": -1,
+          "keyword": "",
+          "zoom": "in",
+          "note": "첫 1.5초 안에 보조 카드가 차례로 나타나고, 카메라가 기획 노트에 도형을 그리는 손으로 다가가 확보한 시간이 어디에 쓰이는지 보여 준다.",
+          "useImages": true,
+          "imageQuery": "책상 기획 노트",
+          "imagePrompt": "A monochrome overhead photograph of a hand sketching a simple plan with unlabeled geometric shapes in a notebook on a bright white desk, with no text or logos."
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=in"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "3.5초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "남는 시간에는 더 중요한 기획에 집중할 수 있습니다."
+      }
+    ],
+    "model": "codex",
+    "engine": "codex",
+    "request": "",
+    "keyword": "",
+    "jobId": "job_mxlu1z8p28yz",
+    "totalSec": 14.9,
+    "duration": 10.7
+  },
+  {
+    "id": "vid_mxlu0qryg3n7",
+    "folder": "2026-12-13_1213-코덱스-엔진-테스트-흑백인포그래픽",
+    "title": "코덱스 엔진 테스트",
+    "style": "mono",
+    "styleName": "흑백 인포그래픽",
+    "topic": "temp",
+    "date": "2026-12-13",
+    "createdAt": 1797165640078,
+    "updatedAt": 1797165660773,
+    "status": "done",
+    "archived": false,
+    "clips": [
+      {
+        "images": [],
+        "id": "01_00-00_메일-쌓이고-시간-흐름",
+        "file": "scenes/01_00-00_메일-쌓이고-시간-흐름.html",
+        "title": "메일-쌓이고-시간-흐름",
+        "at": 0,
+        "duration": 3.7,
+        "size": 7994,
+        "spec": {
+          "title": "메일-쌓이고-시간-흐름",
+          "layout": "stack",
+          "icons": [
+            "mail",
+            "mail",
+            "mail",
+            "clock"
+          ],
+          "count": 4,
+          "highlight": -1,
+          "keyword": "일정 확인 30분",
+          "zoom": "out",
+          "note": "메일 아이콘이 연달아 쌓이는 동안 시계 바늘이 반 바퀴 돌아 확인에 걸린 시간을 보여 준다.",
+          "useImages": false,
+          "imageQuery": "메일 일정 시계",
+          "imagePrompt": "A black-and-white overhead photo of a growing pile of envelopes beside an unmarked analog clock, with no text or logos."
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=out"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "46px"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "3.7초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "아침마다 메일함에는 수십 통의 메일이 쌓입니다. 일정 확인만 해도 30분이 훌쩍 지나갑니다."
+      },
+      {
+        "images": [],
+        "id": "02_00-06_메일-골라-요약하고-등록",
+        "file": "scenes/02_00-06_메일-골라-요약하고-등록.html",
+        "title": "메일-골라-요약하고-등록",
+        "at": 6.2,
+        "duration": 3.5,
+        "size": 8632,
+        "spec": {
+          "title": "메일-골라-요약하고-등록",
+          "layout": "flow",
+          "icons": [
+            "mail",
+            "search",
+            "doc",
+            "check"
+          ],
+          "count": 4,
+          "highlight": -1,
+          "keyword": "",
+          "zoom": "pan",
+          "note": "중요 메일 한 통이 묶음에서 빠져나와 요약 문서로 접히고 마지막 일정 칸에 체크가 찍힌다.",
+          "useImages": false,
+          "imageQuery": "메일 문서 캘린더",
+          "imagePrompt": "A monochrome overhead photo of a selected envelope, a folded blank sheet, and a calendar grid without numbers, with no text or logos."
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=pan"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 0.46초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "3.5초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "에이전트에게 맡기면 중요한 메일만 골라 요약하고, 캘린더에 일정을 넣어 줍니다."
+      },
+      {
+        "images": [],
+        "id": "03_00-11_확보한-시간에-기획",
+        "file": "scenes/03_00-11_확보한-시간에-기획.html",
+        "title": "확보한-시간에-기획",
+        "at": 11.5,
+        "duration": 3.5,
+        "size": 8131,
+        "spec": {
+          "title": "확보한-시간에-기획",
+          "layout": "compare",
+          "icons": [
+            "mail",
+            "clock",
+            "doc"
+          ],
+          "count": 3,
+          "highlight": 2,
+          "keyword": "기획에 집중",
+          "zoom": "in",
+          "note": "시계 테두리의 반 바퀴 구간이 오른쪽 기획 패널로 옮겨가면 그 패널로 줌인하고 문서의 도형들을 한 줄로 정렬한다.",
+          "useImages": false,
+          "imageQuery": "시계 문서 아이디어",
+          "imagePrompt": "A black-and-white overhead photo of a clear desk with an open notebook containing simple planning shapes, with no text or logos."
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=in"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "46px"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "3.5초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "남는 시간에는 더 중요한 기획에 집중할 수 있습니다."
+      }
+    ],
+    "model": "codex",
+    "engine": "codex",
+    "request": "",
+    "keyword": "",
+    "jobId": "job_mxlu0qry5gee",
+    "totalSec": 14.9,
+    "duration": 10.7
+  },
+  {
+    "id": "vid_mxlr4ogzy0eq",
+    "folder": "2026-12-13_1213-이미지-테스트2-흑백인포그래픽",
+    "title": "이미지 테스트2",
+    "style": "mono",
+    "styleName": "흑백 인포그래픽",
+    "topic": "temp",
+    "date": "2026-12-13",
+    "createdAt": 1797160784867,
+    "updatedAt": 1797160874789,
+    "status": "done",
+    "archived": false,
+    "clips": [
+      {
+        "images": [
+          {
+            "id": "web_2faa6a8e2734",
+            "url": "/imagedb/%EC%84%9C%EB%B2%84%C2%B7%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0/2faa6a8e2734.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "Doug Letterman",
+            "landingUrl": "https://www.flickr.com/photos/47335827@N00/4311944402",
+            "title": "Google's first server rack"
+          },
+          {
+            "id": "web_32cf50cd41f0",
+            "url": "/imagedb/%EC%84%9C%EB%B2%84%C2%B7%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0/32cf50cd41f0.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "QuakeCon",
+            "landingUrl": "https://www.flickr.com/photos/55146159@N00/9432563705",
+            "title": "MVC-250S.yossman.2000-08-02.quakecon2000.server-racks-go-online"
+          },
+          {
+            "id": "web_0018aca0fc2d",
+            "url": "/imagedb/%EC%84%9C%EB%B2%84%C2%B7%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0/0018aca0fc2d.jpg",
+            "kind": "web",
+            "license": "cc0",
+            "creator": "Derrick Coetzee from Berkeley, CA, USA",
+            "landingUrl": "https://commons.wikimedia.org/w/index.php?curid=17445570",
+            "title": "Technician with laptop working on server rack at NERSC"
+          },
+          {
+            "id": "web_0696b0425957",
+            "url": "/imagedb/%EC%84%9C%EB%B2%84%C2%B7%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0/0696b0425957.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "Eric Fischer",
+            "landingUrl": "https://www.flickr.com/photos/24431382@N03/6729743495",
+            "title": "Jason Scott with an Internet Archive server rack"
+          }
+        ],
+        "id": "01_00-00_데이터센터-서버-위의-AI",
+        "file": "scenes/01_00-00_데이터센터-서버-위의-AI.html",
+        "title": "데이터센터-서버-위의-AI",
+        "at": 0,
+        "duration": 3.9,
+        "size": 8577,
+        "spec": {
+          "title": "데이터센터-서버-위의-AI",
+          "layout": "photo",
+          "icons": [
+            "server",
+            "db",
+            "bolt"
+          ],
+          "count": 3,
+          "highlight": 0,
+          "keyword": "데이터센터",
+          "zoom": "out",
+          "useImages": true,
+          "imageQuery": "서버 데이터센터 랙",
+          "imagePrompt": "A vast modern data center aisle with endless rows of glowing server racks, cool blue lighting, no text or logos.",
+          "note": "서버 한 대에서 줌아웃해 수천 대 규모를 드러내 '밤낮없는 계산'의 스케일을 보탠다"
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=out"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "46px"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "3.9초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "AI 에이전트는 데이터센터의 서버 위에서 돌아갑니다. 수천 대의 서버가 밤낮없이 계산을 합니다."
+      },
+      {
+        "images": [
+          {
+            "id": "web_003051de95fb",
+            "url": "/imagedb/%ED%9A%8C%EC%9D%98%C2%B7%ED%8C%80%EC%9B%8C%ED%81%AC/003051de95fb.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "Österreichisches Außenministerium",
+            "landingUrl": "https://www.flickr.com/photos/88775815@N04/16895639454",
+            "title": "Business meets Diplomacy"
+          },
+          {
+            "id": "web_039a02cdcc57",
+            "url": "/imagedb/%ED%9A%8C%EC%9D%98%C2%B7%ED%8C%80%EC%9B%8C%ED%81%AC/039a02cdcc57.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "Rotary Club of Nagpur",
+            "landingUrl": "https://www.flickr.com/photos/65145438@N07/16722711245",
+            "title": "Business Meeting"
+          }
+        ],
+        "id": "02_00-06_노트북-코딩과-팀-회의",
+        "file": "scenes/02_00-06_노트북-코딩과-팀-회의.html",
+        "title": "노트북-코딩과-팀-회의",
+        "at": 6.5,
+        "duration": 3.5,
+        "size": 7939,
+        "spec": {
+          "title": "노트북-코딩과-팀-회의",
+          "layout": "compare",
+          "icons": [
+            "terminal",
+            "user"
+          ],
+          "count": 3,
+          "highlight": 1,
+          "keyword": "개발과 회의",
+          "zoom": "in",
+          "useImages": true,
+          "imageQuery": "노트북 코드 회의 팀워크",
+          "imagePrompt": "A developer typing code on a laptop at a desk beside a small team discussing around a meeting table, natural light, no text or logos.",
+          "note": "개인 작업(코드)과 팀 작업(방향 결정)을 나란히 두고 결론 쪽인 회의 패널로 줌인한다"
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=in"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "46px"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "3.5초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "개발자는 노트북 앞에서 코드를 짜고, 팀은 회의실에서 방향을 정합니다."
+      },
+      {
+        "images": [
+          {
+            "id": "codex_mxlr4ykmpb3",
+            "url": "/imagedb/Codex%EC%83%9D%EC%84%B1/cx_mxlr4ykmpb3.png",
+            "kind": "codex",
+            "license": "codex-generated",
+            "creator": "Codex (OpenAI 이미지 생성)",
+            "title": "A sleepy cat dozing on a sunny windowsill next to a steaming coffee cup in the warm afternoon light, no text or logos."
+          }
+        ],
+        "id": "03_00-11_창가에서-조는-고양이",
+        "file": "scenes/03_00-11_창가에서-조는-고양이.html",
+        "title": "창가에서-조는-고양이",
+        "at": 11.2,
+        "duration": 3.5,
+        "size": 8073,
+        "spec": {
+          "title": "창가에서-조는-고양이",
+          "layout": "photo",
+          "icons": [
+            "clock",
+            "image",
+            "user"
+          ],
+          "count": 3,
+          "highlight": -1,
+          "keyword": "지친 오후",
+          "zoom": "pan",
+          "useImages": true,
+          "imageQuery": "고양이 창가 커피",
+          "imagePrompt": "A sleepy cat dozing on a sunny windowsill next to a steaming coffee cup in the warm afternoon light, no text or logos.",
+          "note": "DB에 없는 고양이 장면이라 Codex로 생성하고, 느린 팬으로 나른한 오후 분위기를 보탠다"
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=pan"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "46px"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "3.5초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "지친 오후, 고양이 한 마리가 창가에서 커피잔 옆에 앉아 졸고 있습니다."
+      }
+    ],
+    "model": "opus",
+    "engine": "claude",
+    "request": "",
+    "keyword": "",
+    "jobId": "job_mxlr4ogzopth",
+    "totalSec": 15.8,
+    "duration": 10.9
+  },
+  {
+    "id": "vid_mxlr327gp1om",
+    "folder": "2026-12-13_1213-이미지-테스트-흑백인포그래픽",
+    "title": "이미지 테스트",
+    "style": "mono",
+    "styleName": "흑백 인포그래픽",
+    "topic": "temp",
+    "date": "2026-12-13",
+    "createdAt": 1797160709356,
+    "updatedAt": 1797160721802,
+    "status": "done",
+    "archived": false,
+    "clips": [
+      {
+        "images": [
+          {
+            "id": "web_2faa6a8e2734",
+            "url": "/imagedb/%EC%84%9C%EB%B2%84%C2%B7%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0/2faa6a8e2734.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "Doug Letterman",
+            "landingUrl": "https://www.flickr.com/photos/47335827@N00/4311944402",
+            "title": "Google's first server rack"
+          },
+          {
+            "id": "web_32cf50cd41f0",
+            "url": "/imagedb/%EC%84%9C%EB%B2%84%C2%B7%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0/32cf50cd41f0.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "QuakeCon",
+            "landingUrl": "https://www.flickr.com/photos/55146159@N00/9432563705",
+            "title": "MVC-250S.yossman.2000-08-02.quakecon2000.server-racks-go-online"
+          },
+          {
+            "id": "web_0018aca0fc2d",
+            "url": "/imagedb/%EC%84%9C%EB%B2%84%C2%B7%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0/0018aca0fc2d.jpg",
+            "kind": "web",
+            "license": "cc0",
+            "creator": "Derrick Coetzee from Berkeley, CA, USA",
+            "landingUrl": "https://commons.wikimedia.org/w/index.php?curid=17445570",
+            "title": "Technician with laptop working on server rack at NERSC"
+          },
+          {
+            "id": "web_0696b0425957",
+            "url": "/imagedb/%EC%84%9C%EB%B2%84%C2%B7%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0/0696b0425957.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "Eric Fischer",
+            "landingUrl": "https://www.flickr.com/photos/24431382@N03/6729743495",
+            "title": "Jason Scott with an Internet Archive server rack"
+          }
+        ],
+        "id": "01_00-00_데이터센터-서버-가동",
+        "file": "scenes/01_00-00_데이터센터-서버-가동.html",
+        "title": "데이터센터-서버-가동",
+        "at": 0,
+        "duration": 3.9,
+        "size": 8629,
+        "spec": {
+          "title": "데이터센터-서버-가동",
+          "layout": "photo",
+          "icons": [
+            "server",
+            "db",
+            "bolt"
+          ],
+          "count": 6,
+          "highlight": 2,
+          "keyword": "데이터센터 서버",
+          "zoom": "in",
+          "note": "AI가 실제로 돌아가는 물리적 장소를 보여 주기 위해 서버 랙 사진으로 켄 번즈 줌인하고, 보조 카드로 서버·데이터·연산을 짚는다",
+          "useImages": true,
+          "imageQuery": "서버 데이터센터 랙",
+          "imagePrompt": "Long aisle of glowing server racks in a modern data center with blue status lights, no text or logos"
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=in"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "46px"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "3.9초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "AI 에이전트는 데이터센터의 서버 위에서 돌아갑니다. 수천 대의 서버가 밤낮없이 계산을 합니다."
+      },
+      {
+        "images": [],
+        "id": "02_00-06_노트북-코딩과-팀-회의",
+        "file": "scenes/02_00-06_노트북-코딩과-팀-회의.html",
+        "title": "노트북-코딩과-팀-회의",
+        "at": 6.5,
+        "duration": 3.5,
+        "size": 8165,
+        "spec": {
+          "title": "노트북-코딩과-팀-회의",
+          "layout": "compare",
+          "icons": [
+            "terminal",
+            "user",
+            "folder"
+          ],
+          "count": 4,
+          "highlight": 1,
+          "keyword": "개발과 회의",
+          "zoom": "pan",
+          "note": "개인 코딩과 팀 회의라는 두 장면을 좌우로 나란히 놓고, 방향을 정하는 회의 쪽 패널로 팬해 두 역할을 대비한다",
+          "useImages": true,
+          "imageQuery": "노트북 코드 회의 팀워크",
+          "imagePrompt": "A developer coding on a laptop at a desk beside a small team discussing plans around a meeting table, no text or logos"
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=pan"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "46px"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "3.5초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "개발자는 노트북 앞에서 코드를 짜고, 팀은 회의실에서 방향을 정합니다."
+      },
+      {
+        "images": [],
+        "id": "03_00-11_로봇-서류-정리-보고서",
+        "file": "scenes/03_00-11_로봇-서류-정리-보고서.html",
+        "title": "로봇-서류-정리-보고서",
+        "at": 11.2,
+        "duration": 3.5,
+        "size": 8850,
+        "spec": {
+          "title": "로봇-서류-정리-보고서",
+          "layout": "flow",
+          "icons": [
+            "doc",
+            "folder",
+            "chart"
+          ],
+          "count": 4,
+          "highlight": 3,
+          "keyword": "자동 보고서",
+          "zoom": "out",
+          "note": "흩어진 서류가 로봇을 거쳐 폴더로 정리되고 보고서로 완성되는 과정을 흐름으로 보여 준 뒤, 줌아웃해 전체 자동화 흐름을 드러낸다",
+          "useImages": true,
+          "imageQuery": "로봇 AI 문서 서류",
+          "imagePrompt": "A friendly robot neatly sorting stacks of paper documents into folders on an office desk, no text or logos"
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=out"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 0.46초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "46px"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "3.5초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "마지막으로 로봇이 서류를 정리하고 보고서를 만들어 줍니다."
+      }
+    ],
+    "model": "opus",
+    "engine": "claude",
+    "request": "",
+    "keyword": "",
+    "jobId": "job_mxlr327gl9mw",
+    "totalSec": 15.2,
+    "duration": 10.9
+  },
+  {
+    "id": "vid_mxlpy3oj5p4c",
+    "folder": "2026-12-13_1213-클로드코드-스킬-추천-흑백인포그래픽",
+    "title": "클로드코드 스킬 추천",
+    "style": "mono",
+    "styleName": "흑백 인포그래픽",
+    "topic": "SKILLS",
+    "date": "2026-12-13",
+    "createdAt": 1797158798371,
+    "updatedAt": 1797158853696,
+    "status": "done",
+    "archived": false,
+    "clips": [
+      {
+        "id": "01_00-00_스킬은-신입-업무-매뉴얼",
+        "file": "scenes/01_00-00_스킬은-신입-업무-매뉴얼.html",
+        "title": "스킬은-신입-업무-매뉴얼",
+        "at": 0,
+        "duration": 3.1,
+        "size": 7648,
+        "spec": {
+          "title": "스킬은-신입-업무-매뉴얼",
+          "layout": "stack",
+          "icons": [
+            "user",
+            "doc",
+            "folder",
+            "search"
+          ],
+          "count": 4,
+          "highlight": 1,
+          "keyword": "스킬 활용",
+          "zoom": "in",
+          "note": "훅: 매뉴얼이 이름·설명만 쌓여 있다가 필요한 한 장이 줌인되어 펼쳐지는 지연 로딩 비유"
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=in"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 0.63초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "46px"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "3.1초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "스킬은 신입 사원에게 주는 업무 매뉴얼입니다. 평소에는 이름과 설명만 보이고 필요할 때 본문을 읽습니다."
+      },
+      {
+        "id": "02_00-06_클로드엠디-짧게-스킬로-이동",
+        "file": "scenes/02_00-06_클로드엠디-짧게-스킬로-이동.html",
+        "title": "클로드엠디-짧게-스킬로-이동",
+        "at": 6.9,
+        "duration": 3.3,
+        "size": 7911,
+        "spec": {
+          "title": "클로드엠디-짧게-스킬로-이동",
+          "layout": "compare",
+          "icons": [
+            "doc",
+            "gear",
+            "bolt",
+            "check"
+          ],
+          "count": 4,
+          "highlight": 2,
+          "keyword": "스킬로 컨텍스트 절약",
+          "zoom": "in",
+          "note": "왼쪽에 긴 CLAUDE.md, 오른쪽에 짧은 CLAUDE.md+스킬을 놓고 오른쪽 패널로 줌인해 컨텍스트 절감 효과를 강조함"
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=in"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "46px"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "3.3초"
+          }
+        ],
+        "status": "review",
+        "memo": "비교가 약해요. 오른쪽 패널을 더 강조하고 줌인으로 바꿔 주세요.",
+        "version": 2,
+        "paragraph": "클로드 엠디는 짧게 유지하고, 반복되는 일은 스킬로 옮깁니다. 비교해 보면 컨텍스트 사용량이 크게 줄어듭니다.",
+        "history": [
+          {
+            "version": 1,
+            "file": "versions/02_00-06_클로드엠디-짧게-스킬로-이동_v1.html",
+            "spec": {
+              "title": "클로드엠디-짧게-스킬로-이동",
+              "layout": "compare",
+              "icons": [
+                "doc",
+                "gear",
+                "chart",
+                "check"
+              ],
+              "count": 4,
+              "highlight": 2,
+              "keyword": "스킬 활용",
+              "zoom": "out",
+              "note": "긴 CLAUDE.md 대 짧은 CLAUDE.md+스킬을 나란히 놓고 줌아웃하며 컨텍스트 사용량 차이를 보여 줌"
+            },
+            "at": 1797158843041
+          }
+        ]
+      },
+      {
+        "id": "03_00-14_검증-실패시-스킬로-재시도",
+        "file": "scenes/03_00-14_검증-실패시-스킬로-재시도.html",
+        "title": "검증-실패시-스킬로-재시도",
+        "at": 14.3,
+        "duration": 2.5,
+        "size": 8251,
+        "spec": {
+          "title": "검증-실패시-스킬로-재시도",
+          "layout": "flow",
+          "icons": [
+            "gear",
+            "search",
+            "check",
+            "bolt"
+          ],
+          "count": 4,
+          "highlight": 1,
+          "keyword": "스킬 활용",
+          "zoom": "pan",
+          "note": "스킬→생성→검증→저장 흐름을 따라 이동하다 검증에서 스킬 단계로 되돌아가는 루프를 최대 2회 보여 줌"
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=pan"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 0.37초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "46px"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "2.5초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "검증 룰에 걸리면 다시 스킬 단계로 돌아갑니다. 재시도는 최대 두 번입니다."
+      }
+    ],
+    "model": "opus",
+    "engine": "claude",
+    "purpose": "broll",
+    "startPct": "",
+    "endPct": "",
+    "request": "",
+    "keyword": "스킬 활용",
+    "jobId": "job_mxlpy3ojmmjt",
+    "totalSec": 19.2,
+    "duration": 8.9
+  },
+  {
+    "id": "vid_mxlpx1sbo8mb",
+    "folder": "2026-12-13_1213-클로드코드-에이전트-구조-퍼플릭",
+    "title": "클로드코드 에이전트 구조",
+    "style": "puplic",
+    "styleName": "퍼플릭",
+    "topic": "MCP",
+    "date": "2026-12-13",
+    "createdAt": 1797158749259,
+    "updatedAt": 1797158749381,
+    "status": "done",
+    "archived": false,
+    "clips": [
+      {
+        "id": "01_00-00_에이전트는-결과를-뽑는-도구가-아니라",
+        "file": "scenes/01_00-00_에이전트는-결과를-뽑는-도구가-아니라.html",
+        "title": "에이전트는-결과를-뽑는-도구가-아니라",
+        "at": 0,
+        "duration": 2.9,
+        "size": 8727,
+        "spec": {
+          "title": "에이전트는-결과를-뽑는-도구가-아니라",
+          "layout": "stack",
+          "icons": [
+            "gear",
+            "check",
+            "chart"
+          ],
+          "count": 6,
+          "highlight": 1,
+          "keyword": "",
+          "zoom": "in",
+          "note": "로컬 엔진 자동 연출"
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=in"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 0.49초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "2.9초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "에이전트는 결과를 한 번 뽑는 도구가 아니라, 규칙과 검증이 쌓일수록 좋아지는 일하는 구조입니다."
+      },
+      {
+        "id": "02_00-06_요청이-들어오면-에이전트는-CLAUD",
+        "file": "scenes/02_00-06_요청이-들어오면-에이전트는-CLAUD.html",
+        "title": "요청이-들어오면-에이전트는-CLAUD",
+        "at": 6.5,
+        "duration": 4.8,
+        "size": 7297,
+        "spec": {
+          "title": "요청이-들어오면-에이전트는-CLAUD",
+          "layout": "flow",
+          "icons": [
+            "chart",
+            "server",
+            "gear",
+            "check"
+          ],
+          "count": 3,
+          "highlight": 2,
+          "keyword": "",
+          "zoom": "out",
+          "note": "로컬 엔진 자동 연출"
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=out"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 0.70초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "4.8초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "요청이 들어오면 에이전트는 CLAUDE.md 지침을 먼저 읽고, MCP로 바깥 데이터를 가져오고, 스킬 매뉴얼대로 일한 다음, 검증 룰에 걸리면 되돌아갑니다."
+      },
+      {
+        "id": "03_00-17_수십-개의-오픈소스-가운데-매일",
+        "file": "scenes/03_00-17_수십-개의-오픈소스-가운데-매일.html",
+        "title": "수십-개의-오픈소스-가운데-매일",
+        "at": 17.2,
+        "duration": 3.3,
+        "size": 12802,
+        "spec": {
+          "title": "수십-개의-오픈소스-가운데-매일",
+          "layout": "grid",
+          "icons": [
+            "clock",
+            "github",
+            "github"
+          ],
+          "count": 8,
+          "highlight": 1,
+          "keyword": "",
+          "zoom": "pan",
+          "note": "로컬 엔진 자동 연출"
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=pan"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 0.51초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "3.3초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "수십 개의 오픈소스 가운데 매일 쓰는 것은 딱 다섯 개뿐이었습니다. 많은 도구 중에 무엇을 고를지가 먼저입니다."
+      },
+      {
+        "id": "04_00-24_챗봇은-매번-사람이-확인하고-에이전트",
+        "file": "scenes/04_00-24_챗봇은-매번-사람이-확인하고-에이전트.html",
+        "title": "챗봇은-매번-사람이-확인하고-에이전트",
+        "at": 24.5,
+        "duration": 3.3,
+        "size": 8479,
+        "spec": {
+          "title": "챗봇은-매번-사람이-확인하고-에이전트",
+          "layout": "stack",
+          "icons": [
+            "user",
+            "check",
+            "check"
+          ],
+          "count": 6,
+          "highlight": 2,
+          "keyword": "",
+          "zoom": "in",
+          "note": "로컬 엔진 자동 연출"
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=in"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 0.55초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "3.3초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "챗봇은 매번 사람이 확인하고, 에이전트는 쓸수록 사람의 손이 덜 갑니다. 같은 결과라도 일하는 방식이 다릅니다."
+      },
+      {
+        "id": "05_00-31_캐러셀과-모션을-만들-때마다-이미지와",
+        "file": "scenes/05_00-31_캐러셀과-모션을-만들-때마다-이미지와.html",
+        "title": "캐러셀과-모션을-만들-때마다-이미지와",
+        "at": 31.8,
+        "duration": 2.7,
+        "size": 8737,
+        "spec": {
+          "title": "캐러셀과-모션을-만들-때마다-이미지와",
+          "layout": "stack",
+          "icons": [
+            "folder",
+            "image",
+            "db"
+          ],
+          "count": 6,
+          "highlight": 1,
+          "keyword": "",
+          "zoom": "out",
+          "note": "로컬 엔진 자동 연출"
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=out"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 0.46초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "2.7초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "캐러셀과 모션을 만들 때마다 이미지와 장면이 폴더에 쌓이고, 편집 기억도 함께 누적됩니다."
+      },
+      {
+        "id": "06_00-37_로컬호스트-대시보드-화면에서-버튼만",
+        "file": "scenes/06_00-37_로컬호스트-대시보드-화면에서-버튼만.html",
+        "title": "로컬호스트-대시보드-화면에서-버튼만",
+        "at": 37.8,
+        "duration": 2.5,
+        "size": 7376,
+        "spec": {
+          "title": "로컬호스트-대시보드-화면에서-버튼만",
+          "layout": "browser",
+          "icons": [
+            "search",
+            "doc",
+            "mail"
+          ],
+          "count": 4,
+          "highlight": 2,
+          "keyword": "",
+          "zoom": "pan",
+          "note": "로컬 엔진 자동 연출"
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=pan"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 0.60초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "2.5초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "로컬호스트 대시보드 화면에서 버튼만 누르면 에이전트에게 일을 시킬 수 있습니다."
+      }
+    ],
+    "model": "로컬 엔진",
+    "engine": "local",
+    "request": "",
+    "keyword": "",
+    "jobId": "job_mxlpx1sb851g",
+    "totalSec": 43.2,
+    "duration": 19.5
+  },
+  {
+    "id": "vid_mxlpx1rviznz",
+    "folder": "2026-12-13_1213-클로드코드-에이전트-구조-아이코닉",
+    "title": "클로드코드 에이전트 구조",
+    "style": "iconic",
+    "styleName": "아이코닉",
+    "topic": "MCP",
+    "date": "2026-12-13",
+    "createdAt": 1797158749243,
+    "updatedAt": 1797158749468,
+    "status": "done",
+    "archived": false,
+    "clips": [
+      {
+        "id": "01_00-00_에이전트는-결과를-뽑는-도구가-아니라",
+        "file": "scenes/01_00-00_에이전트는-결과를-뽑는-도구가-아니라.html",
+        "title": "에이전트는-결과를-뽑는-도구가-아니라",
+        "at": 0,
+        "duration": 2.9,
+        "size": 8708,
+        "spec": {
+          "title": "에이전트는-결과를-뽑는-도구가-아니라",
+          "layout": "stack",
+          "icons": [
+            "gear",
+            "check",
+            "chart"
+          ],
+          "count": 6,
+          "highlight": 1,
+          "keyword": "",
+          "zoom": "in",
+          "note": "로컬 엔진 자동 연출"
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=in"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 0.49초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "2.9초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "에이전트는 결과를 한 번 뽑는 도구가 아니라, 규칙과 검증이 쌓일수록 좋아지는 일하는 구조입니다."
+      },
+      {
+        "id": "02_00-06_요청이-들어오면-에이전트는-CLAUD",
+        "file": "scenes/02_00-06_요청이-들어오면-에이전트는-CLAUD.html",
+        "title": "요청이-들어오면-에이전트는-CLAUD",
+        "at": 6.5,
+        "duration": 4.8,
+        "size": 7278,
+        "spec": {
+          "title": "요청이-들어오면-에이전트는-CLAUD",
+          "layout": "flow",
+          "icons": [
+            "chart",
+            "server",
+            "gear",
+            "check"
+          ],
+          "count": 3,
+          "highlight": 2,
+          "keyword": "",
+          "zoom": "out",
+          "note": "로컬 엔진 자동 연출"
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=out"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 0.70초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "4.8초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "요청이 들어오면 에이전트는 CLAUDE.md 지침을 먼저 읽고, MCP로 바깥 데이터를 가져오고, 스킬 매뉴얼대로 일한 다음, 검증 룰에 걸리면 되돌아갑니다."
+      },
+      {
+        "id": "03_00-17_수십-개의-오픈소스-가운데-매일",
+        "file": "scenes/03_00-17_수십-개의-오픈소스-가운데-매일.html",
+        "title": "수십-개의-오픈소스-가운데-매일",
+        "at": 17.2,
+        "duration": 3.3,
+        "size": 12783,
+        "spec": {
+          "title": "수십-개의-오픈소스-가운데-매일",
+          "layout": "grid",
+          "icons": [
+            "clock",
+            "github",
+            "github"
+          ],
+          "count": 8,
+          "highlight": 1,
+          "keyword": "",
+          "zoom": "pan",
+          "note": "로컬 엔진 자동 연출"
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=pan"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 0.51초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "3.3초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "수십 개의 오픈소스 가운데 매일 쓰는 것은 딱 다섯 개뿐이었습니다. 많은 도구 중에 무엇을 고를지가 먼저입니다."
+      },
+      {
+        "id": "04_00-24_챗봇은-매번-사람이-확인하고-에이전트",
+        "file": "scenes/04_00-24_챗봇은-매번-사람이-확인하고-에이전트.html",
+        "title": "챗봇은-매번-사람이-확인하고-에이전트",
+        "at": 24.5,
+        "duration": 3.3,
+        "size": 8460,
+        "spec": {
+          "title": "챗봇은-매번-사람이-확인하고-에이전트",
+          "layout": "stack",
+          "icons": [
+            "user",
+            "check",
+            "check"
+          ],
+          "count": 6,
+          "highlight": 2,
+          "keyword": "",
+          "zoom": "in",
+          "note": "로컬 엔진 자동 연출"
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=in"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 0.55초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "3.3초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "챗봇은 매번 사람이 확인하고, 에이전트는 쓸수록 사람의 손이 덜 갑니다. 같은 결과라도 일하는 방식이 다릅니다."
+      },
+      {
+        "id": "05_00-31_캐러셀과-모션을-만들-때마다-이미지와",
+        "file": "scenes/05_00-31_캐러셀과-모션을-만들-때마다-이미지와.html",
+        "title": "캐러셀과-모션을-만들-때마다-이미지와",
+        "at": 31.8,
+        "duration": 2.7,
+        "size": 8718,
+        "spec": {
+          "title": "캐러셀과-모션을-만들-때마다-이미지와",
+          "layout": "stack",
+          "icons": [
+            "folder",
+            "image",
+            "db"
+          ],
+          "count": 6,
+          "highlight": 1,
+          "keyword": "",
+          "zoom": "out",
+          "note": "로컬 엔진 자동 연출"
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=out"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 0.46초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "2.7초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "캐러셀과 모션을 만들 때마다 이미지와 장면이 폴더에 쌓이고, 편집 기억도 함께 누적됩니다."
+      },
+      {
+        "id": "06_00-37_로컬호스트-대시보드-화면에서-버튼만",
+        "file": "scenes/06_00-37_로컬호스트-대시보드-화면에서-버튼만.html",
+        "title": "로컬호스트-대시보드-화면에서-버튼만",
+        "at": 37.8,
+        "duration": 2.5,
+        "size": 7357,
+        "spec": {
+          "title": "로컬호스트-대시보드-화면에서-버튼만",
+          "layout": "browser",
+          "icons": [
+            "search",
+            "doc",
+            "mail"
+          ],
+          "count": 4,
+          "highlight": 2,
+          "keyword": "",
+          "zoom": "pan",
+          "note": "로컬 엔진 자동 연출"
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=pan"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 0.60초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "2.5초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "로컬호스트 대시보드 화면에서 버튼만 누르면 에이전트에게 일을 시킬 수 있습니다."
+      }
+    ],
+    "model": "로컬 엔진",
+    "engine": "local",
+    "request": "",
+    "keyword": "",
+    "jobId": "job_mxlpx1rvyz9f",
+    "totalSec": 43.2,
+    "duration": 19.5
+  }
+]

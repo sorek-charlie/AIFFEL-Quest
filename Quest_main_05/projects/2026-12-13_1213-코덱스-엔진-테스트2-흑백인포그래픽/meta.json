@@ -1,0 +1,369 @@
+{
+  "id": "vid_mxlu1z8pei4s",
+  "folder": "2026-12-13_1213-코덱스-엔진-테스트2-흑백인포그래픽",
+  "title": "코덱스 엔진 테스트2",
+  "style": "mono",
+  "styleName": "흑백 인포그래픽",
+  "topic": "temp",
+  "date": "2026-12-13",
+  "createdAt": 1797165697705,
+  "updatedAt": 1797165748424,
+  "status": "done",
+  "archived": false,
+  "clips": [
+    {
+      "images": [
+        {
+          "id": "web_08db6e4c3c0b",
+          "url": "/imagedb/%EB%A9%94%EC%9D%BC%C2%B7%ED%8E%B8%EC%A7%80/08db6e4c3c0b.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "Aranami",
+          "landingUrl": "https://www.flickr.com/photos/51526368@N03/5115761269",
+          "title": "USPS logo on packaging display, APC in background"
+        },
+        {
+          "id": "web_0e41330e47c1",
+          "url": "/imagedb/%EB%A9%94%EC%9D%BC%C2%B7%ED%8E%B8%EC%A7%80/0e41330e47c1.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "oskay",
+          "landingUrl": "https://www.flickr.com/photos/17425845@N00/8515541118",
+          "title": "Important Envelopes 14"
+        },
+        {
+          "id": "web_19e390c3cfb3",
+          "url": "/imagedb/%EB%A9%94%EC%9D%BC%C2%B7%ED%8E%B8%EC%A7%80/19e390c3cfb3.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "InExtremiss",
+          "landingUrl": "https://www.flickr.com/photos/47896503@N06/4387663002",
+          "title": "SILVER BALLS SET"
+        },
+        {
+          "id": "web_25fcdd9d1698",
+          "url": "/imagedb/%EB%A9%94%EC%9D%BC%C2%B7%ED%8E%B8%EC%A7%80/25fcdd9d1698.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "Tim Pierce",
+          "landingUrl": "https://www.flickr.com/photos/48439369@N00/3941304064",
+          "title": "First sleepaway class trip"
+        },
+        {
+          "id": "web_29ac8fa88971",
+          "url": "/imagedb/%EB%A9%94%EC%9D%BC%C2%B7%ED%8E%B8%EC%A7%80/29ac8fa88971.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "Aranami",
+          "landingUrl": "https://www.flickr.com/photos/51526368@N03/5115760281",
+          "title": "Both Priority and Express Mail envelopes are here"
+        },
+        {
+          "id": "web_39311bf55481",
+          "url": "/imagedb/%EB%A9%94%EC%9D%BC%C2%B7%ED%8E%B8%EC%A7%80/39311bf55481.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "oskay",
+          "landingUrl": "https://www.flickr.com/photos/17425845@N00/8514420577",
+          "title": "Important Envelopes 15"
+        }
+      ],
+      "id": "01_00-00_메일이-쌓이고-시간이-흐름",
+      "file": "scenes/01_00-00_메일이-쌓이고-시간이-흐름.html",
+      "title": "메일이-쌓이고-시간이-흐름",
+      "at": 0,
+      "duration": 3.7,
+      "size": 8653,
+      "spec": {
+        "title": "메일이-쌓이고-시간이-흐름",
+        "layout": "stack",
+        "icons": [
+          "mail",
+          "mail",
+          "mail",
+          "clock"
+        ],
+        "count": 4,
+        "highlight": -1,
+        "keyword": "",
+        "zoom": "out",
+        "note": "첫 1.5초 안에 메일 카드가 쌓이기 시작하고, 화면이 넓어지면 옆에 나타난 시계의 바늘이 반 바퀴 돌아 일정 확인에 든 30분을 보여 준다.",
+        "useImages": true,
+        "imageQuery": "메일 편지 시계",
+        "imagePrompt": "A monochrome photograph of a tall stack of blank envelopes beside a numberless analog clock on a white desk, with no text or logos."
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "id": "zoom",
+          "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+          "ok": true,
+          "detail": "zoom=out"
+        },
+        {
+          "id": "still",
+          "label": "1.5초 이상 멈춤 없음",
+          "ok": true,
+          "detail": "최대 공백 1.20초"
+        },
+        {
+          "id": "number",
+          "label": "화면에 장면 번호 없음",
+          "ok": true,
+          "detail": "없음"
+        },
+        {
+          "id": "safe",
+          "label": "세이프 존(6%) 안",
+          "ok": true,
+          "detail": "모두 안쪽"
+        },
+        {
+          "id": "font",
+          "label": "키워드 글자 크기 ≥ 28px",
+          "ok": true,
+          "detail": "키워드 없음"
+        },
+        {
+          "id": "length",
+          "label": "장면 길이 2.5~14초",
+          "ok": true,
+          "detail": "3.7초"
+        }
+      ],
+      "status": "review",
+      "memo": "",
+      "version": 1,
+      "paragraph": "아침마다 메일함에는 수십 통의 메일이 쌓입니다. 일정 확인만 해도 30분이 훌쩍 지나갑니다."
+    },
+    {
+      "images": [
+        {
+          "id": "web_0965cae56bb7",
+          "url": "/imagedb/%EC%9D%BC%EC%A0%95%C2%B7%EC%BA%98%EB%A6%B0%EB%8D%94/0965cae56bb7.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "Pedronet",
+          "landingUrl": "https://www.flickr.com/photos/40271931@N00/331699037",
+          "title": "Advent Calendar"
+        },
+        {
+          "id": "web_09af88496d2a",
+          "url": "/imagedb/%EC%9D%BC%EC%A0%95%C2%B7%EC%BA%98%EB%A6%B0%EB%8D%94/09af88496d2a.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "aol_1979",
+          "landingUrl": "https://www.flickr.com/photos/16939576@N07/1806322521",
+          "title": "February (anime calendar)"
+        },
+        {
+          "id": "web_164f7130c611",
+          "url": "/imagedb/%EC%9D%BC%EC%A0%95%C2%B7%EC%BA%98%EB%A6%B0%EB%8D%94/164f7130c611.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "Joe Lanman",
+          "landingUrl": "https://www.flickr.com/photos/33843597@N00/366168841",
+          "title": "Calendar Card"
+        },
+        {
+          "id": "web_16db9d3a2dd7",
+          "url": "/imagedb/%EC%9D%BC%EC%A0%95%C2%B7%EC%BA%98%EB%A6%B0%EB%8D%94/16db9d3a2dd7.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "Joe Lanman",
+          "landingUrl": "https://www.flickr.com/photos/33843597@N00/366190064",
+          "title": "Calendar Card - January"
+        },
+        {
+          "id": "web_17039cd6e7af",
+          "url": "/imagedb/%EC%9D%BC%EC%A0%95%C2%B7%EC%BA%98%EB%A6%B0%EB%8D%94/17039cd6e7af.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "danielmoyle",
+          "landingUrl": "https://www.flickr.com/photos/56844027@N05/6796366063",
+          "title": "Valentine's Day 2012 Calendar"
+        }
+      ],
+      "id": "02_00-06_메일을-골라-일정을-등록",
+      "file": "scenes/02_00-06_메일을-골라-일정을-등록.html",
+      "title": "메일을-골라-일정을-등록",
+      "at": 6.2,
+      "duration": 3.5,
+      "size": 9314,
+      "spec": {
+        "title": "메일을-골라-일정을-등록",
+        "layout": "flow",
+        "icons": [
+          "mail",
+          "search",
+          "doc",
+          "check"
+        ],
+        "count": 4,
+        "highlight": -1,
+        "keyword": "",
+        "zoom": "pan",
+        "note": "첫 1.5초 안에 여러 메일 가운데 중요한 것만 다음 단계로 이동하고, 카메라가 요약 카드를 지나 빈 캘린더 칸에 일정이 들어가는 동작을 따라간다.",
+        "useImages": true,
+        "imageQuery": "메일 문서 일정 캘린더",
+        "imagePrompt": "A monochrome overhead photograph of an open envelope, a blank note card, and an unmarked calendar grid on a white surface, with no text or logos."
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "id": "zoom",
+          "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+          "ok": true,
+          "detail": "zoom=pan"
+        },
+        {
+          "id": "still",
+          "label": "1.5초 이상 멈춤 없음",
+          "ok": true,
+          "detail": "최대 공백 0.46초"
+        },
+        {
+          "id": "number",
+          "label": "화면에 장면 번호 없음",
+          "ok": true,
+          "detail": "없음"
+        },
+        {
+          "id": "safe",
+          "label": "세이프 존(6%) 안",
+          "ok": true,
+          "detail": "모두 안쪽"
+        },
+        {
+          "id": "font",
+          "label": "키워드 글자 크기 ≥ 28px",
+          "ok": true,
+          "detail": "키워드 없음"
+        },
+        {
+          "id": "length",
+          "label": "장면 길이 2.5~14초",
+          "ok": true,
+          "detail": "3.5초"
+        }
+      ],
+      "status": "review",
+      "memo": "",
+      "version": 1,
+      "paragraph": "에이전트에게 맡기면 중요한 메일만 골라 요약하고, 캘린더에 일정을 넣어 줍니다."
+    },
+    {
+      "images": [
+        {
+          "id": "web_0a3dab7f57f2",
+          "url": "/imagedb/%EC%82%AC%EB%AC%B4%EC%8B%A4%C2%B7%EC%B1%85%EC%83%81/0a3dab7f57f2.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "Channy Yun",
+          "landingUrl": "https://www.flickr.com/photos/91793590@N00/2634935191",
+          "title": "My office desk"
+        },
+        {
+          "id": "web_0f13833862cd",
+          "url": "/imagedb/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%C2%B7%EC%A0%84%EA%B5%AC/0f13833862cd.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "Phil Roeder",
+          "landingUrl": "https://www.flickr.com/photos/88876166@N00/5146978533",
+          "title": "11.3.2010 <light bulb> 292/365"
+        },
+        {
+          "id": "web_145e2bb7118d",
+          "url": "/imagedb/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%C2%B7%EC%A0%84%EA%B5%AC/145e2bb7118d.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "Anton Fomkin",
+          "landingUrl": "https://www.flickr.com/photos/32598846@N07/5243218781",
+          "title": "Three energy saving light bulbs"
+        },
+        {
+          "id": "web_1c9e3b29341f",
+          "url": "/imagedb/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%C2%B7%EC%A0%84%EA%B5%AC/1c9e3b29341f.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "gfairchild",
+          "landingUrl": "https://www.flickr.com/photos/36770908@N08/3385695335",
+          "title": "light bulb"
+        }
+      ],
+      "id": "03_00-11_남는-시간에-기획에-집중",
+      "file": "scenes/03_00-11_남는-시간에-기획에-집중.html",
+      "title": "남는-시간에-기획에-집중",
+      "at": 11.5,
+      "duration": 3.5,
+      "size": 8637,
+      "spec": {
+        "title": "남는-시간에-기획에-집중",
+        "layout": "photo",
+        "icons": [
+          "clock",
+          "doc",
+          "bolt"
+        ],
+        "count": 3,
+        "highlight": -1,
+        "keyword": "",
+        "zoom": "in",
+        "note": "첫 1.5초 안에 보조 카드가 차례로 나타나고, 카메라가 기획 노트에 도형을 그리는 손으로 다가가 확보한 시간이 어디에 쓰이는지 보여 준다.",
+        "useImages": true,
+        "imageQuery": "책상 기획 노트",
+        "imagePrompt": "A monochrome overhead photograph of a hand sketching a simple plan with unlabeled geometric shapes in a notebook on a bright white desk, with no text or logos."
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "id": "zoom",
+          "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+          "ok": true,
+          "detail": "zoom=in"
+        },
+        {
+          "id": "still",
+          "label": "1.5초 이상 멈춤 없음",
+          "ok": true,
+          "detail": "최대 공백 1.20초"
+        },
+        {
+          "id": "number",
+          "label": "화면에 장면 번호 없음",
+          "ok": true,
+          "detail": "없음"
+        },
+        {
+          "id": "safe",
+          "label": "세이프 존(6%) 안",
+          "ok": true,
+          "detail": "모두 안쪽"
+        },
+        {
+          "id": "font",
+          "label": "키워드 글자 크기 ≥ 28px",
+          "ok": true,
+          "detail": "키워드 없음"
+        },
+        {
+          "id": "length",
+          "label": "장면 길이 2.5~14초",
+          "ok": true,
+          "detail": "3.5초"
+        }
+      ],
+      "status": "review",
+      "memo": "",
+      "version": 1,
+      "paragraph": "남는 시간에는 더 중요한 기획에 집중할 수 있습니다."
+    }
+  ],
+  "model": "codex",
+  "engine": "codex",
+  "request": "",
+  "keyword": "",
+  "jobId": "job_mxlu1z8p28yz",
+  "totalSec": 14.9,
+  "duration": 10.7
+}

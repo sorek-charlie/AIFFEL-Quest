@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>스킬은-신입-업무-매뉴얼</title>
+<script type="application/json" id="scene-meta">{"engine":"rain-studio-render/1","style":"mono","layout":"stack","duration":3.1,"zoom":"in","starts":[0.25,0.63,1.01,1.39,1.77],"boxes":[{"x":235,"y":320,"w":460,"h":440},{"x":860,"y":280,"w":420,"h":280},{"x":957,"y":341,"w":420,"h":280},{"x":1054,"y":402,"w":420,"h":280},{"x":1151,"y":463,"w":420,"h":280}],"keyword":"스킬 활용","keywordSize":46,"sceneNumberShown":false,"title":"스킬은-신입-업무-매뉴얼","spec":{"title":"스킬은-신입-업무-매뉴얼","layout":"stack","icons":["user","doc","folder","search"],"count":4,"highlight":1,"keyword":"스킬 활용","zoom":"in","note":"훅: 매뉴얼이 이름·설명만 쌓여 있다가 필요한 한 장이 줌인되어 펼쳐지는 지연 로딩 비유"}}</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;overflow:hidden;background:#000}
+.wrap{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.stage{position:relative;width:1920px;height:1080px;background:#ffffff;overflow:hidden;transform-origin:center;flex:none;font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+.cam{position:absolute;inset:0;animation:zoomIn 3.1s ease-in-out both}
+.el{position:absolute;transform:rotate(var(--rot))}
+.card{width:100%;height:100%;border:2px solid;border-radius:22px;padding:36px;box-shadow:0 18px 40px rgba(0,0,0,.08);position:relative}
+.center{display:flex;align-items:center;justify-content:center;padding:0}
+.row{display:flex;align-items:center}
+.dots{display:flex;gap:8px;margin-top:16px}.dots b{width:16px;height:16px;border-radius:4px;display:block}
+.badge{position:absolute;right:30px;bottom:30px;width:84px;height:84px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.arrow{position:relative;height:6px;border-radius:3px;transform-origin:left center}
+.arrow i{position:absolute;right:-14px;top:-9px;border:12px solid transparent;border-left-width:16px}
+.browser{width:100%;height:100%;border:2px solid;border-radius:20px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.08)}
+.bar{height:62px;border-bottom:2px solid;display:flex;align-items:center;gap:12px;padding:0 24px}
+.bar i{width:18px;height:18px;border-radius:50%;display:block}
+.url{margin-left:30px;height:26px;width:520px;border-radius:13px}
+.bbody{padding:50px 60px}
+.kw{font-size:46px;font-weight:800;letter-spacing:-0.5px;display:flex;align-items:center;gap:6px;height:56px}
+.type{display:inline-block;overflow:hidden;white-space:nowrap;animation:type 1.2s steps(14) .9s both}
+.caret{width:4px;height:48px;display:block;animation:blink .8s step-end infinite}
+.tiles{display:flex;gap:28px;margin-top:56px;flex-wrap:wrap}
+.tile{width:220px;height:220px;border:2px solid;border-radius:18px;padding:26px;animation:rise .6s cubic-bezier(.2,.8,.2,1) both}
+@keyframes pop{from{opacity:0;transform:rotate(var(--rot)) scale(.6)}to{opacity:1;transform:rotate(var(--rot)) scale(1)}}
+@keyframes rise{from{opacity:0;transform:rotate(var(--rot)) translateY(50px)}to{opacity:1;transform:rotate(var(--rot)) translateY(0)}}
+@keyframes drop{from{opacity:0;transform:rotate(calc(var(--rot) - 14deg)) translateY(-120px) scale(1.1)}to{opacity:1;transform:rotate(var(--rot)) translateY(0) scale(1)}}
+@keyframes slideL{from{opacity:0;transform:translateX(-140px)}to{opacity:1;transform:none}}
+@keyframes slideR{from{opacity:0;transform:translateX(140px)}to{opacity:1;transform:none}}
+@keyframes draw{from{opacity:0;clip-path:inset(0 100% 0 0)}to{opacity:1;clip-path:inset(0 0 0 0)}}
+@keyframes pulse{0%{filter:none}40%{filter:drop-shadow(0 0 24px #111111)}100%{filter:none}}
+@keyframes zoomIn{from{transform:scale(1)}to{transform:scale(1.09)}}
+@keyframes zoomOut{from{transform:scale(1.12)}to{transform:scale(1)}}
+@keyframes pan{from{transform:scale(1.08) translateX(-40px)}to{transform:scale(1.08) translateX(40px)}}
+@keyframes type{from{max-width:0}to{max-width:1200px}}
+@keyframes blink{50%{opacity:0}}
+</style></head>
+<body><div class="wrap"><div class="stage" id="stage"><div class="cam">
+<div class="el" data-i="0" style="left:235px;top:320px;width:460px;height:440px;--rot:0deg;animation:rise .7s cubic-bezier(.2,.8,.2,1) 0.25s both"><div class="card" style="background:#ffffff;border-color:#e2e2e2"><div style="height:16px;width:180px;border-radius:8px;background:#6b6b6b"></div><div style="margin-top:30px"><div style="height:14px;width:209.00000000000003px;border-radius:8px;background:#111111;opacity:0.85;margin-top:0px"></div><div style="height:10px;width:296.40000000000003px;border-radius:8px;background:#d9d9d9;opacity:1;margin-top:12px"></div><div style="height:10px;width:250.8px;border-radius:8px;background:#d9d9d9;opacity:1;margin-top:12px"></div><div style="height:10px;width:205.20000000000002px;border-radius:8px;background:#d9d9d9;opacity:1;margin-top:12px"></div><div style="height:10px;width:159.60000000000002px;border-radius:8px;background:#d9d9d9;opacity:1;margin-top:12px"></div><div style="height:10px;width:114.00000000000001px;border-radius:8px;background:#d9d9d9;opacity:1;margin-top:12px"></div><div style="height:10px;width:68.40000000000002px;border-radius:8px;background:#d9d9d9;opacity:1;margin-top:12px"></div></div></div></div>
+<div class="el" data-i="1" style="left:860px;top:280px;width:420px;height:280px;--rot:-7deg;animation:drop .7s cubic-bezier(.2,.8,.2,1) 0.63s both"><div class="card center" style="background:#ffffff;border-color:#e2e2e2"><svg width="110" height="110" viewBox="0 0 60 60" fill="none" stroke="#111111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="30" cy="20" r="10"/><path d="M10 52c2-12 10-18 20-18s18 6 20 18"/></svg></div></div>
+<div class="el" data-i="2" style="left:957px;top:341px;width:420px;height:280px;--rot:2deg;animation:drop .7s cubic-bezier(.2,.8,.2,1) 1.01s both"><div class="card center" style="background:#ffffff;border-color:#e2e2e2"><svg width="110" height="110" viewBox="0 0 60 60" fill="none" stroke="#111111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6h22l10 10v36a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4z"/><path d="M36 6v10h10M18 30h20M18 38h20M18 46h12"/></svg></div></div>
+<div class="el" data-i="3" style="left:1054px;top:402px;width:420px;height:280px;--rot:-3deg;animation:drop .7s cubic-bezier(.2,.8,.2,1) 1.39s both"><div class="card center" style="background:#ffffff;border-color:#e2e2e2"><svg width="110" height="110" viewBox="0 0 60 60" fill="none" stroke="#111111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16a4 4 0 0 1 4-4h14l6 6h20a4 4 0 0 1 4 4v24a4 4 0 0 1-4 4H10a4 4 0 0 1-4-4z"/></svg></div></div>
+<div class="el" data-i="4" style="left:1151px;top:463px;width:420px;height:280px;--rot:6deg;animation:drop .7s cubic-bezier(.2,.8,.2,1) 1.77s both"><div class="card center" style="background:#ffffff;border-color:#111111"><svg width="110" height="110" viewBox="0 0 60 60" fill="none" stroke="#111111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="26" cy="26" r="16"/><path d="M38 38l14 14"/></svg></div></div>
+</div></div></div>
+<script>
+(function(){var s=document.getElementById('stage');function fit(){var k=Math.min(innerWidth/1920,innerHeight/1080);s.style.transform='scale('+k+')';}fit();addEventListener('resize',fit);
+window.SCENE_DURATION=3.1;
+if(location.hash==='#still'){var t=3.1*1000*0.8;document.getAnimations().forEach(function(a){a.pause();a.currentTime=t;});}})();
+</script></body></html>

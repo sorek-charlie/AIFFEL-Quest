@@ -1,0 +1,231 @@
+{
+  "id": "vid_mxlu0qryg3n7",
+  "folder": "2026-12-13_1213-코덱스-엔진-테스트-흑백인포그래픽",
+  "title": "코덱스 엔진 테스트",
+  "style": "mono",
+  "styleName": "흑백 인포그래픽",
+  "topic": "temp",
+  "date": "2026-12-13",
+  "createdAt": 1797165640078,
+  "updatedAt": 1797165660773,
+  "status": "done",
+  "archived": false,
+  "clips": [
+    {
+      "images": [],
+      "id": "01_00-00_메일-쌓이고-시간-흐름",
+      "file": "scenes/01_00-00_메일-쌓이고-시간-흐름.html",
+      "title": "메일-쌓이고-시간-흐름",
+      "at": 0,
+      "duration": 3.7,
+      "size": 7994,
+      "spec": {
+        "title": "메일-쌓이고-시간-흐름",
+        "layout": "stack",
+        "icons": [
+          "mail",
+          "mail",
+          "mail",
+          "clock"
+        ],
+        "count": 4,
+        "highlight": -1,
+        "keyword": "일정 확인 30분",
+        "zoom": "out",
+        "note": "메일 아이콘이 연달아 쌓이는 동안 시계 바늘이 반 바퀴 돌아 확인에 걸린 시간을 보여 준다.",
+        "useImages": false,
+        "imageQuery": "메일 일정 시계",
+        "imagePrompt": "A black-and-white overhead photo of a growing pile of envelopes beside an unmarked analog clock, with no text or logos."
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "id": "zoom",
+          "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+          "ok": true,
+          "detail": "zoom=out"
+        },
+        {
+          "id": "still",
+          "label": "1.5초 이상 멈춤 없음",
+          "ok": true,
+          "detail": "최대 공백 1.20초"
+        },
+        {
+          "id": "number",
+          "label": "화면에 장면 번호 없음",
+          "ok": true,
+          "detail": "없음"
+        },
+        {
+          "id": "safe",
+          "label": "세이프 존(6%) 안",
+          "ok": true,
+          "detail": "모두 안쪽"
+        },
+        {
+          "id": "font",
+          "label": "키워드 글자 크기 ≥ 28px",
+          "ok": true,
+          "detail": "46px"
+        },
+        {
+          "id": "length",
+          "label": "장면 길이 2.5~14초",
+          "ok": true,
+          "detail": "3.7초"
+        }
+      ],
+      "status": "review",
+      "memo": "",
+      "version": 1,
+      "paragraph": "아침마다 메일함에는 수십 통의 메일이 쌓입니다. 일정 확인만 해도 30분이 훌쩍 지나갑니다."
+    },
+    {
+      "images": [],
+      "id": "02_00-06_메일-골라-요약하고-등록",
+      "file": "scenes/02_00-06_메일-골라-요약하고-등록.html",
+      "title": "메일-골라-요약하고-등록",
+      "at": 6.2,
+      "duration": 3.5,
+      "size": 8632,
+      "spec": {
+        "title": "메일-골라-요약하고-등록",
+        "layout": "flow",
+        "icons": [
+          "mail",
+          "search",
+          "doc",
+          "check"
+        ],
+        "count": 4,
+        "highlight": -1,
+        "keyword": "",
+        "zoom": "pan",
+        "note": "중요 메일 한 통이 묶음에서 빠져나와 요약 문서로 접히고 마지막 일정 칸에 체크가 찍힌다.",
+        "useImages": false,
+        "imageQuery": "메일 문서 캘린더",
+        "imagePrompt": "A monochrome overhead photo of a selected envelope, a folded blank sheet, and a calendar grid without numbers, with no text or logos."
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "id": "zoom",
+          "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+          "ok": true,
+          "detail": "zoom=pan"
+        },
+        {
+          "id": "still",
+          "label": "1.5초 이상 멈춤 없음",
+          "ok": true,
+          "detail": "최대 공백 0.46초"
+        },
+        {
+          "id": "number",
+          "label": "화면에 장면 번호 없음",
+          "ok": true,
+          "detail": "없음"
+        },
+        {
+          "id": "safe",
+          "label": "세이프 존(6%) 안",
+          "ok": true,
+          "detail": "모두 안쪽"
+        },
+        {
+          "id": "font",
+          "label": "키워드 글자 크기 ≥ 28px",
+          "ok": true,
+          "detail": "키워드 없음"
+        },
+        {
+          "id": "length",
+          "label": "장면 길이 2.5~14초",
+          "ok": true,
+          "detail": "3.5초"
+        }
+      ],
+      "status": "review",
+      "memo": "",
+      "version": 1,
+      "paragraph": "에이전트에게 맡기면 중요한 메일만 골라 요약하고, 캘린더에 일정을 넣어 줍니다."
+    },
+    {
+      "images": [],
+      "id": "03_00-11_확보한-시간에-기획",
+      "file": "scenes/03_00-11_확보한-시간에-기획.html",
+      "title": "확보한-시간에-기획",
+      "at": 11.5,
+      "duration": 3.5,
+      "size": 8131,
+      "spec": {
+        "title": "확보한-시간에-기획",
+        "layout": "compare",
+        "icons": [
+          "mail",
+          "clock",
+          "doc"
+        ],
+        "count": 3,
+        "highlight": 2,
+        "keyword": "기획에 집중",
+        "zoom": "in",
+        "note": "시계 테두리의 반 바퀴 구간이 오른쪽 기획 패널로 옮겨가면 그 패널로 줌인하고 문서의 도형들을 한 줄로 정렬한다.",
+        "useImages": false,
+        "imageQuery": "시계 문서 아이디어",
+        "imagePrompt": "A black-and-white overhead photo of a clear desk with an open notebook containing simple planning shapes, with no text or logos."
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "id": "zoom",
+          "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+          "ok": true,
+          "detail": "zoom=in"
+        },
+        {
+          "id": "still",
+          "label": "1.5초 이상 멈춤 없음",
+          "ok": true,
+          "detail": "최대 공백 1.20초"
+        },
+        {
+          "id": "number",
+          "label": "화면에 장면 번호 없음",
+          "ok": true,
+          "detail": "없음"
+        },
+        {
+          "id": "safe",
+          "label": "세이프 존(6%) 안",
+          "ok": true,
+          "detail": "모두 안쪽"
+        },
+        {
+          "id": "font",
+          "label": "키워드 글자 크기 ≥ 28px",
+          "ok": true,
+          "detail": "46px"
+        },
+        {
+          "id": "length",
+          "label": "장면 길이 2.5~14초",
+          "ok": true,
+          "detail": "3.5초"
+        }
+      ],
+      "status": "review",
+      "memo": "",
+      "version": 1,
+      "paragraph": "남는 시간에는 더 중요한 기획에 집중할 수 있습니다."
+    }
+  ],
+  "model": "codex",
+  "engine": "codex",
+  "request": "",
+  "keyword": "",
+  "jobId": "job_mxlu0qry5gee",
+  "totalSec": 14.9,
+  "duration": 10.7
+}

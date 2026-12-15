@@ -1,0 +1,8 @@
+# 사용한 이미지 출처 · 라이선스 (CC BY는 영상 설명란에 표기)
+01_00-00_데이터센터-서버-위의-AI: "Google's first server rack" by Doug Letterman (flickr), BY 2.0 — https://www.flickr.com/photos/47335827@N00/4311944402
+01_00-00_데이터센터-서버-위의-AI: "MVC-250S.yossman.2000-08-02.quakecon2000.server-racks-go-online" by QuakeCon (flickr), BY 2.0 — https://www.flickr.com/photos/55146159@N00/9432563705
+01_00-00_데이터센터-서버-위의-AI: "Technician with laptop working on server rack at NERSC" by Derrick Coetzee from Berkeley, CA, USA (wikimedia), CC0 1.0 — https://commons.wikimedia.org/w/index.php?curid=17445570
+01_00-00_데이터센터-서버-위의-AI: "Jason Scott with an Internet Archive server rack" by Eric Fischer (flickr), BY 2.0 — https://www.flickr.com/photos/24431382@N03/6729743495
+02_00-06_노트북-코딩과-팀-회의: "Business meets Diplomacy" by Österreichisches Außenministerium (flickr), BY 2.0 — https://www.flickr.com/photos/88775815@N04/16895639454
+02_00-06_노트북-코딩과-팀-회의: "Business Meeting" by Rotary Club of Nagpur (flickr), BY 2.0 — https://www.flickr.com/photos/65145438@N07/16722711245
+03_00-11_창가에서-조는-고양이: Codex생성/cx_mxlr4ykmpb3.png — Codex 생성 이미지 (프롬프트: A sleepy cat dozing on a sunny windowsill next to a steaming coffee cup in the warm afternoon light, no text or logos.)

@@ -1,0 +1,5 @@
+# 사용한 이미지 출처 · 라이선스 (CC BY는 영상 설명란에 표기)
+01_00-00_데이터센터-서버-가동: "Google's first server rack" by Doug Letterman (flickr), BY 2.0 — https://www.flickr.com/photos/47335827@N00/4311944402
+01_00-00_데이터센터-서버-가동: "MVC-250S.yossman.2000-08-02.quakecon2000.server-racks-go-online" by QuakeCon (flickr), BY 2.0 — https://www.flickr.com/photos/55146159@N00/9432563705
+01_00-00_데이터센터-서버-가동: "Technician with laptop working on server rack at NERSC" by Derrick Coetzee from Berkeley, CA, USA (wikimedia), CC0 1.0 — https://commons.wikimedia.org/w/index.php?curid=17445570
+01_00-00_데이터센터-서버-가동: "Jason Scott with an Internet Archive server rack" by Eric Fischer (flickr), BY 2.0 — https://www.flickr.com/photos/24431382@N03/6729743495

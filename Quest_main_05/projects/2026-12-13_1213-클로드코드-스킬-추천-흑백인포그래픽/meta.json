@@ -1,0 +1,245 @@
+{
+  "id": "vid_mxlpy3oj5p4c",
+  "folder": "2026-12-13_1213-클로드코드-스킬-추천-흑백인포그래픽",
+  "title": "클로드코드 스킬 추천",
+  "style": "mono",
+  "styleName": "흑백 인포그래픽",
+  "topic": "SKILLS",
+  "date": "2026-12-13",
+  "createdAt": 1797158798371,
+  "updatedAt": 1797158853696,
+  "status": "done",
+  "archived": false,
+  "clips": [
+    {
+      "id": "01_00-00_스킬은-신입-업무-매뉴얼",
+      "file": "scenes/01_00-00_스킬은-신입-업무-매뉴얼.html",
+      "title": "스킬은-신입-업무-매뉴얼",
+      "at": 0,
+      "duration": 3.1,
+      "size": 7648,
+      "spec": {
+        "title": "스킬은-신입-업무-매뉴얼",
+        "layout": "stack",
+        "icons": [
+          "user",
+          "doc",
+          "folder",
+          "search"
+        ],
+        "count": 4,
+        "highlight": 1,
+        "keyword": "스킬 활용",
+        "zoom": "in",
+        "note": "훅: 매뉴얼이 이름·설명만 쌓여 있다가 필요한 한 장이 줌인되어 펼쳐지는 지연 로딩 비유"
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "id": "zoom",
+          "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+          "ok": true,
+          "detail": "zoom=in"
+        },
+        {
+          "id": "still",
+          "label": "1.5초 이상 멈춤 없음",
+          "ok": true,
+          "detail": "최대 공백 0.63초"
+        },
+        {
+          "id": "number",
+          "label": "화면에 장면 번호 없음",
+          "ok": true,
+          "detail": "없음"
+        },
+        {
+          "id": "safe",
+          "label": "세이프 존(6%) 안",
+          "ok": true,
+          "detail": "모두 안쪽"
+        },
+        {
+          "id": "font",
+          "label": "키워드 글자 크기 ≥ 28px",
+          "ok": true,
+          "detail": "46px"
+        },
+        {
+          "id": "length",
+          "label": "장면 길이 2.5~14초",
+          "ok": true,
+          "detail": "3.1초"
+        }
+      ],
+      "status": "review",
+      "memo": "",
+      "version": 1,
+      "paragraph": "스킬은 신입 사원에게 주는 업무 매뉴얼입니다. 평소에는 이름과 설명만 보이고 필요할 때 본문을 읽습니다."
+    },
+    {
+      "id": "02_00-06_클로드엠디-짧게-스킬로-이동",
+      "file": "scenes/02_00-06_클로드엠디-짧게-스킬로-이동.html",
+      "title": "클로드엠디-짧게-스킬로-이동",
+      "at": 6.9,
+      "duration": 3.3,
+      "size": 7911,
+      "spec": {
+        "title": "클로드엠디-짧게-스킬로-이동",
+        "layout": "compare",
+        "icons": [
+          "doc",
+          "gear",
+          "bolt",
+          "check"
+        ],
+        "count": 4,
+        "highlight": 2,
+        "keyword": "스킬로 컨텍스트 절약",
+        "zoom": "in",
+        "note": "왼쪽에 긴 CLAUDE.md, 오른쪽에 짧은 CLAUDE.md+스킬을 놓고 오른쪽 패널로 줌인해 컨텍스트 절감 효과를 강조함"
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "id": "zoom",
+          "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+          "ok": true,
+          "detail": "zoom=in"
+        },
+        {
+          "id": "still",
+          "label": "1.5초 이상 멈춤 없음",
+          "ok": true,
+          "detail": "최대 공백 1.20초"
+        },
+        {
+          "id": "number",
+          "label": "화면에 장면 번호 없음",
+          "ok": true,
+          "detail": "없음"
+        },
+        {
+          "id": "safe",
+          "label": "세이프 존(6%) 안",
+          "ok": true,
+          "detail": "모두 안쪽"
+        },
+        {
+          "id": "font",
+          "label": "키워드 글자 크기 ≥ 28px",
+          "ok": true,
+          "detail": "46px"
+        },
+        {
+          "id": "length",
+          "label": "장면 길이 2.5~14초",
+          "ok": true,
+          "detail": "3.3초"
+        }
+      ],
+      "status": "review",
+      "memo": "비교가 약해요. 오른쪽 패널을 더 강조하고 줌인으로 바꿔 주세요.",
+      "version": 2,
+      "paragraph": "클로드 엠디는 짧게 유지하고, 반복되는 일은 스킬로 옮깁니다. 비교해 보면 컨텍스트 사용량이 크게 줄어듭니다.",
+      "history": [
+        {
+          "version": 1,
+          "file": "versions/02_00-06_클로드엠디-짧게-스킬로-이동_v1.html",
+          "spec": {
+            "title": "클로드엠디-짧게-스킬로-이동",
+            "layout": "compare",
+            "icons": [
+              "doc",
+              "gear",
+              "chart",
+              "check"
+            ],
+            "count": 4,
+            "highlight": 2,
+            "keyword": "스킬 활용",
+            "zoom": "out",
+            "note": "긴 CLAUDE.md 대 짧은 CLAUDE.md+스킬을 나란히 놓고 줌아웃하며 컨텍스트 사용량 차이를 보여 줌"
+          },
+          "at": 1797158843041
+        }
+      ]
+    },
+    {
+      "id": "03_00-14_검증-실패시-스킬로-재시도",
+      "file": "scenes/03_00-14_검증-실패시-스킬로-재시도.html",
+      "title": "검증-실패시-스킬로-재시도",
+      "at": 14.3,
+      "duration": 2.5,
+      "size": 8251,
+      "spec": {
+        "title": "검증-실패시-스킬로-재시도",
+        "layout": "flow",
+        "icons": [
+          "gear",
+          "search",
+          "check",
+          "bolt"
+        ],
+        "count": 4,
+        "highlight": 1,
+        "keyword": "스킬 활용",
+        "zoom": "pan",
+        "note": "스킬→생성→검증→저장 흐름을 따라 이동하다 검증에서 스킬 단계로 되돌아가는 루프를 최대 2회 보여 줌"
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "id": "zoom",
+          "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+          "ok": true,
+          "detail": "zoom=pan"
+        },
+        {
+          "id": "still",
+          "label": "1.5초 이상 멈춤 없음",
+          "ok": true,
+          "detail": "최대 공백 0.37초"
+        },
+        {
+          "id": "number",
+          "label": "화면에 장면 번호 없음",
+          "ok": true,
+          "detail": "없음"
+        },
+        {
+          "id": "safe",
+          "label": "세이프 존(6%) 안",
+          "ok": true,
+          "detail": "모두 안쪽"
+        },
+        {
+          "id": "font",
+          "label": "키워드 글자 크기 ≥ 28px",
+          "ok": true,
+          "detail": "46px"
+        },
+        {
+          "id": "length",
+          "label": "장면 길이 2.5~14초",
+          "ok": true,
+          "detail": "2.5초"
+        }
+      ],
+      "status": "review",
+      "memo": "",
+      "version": 1,
+      "paragraph": "검증 룰에 걸리면 다시 스킬 단계로 돌아갑니다. 재시도는 최대 두 번입니다."
+    }
+  ],
+  "model": "opus",
+  "engine": "claude",
+  "purpose": "broll",
+  "startPct": "",
+  "endPct": "",
+  "request": "",
+  "keyword": "스킬 활용",
+  "jobId": "job_mxlpy3ojmmjt",
+  "totalSec": 19.2,
+  "duration": 8.9
+}

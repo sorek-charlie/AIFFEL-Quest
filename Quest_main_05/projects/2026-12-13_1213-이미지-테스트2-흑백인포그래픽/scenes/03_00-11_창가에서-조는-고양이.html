@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>창가에서-조는-고양이</title>
+<script type="application/json" id="scene-meta">{"engine":"rain-studio-render/1","style":"mono","layout":"photo","duration":3.5,"zoom":"pan","starts":[0.25,0.82,1.4,1.97,3.17],"images":["/imagedb/Codex%EC%83%9D%EC%84%B1/cx_mxlr4ykmpb3.png"],"boxes":[{"x":185,"y":190,"w":1240,"h":700},{"x":1385,"y":220,"w":400,"h":190},{"x":1385,"y":460,"w":400,"h":190},{"x":1385,"y":700,"w":400,"h":190}],"keyword":"지친 오후","keywordSize":46,"sceneNumberShown":false,"title":"창가에서-조는-고양이","spec":{"title":"창가에서-조는-고양이","layout":"photo","icons":["clock","image","user"],"count":3,"highlight":-1,"keyword":"지친 오후","zoom":"pan","useImages":true,"imageQuery":"고양이 창가 커피","imagePrompt":"A sleepy cat dozing on a sunny windowsill next to a steaming coffee cup in the warm afternoon light, no text or logos.","note":"DB에 없는 고양이 장면이라 Codex로 생성하고, 느린 팬으로 나른한 오후 분위기를 보탠다"}}</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;overflow:hidden;background:#000}
+.wrap{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.stage{position:relative;width:1920px;height:1080px;background:#ffffff;overflow:hidden;transform-origin:center;flex:none;font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+.cam{position:absolute;inset:0;animation:pan 3.5s ease-in-out both}
+.el{position:absolute;transform:rotate(var(--rot))}
+.card{width:100%;height:100%;border:2px solid;border-radius:22px;padding:36px;box-shadow:0 18px 40px rgba(0,0,0,.08);position:relative}
+.center{display:flex;align-items:center;justify-content:center;padding:0}
+.row{display:flex;align-items:center}
+.dots{display:flex;gap:8px;margin-top:16px}.dots b{width:16px;height:16px;border-radius:4px;display:block}
+.badge{position:absolute;right:30px;bottom:30px;width:84px;height:84px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.arrow{position:relative;height:6px;border-radius:3px;transform-origin:left center}
+.arrow i{position:absolute;right:-14px;top:-9px;border:12px solid transparent;border-left-width:16px}
+.browser{width:100%;height:100%;border:2px solid;border-radius:20px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.08)}
+.bar{height:62px;border-bottom:2px solid;display:flex;align-items:center;gap:12px;padding:0 24px}
+.bar i{width:18px;height:18px;border-radius:50%;display:block}
+.url{margin-left:30px;height:26px;width:520px;border-radius:13px}
+.bbody{padding:50px 60px}
+.kw{font-size:46px;font-weight:800;letter-spacing:-0.5px;display:flex;align-items:center;gap:6px;height:56px}
+.type{display:inline-block;overflow:hidden;white-space:nowrap;animation:type 1.2s steps(14) .9s both}
+.caret{width:4px;height:48px;display:block;animation:blink .8s step-end infinite}
+.tiles{display:flex;gap:28px;margin-top:56px;flex-wrap:wrap}
+.kb{width:100%;height:100%;animation:kb 3.5s ease-in-out both}
+@keyframes kb{from{transform:scale(1.02) translate(0,0)}to{transform:scale(1.14) translate(-2%,-1%)}}
+.tile{width:220px;height:220px;border:2px solid;border-radius:18px;padding:26px;animation:rise .6s cubic-bezier(.2,.8,.2,1) both}
+@keyframes pop{from{opacity:0;transform:rotate(var(--rot)) scale(.6)}to{opacity:1;transform:rotate(var(--rot)) scale(1)}}
+@keyframes rise{from{opacity:0;transform:rotate(var(--rot)) translateY(50px)}to{opacity:1;transform:rotate(var(--rot)) translateY(0)}}
+@keyframes drop{from{opacity:0;transform:rotate(calc(var(--rot) - 14deg)) translateY(-120px) scale(1.1)}to{opacity:1;transform:rotate(var(--rot)) translateY(0) scale(1)}}
+@keyframes slideL{from{opacity:0;transform:translateX(-140px)}to{opacity:1;transform:none}}
+@keyframes slideR{from{opacity:0;transform:translateX(140px)}to{opacity:1;transform:none}}
+@keyframes draw{from{opacity:0;clip-path:inset(0 100% 0 0)}to{opacity:1;clip-path:inset(0 0 0 0)}}
+@keyframes pulse{0%{filter:none}40%{filter:drop-shadow(0 0 24px #111111)}100%{filter:none}}
+@keyframes zoomIn{from{transform:scale(1)}to{transform:scale(1.09)}}
+@keyframes zoomOut{from{transform:scale(1.12)}to{transform:scale(1)}}
+@keyframes pan{from{transform:scale(1.08) translateX(-40px)}to{transform:scale(1.08) translateX(40px)}}
+@keyframes type{from{max-width:0}to{max-width:1200px}}
+@keyframes blink{50%{opacity:0}}
+</style></head>
+<body><div class="wrap"><div class="stage" id="stage"><div class="cam">
+<div class="el" data-i="0" style="left:185px;top:190px;width:1240px;height:700px;--rot:0deg;animation:pop .7s cubic-bezier(.2,.8,.2,1) 0.25s both,pulse .8s ease 3.17s 1"><div class="card" style="padding:0;overflow:hidden;border-color:#e2e2e2"><div class="kb"><div style="width:1240px;height:700px;border-radius:0px;overflow:hidden;background:#ddd;"><img src="../../../imagedb/Codex%EC%83%9D%EC%84%B1/cx_mxlr4ykmpb3.png" style="width:100%;height:100%;object-fit:cover;display:block" alt=""></div></div></div></div>
+<div class="el" data-i="1" style="left:1385px;top:220px;width:400px;height:190px;--rot:0deg;animation:slideR .7s cubic-bezier(.2,.8,.2,1) 0.82s both"><div class="card row" style="padding:22px;background:#ffffff;border-color:#e2e2e2"><svg width="64" height="64" viewBox="0 0 60 60" fill="none" stroke="#111111" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="30" cy="30" r="22"/><path d="M30 16v15l10 6"/></svg><div style="margin-left:22px;flex:1"><div style="height:14px;width:104.50000000000001px;border-radius:8px;background:#111111;opacity:0.85;margin-top:0px"></div><div style="height:10px;width:148.20000000000002px;border-radius:8px;background:#d9d9d9;opacity:1;margin-top:12px"></div><div style="height:10px;width:125.4px;border-radius:8px;background:#d9d9d9;opacity:1;margin-top:12px"></div></div></div></div>
+<div class="el" data-i="2" style="left:1385px;top:460px;width:400px;height:190px;--rot:0deg;animation:slideR .7s cubic-bezier(.2,.8,.2,1) 1.4s both"><div class="card row" style="padding:22px;background:#ffffff;border-color:#e2e2e2"><svg width="64" height="64" viewBox="0 0 60 60" fill="none" stroke="#111111" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="10" width="48" height="40" rx="5"/><circle cx="20" cy="24" r="5"/><path d="M6 44l14-12 10 8 8-6 16 12"/></svg><div style="margin-left:22px;flex:1"><div style="height:14px;width:104.50000000000001px;border-radius:8px;background:#111111;opacity:0.85;margin-top:0px"></div><div style="height:10px;width:148.20000000000002px;border-radius:8px;background:#d9d9d9;opacity:1;margin-top:12px"></div><div style="height:10px;width:125.4px;border-radius:8px;background:#d9d9d9;opacity:1;margin-top:12px"></div></div></div></div>
+<div class="el" data-i="3" style="left:1385px;top:700px;width:400px;height:190px;--rot:0deg;animation:slideR .7s cubic-bezier(.2,.8,.2,1) 1.97s both"><div class="card row" style="padding:22px;background:#ffffff;border-color:#e2e2e2"><svg width="64" height="64" viewBox="0 0 60 60" fill="none" stroke="#111111" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="30" cy="20" r="10"/><path d="M10 52c2-12 10-18 20-18s18 6 20 18"/></svg><div style="margin-left:22px;flex:1"><div style="height:14px;width:104.50000000000001px;border-radius:8px;background:#111111;opacity:0.85;margin-top:0px"></div><div style="height:10px;width:148.20000000000002px;border-radius:8px;background:#d9d9d9;opacity:1;margin-top:12px"></div><div style="height:10px;width:125.4px;border-radius:8px;background:#d9d9d9;opacity:1;margin-top:12px"></div></div></div></div>
+</div></div></div>
+<script>
+(function(){var s=document.getElementById('stage');function fit(){var k=Math.min(innerWidth/1920,innerHeight/1080);s.style.transform='scale('+k+')';}fit();addEventListener('resize',fit);
+window.SCENE_DURATION=3.5;
+if(location.hash==='#still'){var t=3.5*1000*0.8;document.getAnimations().forEach(function(a){a.pause();a.currentTime=t;});}})();
+</script></body></html>

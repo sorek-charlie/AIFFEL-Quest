@@ -1,0 +1,128 @@
+{
+  "id": "vid_mxluhg3mhweg",
+  "folder": "2026-12-13_1213-제목없음-아이코닉",
+  "title": "제목없음",
+  "style": "iconic",
+  "styleName": "아이코닉",
+  "topic": "temp",
+  "date": "2026-12-13",
+  "createdAt": 1797166419394,
+  "updatedAt": 1797166525295,
+  "status": "done",
+  "archived": false,
+  "clips": [
+    {
+      "images": [
+        {
+          "id": "codex_mxlr4ykmpb3",
+          "url": "/imagedb/Codex%EC%83%9D%EC%84%B1/cx_mxlr4ykmpb3.png",
+          "kind": "codex",
+          "license": "codex-generated",
+          "creator": "Codex (OpenAI 이미지 생성)",
+          "title": "A sleepy cat dozing on a sunny windowsill next to a steaming coffee cup in the warm afternoon light, no text or logos."
+        }
+      ],
+      "id": "01_00-00_창틀-고양이-표현주의-유화",
+      "file": "scenes/01_00-00_창틀-고양이-표현주의-유화.html",
+      "title": "창틀-고양이-표현주의-유화",
+      "at": 0,
+      "duration": 10.3,
+      "size": 8588,
+      "spec": {
+        "title": "창틀-고양이-표현주의-유화",
+        "layout": "photo",
+        "icons": [
+          "image",
+          "bolt",
+          "gear"
+        ],
+        "count": 3,
+        "highlight": 0,
+        "keyword": "표현주의 유화",
+        "zoom": "in",
+        "note": "실제 고양이 사진 대신 원고가 묘사한 표현주의 유화 그림 자체를 크게 보여 주고, 켄 번즈 줌인으로 소용돌이치는 털 붓터치에 다가가 말로만 듣던 화풍을 눈으로 이해시킨다",
+        "useImages": true,
+        "imageQuery": "표현주의 유화 고양이 그림",
+        "imagePrompt": "An expressionist oil painting on canvas of a cat lounging lazily on a windowsill, thick visible impasto brushstrokes, fur rendered in dynamic swirling strokes, bold saturated contrasting colors, distorted abstracted window frame and background in early 20th-century expressionist style, painterly texture filling the whole frame, no text or logos."
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "id": "zoom",
+          "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+          "ok": true,
+          "detail": "zoom=in"
+        },
+        {
+          "id": "still",
+          "label": "1.5초 이상 멈춤 없음",
+          "ok": true,
+          "detail": "최대 공백 1.20초"
+        },
+        {
+          "id": "number",
+          "label": "화면에 장면 번호 없음",
+          "ok": true,
+          "detail": "없음"
+        },
+        {
+          "id": "safe",
+          "label": "세이프 존(6%) 안",
+          "ok": true,
+          "detail": "모두 안쪽"
+        },
+        {
+          "id": "font",
+          "label": "키워드 글자 크기 ≥ 28px",
+          "ok": true,
+          "detail": "키워드 없음"
+        },
+        {
+          "id": "length",
+          "label": "장면 길이 2.5~14초",
+          "ok": true,
+          "detail": "10.3초"
+        }
+      ],
+      "status": "review",
+      "memo": "",
+      "version": 2,
+      "paragraph": "창틀에서 나른하게 쉬고 있는 고양이를 생동감 넘치는 유화로 그려보세요. 왜곡되고 표현력 있는 붓터치와 대담하고 선명한 색상으로 표현하세요. 고양이의 털은 역동적이고 소용돌이치는 붓터치로 표현하고, 창틀과 배경은 20세기 표현주의 스타일로 추상화하세요.",
+      "history": [
+        {
+          "version": 1,
+          "file": "versions/01_00-00_창틀-고양이-표현주의-유화_v1.html",
+          "spec": {
+            "title": "창틀-고양이-표현주의-유화",
+            "layout": "photo",
+            "icons": [
+              "image",
+              "bolt",
+              "gear"
+            ],
+            "count": 3,
+            "highlight": 0,
+            "keyword": "표현주의 유화",
+            "zoom": "in",
+            "note": "완성될 그림의 모습을 사진으로 크게 보여 주고, 켄 번즈 줌인으로 소용돌이치는 붓터치 질감에 다가가 말로만 듣던 화풍을 눈으로 이해시킨다",
+            "useImages": true,
+            "imageQuery": "고양이 창틀 유화 그림",
+            "imagePrompt": "A vivid expressionist oil painting of a cat lounging lazily on a windowsill, with distorted, expressive swirling brushstrokes in the fur, bold saturated colors, and an abstracted early 20th-century expressionist window frame and background, no text or logos."
+          },
+          "at": 1797166513858
+        }
+      ]
+    }
+  ],
+  "model": "opus",
+  "engine": "claude",
+  "account": "acc_mxoicuiat586",
+  "purpose": "broll",
+  "startPct": "",
+  "endPct": "",
+  "request": "",
+  "keyword": "",
+  "jobId": "job_mxluhg3mhcpf",
+  "totalSec": 17.2,
+  "duration": 10.3
+}
