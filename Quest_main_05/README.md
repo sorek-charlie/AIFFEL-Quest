@@ -10,7 +10,9 @@
 | [docs/소렉스튜디오_구성도.html (바로 보기)](https://htmlpreview.github.io/?https://github.com/sorek-charlie/AIFFEL-Quest/blob/main/Quest_main_05/docs/%EC%86%8C%EB%A0%89%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4_%EA%B5%AC%EC%84%B1%EB%8F%84.html) | 한 장 구성도: 에이전트 · 하네스 흐름(오케스트레이터 → 생성 담당 → 렌더러 → 검증자 → 저장), 수정 요청 루프, 편집 기억, 에이전트 5부품, 결정적 vs 비결정적 |
 | [docs/평가결과.md](docs/평가결과.md) | 대표 시나리오 6개의 완료율 · 검증 통과율 · 시간 · 토큰/비용, 실패 사례 (`npm run eval`) |
 | [docs/배포안내.md](docs/배포안내.md) | 실행 모드 4종(local · tunnel · api · demo), 공개 모드에서 막는 것, 배포 순서, 실행 파일 |
-| 배포 · 실행 파일 | [SorexStudio.exe](https://github.com/sorek-charlie/AIFFEL-Quest/raw/main/Quest_main_05/SorexStudio.exe) — 서버에 따로 배포하지 않고 실행 파일로 보여 줍니다. 저장소의 `Quest_main_05` 폴더를 받아 그 안에서 `SorexStudio.exe`를 더블클릭하면 서버가 켜지고 브라우저가 http://localhost:4545 로 열립니다(Windows, Node.js 설치 불필요). |
+| 배포 · 바로 실행 (다운로드 없음) | 브라우저에서 바로 열립니다: **[https://sorek-studio-sorex-studio-onrender-com.onrender.com](https://sorek-studio-sorex-studio-onrender-com.onrender.com/)** — 로컬 엔진 · 사진 → 그림만 돌아가는 상시 공개판(비용 없음, 15분 동안 접속이 없으면 잠들었다가 첫 접속 때 약 1분 뒤 깨어남). 배포 서버 수용 기준 재확인: [docs/평가결과_배포.md](docs/평가결과_배포.md) — 6/6 완료, 검증 100% |
+| 배포 (Claude 엔진 시연) | 이 PC를 터널로 잠시 공개합니다: `npm run tunnel` → 창에 나오는 `https://….trycloudflare.com` 주소 + 접속 암호. Claude 구독 범위에서 돌고, PC가 켜져 있는 동안만 열립니다 |
+| 실행 파일 · PC용 다운로드 | [Quest_main_05 폴더째 받기(zip)](https://download-directory.github.io/?url=https://github.com/sorek-charlie/AIFFEL-Quest/tree/main/Quest_main_05) → 압축을 푼 폴더 안에서 `SorexStudio.exe` 더블클릭 → 서버가 켜지고 브라우저가 열립니다(Windows, Node.js 설치 불필요). exe만 따로 받으면 옆의 `server.js`를 찾지 못해 실행되지 않습니다 |
 
 ## 구성도
 [![소렉스튜디오 — 에이전트 · 하네스 구성도](docs/captures/00_구성도.png)](https://htmlpreview.github.io/?https://github.com/sorek-charlie/AIFFEL-Quest/blob/main/Quest_main_05/docs/%EC%86%8C%EB%A0%89%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4_%EA%B5%AC%EC%84%B1%EB%8F%84.html)
@@ -31,7 +33,7 @@
 cd 스튜디오웹앱      # 이 README가 있는 폴더
 npm start
 ```
-브라우저에서 http://localhost:4545 을 엽니다. (Node.js 18 이상, 추가 설치 없음. '사진 → 그림'만 Python 3 + numpy · Pillow 필요, OpenCV가 있으면 유화 품질이 더 좋아짐)
+브라우저에서 `http://localhost:4545` 를 엽니다(앱을 켠 PC 안에서만 열리는 주소). (Node.js 18 이상, 추가 설치 없음. '사진 → 그림'만 Python 3 + numpy · Pillow 필요, OpenCV가 있으면 유화 품질이 더 좋아짐)
 
 - 실행 엔진 **Claude Code**: 설치·로그인된 `claude` 명령을 `claude -p`(텍스트 모드)로 호출해 장면 명세를 만듭니다.
 - 실행 엔진 **Codex**: `codex exec`(읽기 전용, 도구 없이 최종 답만)로 장면 명세를 씁니다. 모델은 설정의 'Codex 모델'(비우면 codex 기본값). 수정 요청도 그 영상을 만든 엔진이 처리합니다.
@@ -68,7 +70,7 @@ npm start
 
 ## 말을 이미지로 — 이미지 DB와 Codex
 - `imagedb/<주제 폴더>/` — 25개 주제 폴더(서버·데이터센터, 회의·팀워크, 돈·비용 …)에 약 1000장. 목록과 출처는 `imagedb/index.json`, 사람이 읽는 출처 목록은 `imagedb/CREDITS.md`.
-- **GitHub 저장소에는 샘플 50장만** 들어 있습니다(영상이 쓰는 사진 + 주제 폴더별 1~2장). 전체 약 1000장은 아래 수집 명령으로 다시 받습니다.
+- GitHub 저장소에 약 1000장 전체가 들어 있습니다. 새로 모으거나 늘리려면 아래 수집 명령을 씁니다.
 - 수집: `python tools/collect_images.py --per 40` (Openverse, **CC0 · 퍼블릭 도메인 · CC BY만**, 상업 이용 가능). 이어받기가 되므로 다시 실행해도 이미 받은 것은 건너뜁니다.
 - 새 영상 만들기에서 "이미지 DB에서 원고에 맞는 이미지 찾아 넣기"를 켜면, Claude가 장면마다 `imageQuery`(검색어)와 `imagePrompt`(생성 프롬프트)를 쓰고, 코드가 DB에서 맞는 사진을 찾아 장면에 넣습니다.
 - "맞는 이미지가 없으면 Codex로 새 이미지 생성"을 켜면, DB에 맞는 사진이 없을 때 `codex exec`(Codex CLI, ChatGPT 로그인 필요)가 그림을 만들어 `imagedb/Codex생성/`에 넣고 다음부터 재사용합니다. 한 장에 약 1분.
@@ -140,4 +142,4 @@ Claude Code용 매뉴얼은 스킬 `.claude/skills/photo-art/SKILL.md`에 있습
 - 관찰: 작업 화면에 단계별 시간 · 도구 호출 · 모델 호출 · 토큰 · 비용이 나옵니다. 기록하지 못한 값은 "알 수 없음"으로 표시합니다. 모델 호출이 실패해 로컬 엔진으로 넘어가면 "로컬 엔진 대체"로 표시합니다.
 - 재개: 서버가 꺼질 때 실행 중이던 작업은 다시 켤 때 이어서 실행합니다(2회까지).
 - 평가: `npm run eval`(로컬 엔진) · `node tools/eval.js --engines local,claude --no-skill`(엔진 · 스킬 유무 비교).
-- 실행 파일: `npm run build:exe` → `SorexStudio.exe`(더블클릭하면 서버를 켜고 브라우저를 엽니다).
+- 실행 파일: `npm run build:exe` → `SorexStudio.exe`(더블클릭하면 서버를 켜고 브라우저를 엽니다). 저장소에도 들어 있으며, 폴더째 받아야 실행됩니다.
