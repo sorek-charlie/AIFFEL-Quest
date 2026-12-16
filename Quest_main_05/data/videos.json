@@ -1,5 +1,1551 @@
 [
   {
+    "id": "vid_mxpits2dfas7",
+    "folder": "2026-12-16_1216-비-갠-뒤-햇살과-풀잎-이슬-30초-사진판-파스텔",
+    "title": "비 갠 뒤 햇살과 풀잎 이슬 30초 사진판",
+    "style": "pastel",
+    "styleName": "파스텔",
+    "topic": "temp",
+    "date": "2026-12-16",
+    "createdAt": 1797388704085,
+    "updatedAt": 1797388783301,
+    "status": "done",
+    "archived": false,
+    "clips": [
+      {
+        "images": [
+          {
+            "id": "web_15ea94e62e23",
+            "url": "/imagedb/%EB%B9%84%C2%B7%EB%B9%84%EC%98%A4%EB%8A%94%EB%82%A0/15ea94e62e23.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "Launchyourgenius",
+            "landingUrl": "https://www.flickr.com/photos/119832688@N08/13013805043",
+            "title": "Rain drops on my garden!"
+          },
+          {
+            "id": "web_1932a5766e81",
+            "url": "/imagedb/%EB%B9%84%C2%B7%EB%B9%84%EC%98%A4%EB%8A%94%EB%82%A0/1932a5766e81.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "steve.garner32",
+            "landingUrl": "https://www.flickr.com/photos/22032337@N02/8416864736",
+            "title": "Rain drops"
+          },
+          {
+            "id": "web_25e8f1e54223",
+            "url": "/imagedb/%EB%B9%84%C2%B7%EB%B9%84%EC%98%A4%EB%8A%94%EB%82%A0/25e8f1e54223.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "James P. Mann",
+            "landingUrl": "https://www.flickr.com/photos/22979102@N04/9371788563",
+            "title": "Rain Drops Hanging From Branch"
+          },
+          {
+            "id": "web_38ae7ee5dbf5",
+            "url": "/imagedb/%EB%B9%84%C2%B7%EB%B9%84%EC%98%A4%EB%8A%94%EB%82%A0/38ae7ee5dbf5.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "joka2000",
+            "landingUrl": "https://www.flickr.com/photos/77585122@N00/145404469",
+            "title": "Rain-drops and seeds"
+          }
+        ],
+        "id": "01_00-00_회색-구름-아래-조용히-내리는-비",
+        "file": "scenes/01_00-00_회색-구름-아래-조용히-내리는-비.html",
+        "title": "회색-구름-아래-조용히-내리는-비",
+        "at": 0,
+        "duration": 7.5,
+        "size": 8643,
+        "spec": {
+          "title": "회색-구름-아래-조용히-내리는-비",
+          "layout": "photo",
+          "icons": [
+            "cloud",
+            "clock",
+            "image"
+          ],
+          "count": 3,
+          "highlight": -1,
+          "keyword": "",
+          "zoom": "out",
+          "useImages": true,
+          "imageQuery": "비 빗방울 흐린 구름",
+          "imagePrompt": "Soft pastel scene of gentle steady rain falling from heavy gray clouds over a quiet wet meadow, calm muted atmosphere, no text, no logos.",
+          "note": "빗방울 클로즈업에서 줌아웃해 흐린 하늘 아래 젖은 풀밭 전체의 가라앉은 분위기를 드러낸다."
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=out"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "7.5초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "회색 구름 아래, 하루 종일 조용히 비가 내립니다. 풀밭은 젖고 공기는 차분하게 가라앉아 있어요."
+      },
+      {
+        "images": [
+          {
+            "id": "web_0bb9319ba0c8",
+            "url": "/imagedb/%ED%96%87%EC%82%B4%C2%B7%EA%B5%AC%EB%A6%84/0bb9319ba0c8.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "theharv58",
+            "landingUrl": "https://www.flickr.com/photos/23775118@N06/42326673132",
+            "title": "sunbeams through clouds"
+          },
+          {
+            "id": "web_51f22c6cc9ba",
+            "url": "/imagedb/%ED%96%87%EC%82%B4%C2%B7%EA%B5%AC%EB%A6%84/51f22c6cc9ba.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "Bernd Thaller",
+            "landingUrl": "https://www.flickr.com/photos/44296132@N06/25782909758",
+            "title": "Sun Breaks through the Clouds"
+          }
+        ],
+        "id": "02_00-06_구름이-갈라지며-쏟아지는-햇살",
+        "file": "scenes/02_00-06_구름이-갈라지며-쏟아지는-햇살.html",
+        "title": "구름이-갈라지며-쏟아지는-햇살",
+        "at": 6.3,
+        "duration": 7.5,
+        "size": 8094,
+        "spec": {
+          "title": "구름이-갈라지며-쏟아지는-햇살",
+          "layout": "compare",
+          "icons": [
+            "cloud",
+            "bolt",
+            "image"
+          ],
+          "count": 2,
+          "highlight": 1,
+          "keyword": "",
+          "zoom": "in",
+          "useImages": true,
+          "imageQuery": "햇살 구름 갈라지 빛",
+          "imagePrompt": "Pastel landscape where gray clouds slowly part and a single beam of warm sunlight pours down onto a green meadow, no text, no logos.",
+          "note": "흐린 하늘(앞)과 햇살이 비치는 하늘(뒤)을 나란히 두고, 결론 쪽인 햇살 패널을 강조해 줌인한다. 연속으로 사진만 쓰지 않도록 레이아웃을 바꿨다."
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=in"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "7.5초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "그때 구름 사이가 천천히 갈라지고, 한 줄기 햇살이 풀밭 위로 쏟아져 내립니다."
+      },
+      {
+        "images": [
+          {
+            "id": "web_19bbd13b731b",
+            "url": "/imagedb/%ED%92%80%EC%9E%8E%C2%B7%EC%9D%B4%EC%8A%AC/19bbd13b731b.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "jenny downing",
+            "landingUrl": "https://www.flickr.com/photos/7941044@N06/8691437509",
+            "title": "dandelion [ˈdandɪlʌɪən]"
+          },
+          {
+            "id": "web_35ee2c8a6030",
+            "url": "/imagedb/%ED%92%80%EC%9E%8E%C2%B7%EC%9D%B4%EC%8A%AC/35ee2c8a6030.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "alcides OTA",
+            "landingUrl": "https://www.flickr.com/photos/41032277@N07/3778057508",
+            "title": "Iluminação Natural"
+          },
+          {
+            "id": "web_4493a61e2876",
+            "url": "/imagedb/%ED%92%80%EC%9E%8E%C2%B7%EC%9D%B4%EC%8A%AC/4493a61e2876.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "*suika *",
+            "landingUrl": "https://www.flickr.com/photos/14376024@N00/178808500",
+            "title": "Rain 2"
+          },
+          {
+            "id": "web_570a6908c5bb",
+            "url": "/imagedb/%ED%92%80%EC%9E%8E%C2%B7%EC%9D%B4%EC%8A%AC/570a6908c5bb.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "tarotastic",
+            "landingUrl": "https://www.flickr.com/photos/30674396@N00/228103079",
+            "title": "The Grass Is Always Greener...."
+          }
+        ],
+        "id": "03_00-11_풀잎-끝에-맺혀-반짝이는-이슬",
+        "file": "scenes/03_00-11_풀잎-끝에-맺혀-반짝이는-이슬.html",
+        "title": "풀잎-끝에-맺혀-반짝이는-이슬",
+        "at": 11.4,
+        "duration": 7.5,
+        "size": 8539,
+        "spec": {
+          "title": "풀잎-끝에-맺혀-반짝이는-이슬",
+          "layout": "photo",
+          "icons": [
+            "image",
+            "search",
+            "bolt"
+          ],
+          "count": 3,
+          "highlight": 1,
+          "keyword": "",
+          "zoom": "in",
+          "useImages": true,
+          "imageQuery": "이슬 풀잎 물방울 반짝",
+          "imagePrompt": "Pastel macro view of tiny dew drops on the tips of grass blades sparkling like little jewels in fresh sunlight, no text, no logos.",
+          "note": "풀잎 끝 이슬 방울로 천천히 줌인해 보석처럼 반짝이는 순간을 가까이에서 보여 준다."
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=in"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "7.5초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "빗방울을 머금은 풀잎 끝마다 이슬이 맺히고, 햇빛을 받아 작은 보석처럼 반짝입니다."
+      },
+      {
+        "images": [
+          {
+            "id": "web_048ef24d1825",
+            "url": "/imagedb/%EB%93%A4%ED%8C%90%C2%B7%ED%92%80%EB%B0%AD/048ef24d1825.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "Horia Varlan",
+            "landingUrl": "https://www.flickr.com/photos/10361931@N06/5245030612",
+            "title": "Green meadow surrounded by high peaks"
+          },
+          {
+            "id": "web_2b8141af51a0",
+            "url": "/imagedb/%EB%93%A4%ED%8C%90%C2%B7%ED%92%80%EB%B0%AD/2b8141af51a0.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "OregonDOT",
+            "landingUrl": "https://www.flickr.com/photos/28364885@N02/50345857702",
+            "title": "Green meadow"
+          },
+          {
+            "id": "web_3e6575147610",
+            "url": "/imagedb/%EB%93%A4%ED%8C%90%C2%B7%ED%92%80%EB%B0%AD/3e6575147610.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "Tommie Hansen",
+            "landingUrl": "https://www.flickr.com/photos/43830692@N04/18119005730",
+            "title": "Green meadow - Angarnssjöängen, Stockholm"
+          },
+          {
+            "id": "web_4685e82bf814",
+            "url": "/imagedb/%EB%93%A4%ED%8C%90%C2%B7%ED%92%80%EB%B0%AD/4685e82bf814.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "Tommie Hansen",
+            "landingUrl": "https://www.flickr.com/photos/43830692@N04/18306591965",
+            "title": "Green meadow and odd lightning - Angarnssjöängen, Stockholm"
+          }
+        ],
+        "id": "04_00-16_이슬이-굴러-떨어지고-빛이-번짐",
+        "file": "scenes/04_00-16_이슬이-굴러-떨어지고-빛이-번짐.html",
+        "title": "이슬이-굴러-떨어지고-빛이-번짐",
+        "at": 16.9,
+        "duration": 7.5,
+        "size": 8586,
+        "spec": {
+          "title": "이슬이-굴러-떨어지고-빛이-번짐",
+          "layout": "photo",
+          "icons": [
+            "image",
+            "cloud",
+            "check"
+          ],
+          "count": 3,
+          "highlight": -1,
+          "keyword": "",
+          "zoom": "pan",
+          "useImages": true,
+          "imageQuery": "풀밭 들판 따스한 빛",
+          "imagePrompt": "Pastel scene of a dew drop rolling off a grass blade in a light breeze, with a wide meadow after the rain glowing in warm golden light, no text, no logos.",
+          "note": "바람 따라 옆으로 흐르는 팬으로 이슬이 떨어지는 풀잎에서 따스한 빛이 퍼진 들판까지 이어 간다."
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=pan"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "7.5초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "바람이 살짝 불자 이슬 한 방울이 또르르 굴러 떨어지고, 비 갠 들판에 따스한 빛이 가득 번집니다."
+      }
+    ],
+    "model": "opus",
+    "engine": "claude",
+    "account": "acc_mxoicuiat586",
+    "request": "장면 4개 × 7.5초 = 30초. 모든 장면에 사진을 크게 쓰는 photo 레이아웃 위주로. imageQuery는 장면마다 한국어로: 1) 비 빗방울 흐린 구름 2) 햇살 구름 갈라지 빛 3) 이슬 풀잎 물방울 반짝 4) 풀밭 들판 따스한 빛. 1번 줌아웃, 3번 줌인. 텍스트 없이 그림과 움직임으로만.",
+    "keyword": "",
+    "jobId": "job_mxpits2dalb7",
+    "engineUsed": "claude",
+    "fallback": "",
+    "totalSec": 23.1,
+    "duration": 30,
+    "cover": "01_00-00_회색-구름-아래-조용히-내리는-비"
+  },
+  {
+    "id": "vid_mxpilt28e0v8",
+    "folder": "2026-12-16_1216-비-갠-뒤-햇살과-풀잎-이슬-30초-파스텔",
+    "title": "비 갠 뒤 햇살과 풀잎 이슬 30초",
+    "style": "pastel",
+    "styleName": "파스텔",
+    "topic": "temp",
+    "date": "2026-12-16",
+    "createdAt": 1797388332128,
+    "updatedAt": 1797388348603,
+    "status": "done",
+    "archived": false,
+    "clips": [
+      {
+        "images": [],
+        "id": "01_00-00_회색-하늘-아래-비-내림",
+        "file": "scenes/01_00-00_회색-하늘-아래-비-내림.html",
+        "title": "회색-하늘-아래-비-내림",
+        "at": 0,
+        "duration": 7.5,
+        "size": 8147,
+        "spec": {
+          "title": "회색-하늘-아래-비-내림",
+          "layout": "photo",
+          "icons": [
+            "cloud",
+            "clock",
+            "image"
+          ],
+          "count": 3,
+          "highlight": -1,
+          "keyword": "",
+          "zoom": "out",
+          "note": "줌아웃으로 젖은 풀밭과 낮게 깔린 회색 구름을 넓게 보여 주어 차분히 가라앉은 분위기를 연다",
+          "useImages": true,
+          "imageQuery": "비 회색 구름 풀밭",
+          "imagePrompt": "Soft pastel illustration of gentle rain falling from a low gray overcast sky onto a wet green meadow, calm muted mood, no text, no logos."
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=out"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "7.5초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "회색 구름 아래, 하루 종일 조용히 비가 내립니다. 풀밭은 젖고 공기는 차분하게 가라앉아 있어요."
+      },
+      {
+        "images": [
+          {
+            "id": "codex_mxlsfiffv5m",
+            "url": "/imagedb/Codex%EC%83%9D%EC%84%B1/cx_mxlsfiffv5m.png",
+            "kind": "codex",
+            "license": "codex-generated",
+            "creator": "Codex (OpenAI 이미지 생성)",
+            "title": "아침 햇살에 비친 이슬이 머금은 지금 바로 딴 colorful한 찐한 색상의 풍성한 여러 과일이 담긴 바구니"
+          }
+        ],
+        "id": "02_00-06_구름-갈라지며-햇살",
+        "file": "scenes/02_00-06_구름-갈라지며-햇살.html",
+        "title": "구름-갈라지며-햇살",
+        "at": 6.3,
+        "duration": 7.5,
+        "size": 7859,
+        "spec": {
+          "title": "구름-갈라지며-햇살",
+          "layout": "compare",
+          "icons": [
+            "cloud",
+            "bolt",
+            "image"
+          ],
+          "count": 3,
+          "highlight": 1,
+          "keyword": "",
+          "zoom": "in",
+          "note": "흐린 하늘과 햇살 비치는 하늘을 나란히 두고, 결론인 햇살 패널을 강조해 그쪽으로 줌인한다",
+          "useImages": true,
+          "imageQuery": "구름 햇살 하늘 풀밭",
+          "imagePrompt": "Soft pastel illustration of gray clouds parting to release a single golden sunbeam pouring down onto a rain-soaked green meadow, no text, no logos."
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=in"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "7.5초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "그때 구름 사이가 천천히 갈라지고, 한 줄기 햇살이 풀밭 위로 쏟아져 내립니다."
+      },
+      {
+        "images": [],
+        "id": "03_00-11_풀잎-끝-이슬-반짝임",
+        "file": "scenes/03_00-11_풀잎-끝-이슬-반짝임.html",
+        "title": "풀잎-끝-이슬-반짝임",
+        "at": 11.4,
+        "duration": 7.5,
+        "size": 8149,
+        "spec": {
+          "title": "풀잎-끝-이슬-반짝임",
+          "layout": "photo",
+          "icons": [
+            "search",
+            "image",
+            "check"
+          ],
+          "count": 3,
+          "highlight": -1,
+          "keyword": "",
+          "zoom": "in",
+          "note": "풀잎 끝 이슬방울로 천천히 줌인해 햇빛에 보석처럼 반짝이는 순간을 클로즈업한다",
+          "useImages": true,
+          "imageQuery": "이슬 풀잎 물방울 햇빛",
+          "imagePrompt": "Soft pastel macro illustration of glistening dew drops on the tips of green grass blades, sparkling like tiny jewels in warm sunlight, blurred bokeh background, no text, no logos."
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=in"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "7.5초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "빗방울을 머금은 풀잎 끝마다 이슬이 맺히고, 햇빛을 받아 작은 보석처럼 반짝입니다."
+      },
+      {
+        "images": [],
+        "id": "04_00-16_이슬-굴러-떨어지고-빛-번짐",
+        "file": "scenes/04_00-16_이슬-굴러-떨어지고-빛-번짐.html",
+        "title": "이슬-굴러-떨어지고-빛-번짐",
+        "at": 16.9,
+        "duration": 7.5,
+        "size": 8775,
+        "spec": {
+          "title": "이슬-굴러-떨어지고-빛-번짐",
+          "layout": "flow",
+          "icons": [
+            "image",
+            "bolt",
+            "cloud",
+            "check"
+          ],
+          "count": 4,
+          "highlight": 3,
+          "keyword": "",
+          "zoom": "out",
+          "note": "이슬이 굴러 떨어지는 흐름을 따라가다 줌아웃으로 따스한 빛이 번진 들판 전체를 보여 주며 마무리한다",
+          "useImages": true,
+          "imageQuery": "이슬 들판 햇빛 바람",
+          "imagePrompt": "Soft pastel illustration of a single dew drop rolling off a grass blade in a light breeze while warm golden light spreads across a fresh meadow after rain, no text, no logos."
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=out"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "7.5초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "바람이 살짝 불자 이슬 한 방울이 또르르 굴러 떨어지고, 비 갠 들판에 따스한 빛이 가득 번집니다."
+      }
+    ],
+    "model": "opus",
+    "engine": "claude",
+    "account": "acc_mxoicuiat586",
+    "request": "장면 4개 × 7.5초 = 30초. 비 오는 회색 하늘 → 구름이 갈라지며 햇살 → 풀잎 끝 이슬이 반짝이는 클로즈업(줌인) → 이슬이 굴러 떨어지고 따스한 빛이 번지는 마무리. 텍스트 없이 그림과 움직임으로만.",
+    "keyword": "",
+    "jobId": "job_mxpilt28h223",
+    "engineUsed": "claude",
+    "fallback": "",
+    "totalSec": 23.1,
+    "duration": 30
+  },
+  {
+    "id": "vid_mxpiktc24aoy",
+    "folder": "2026-12-16_1216-비-갠-뒤-햇살과-풀잎-이슬-파스텔",
+    "title": "비 갠 뒤 햇살과 풀잎 이슬",
+    "style": "pastel",
+    "styleName": "파스텔",
+    "topic": "temp",
+    "date": "2026-12-16",
+    "createdAt": 1797388285826,
+    "updatedAt": 1797388303501,
+    "status": "done",
+    "archived": false,
+    "clips": [
+      {
+        "images": [],
+        "id": "01_00-00_회색-하늘-아래-내리는-비",
+        "file": "scenes/01_00-00_회색-하늘-아래-내리는-비.html",
+        "title": "회색-하늘-아래-내리는-비",
+        "at": 0,
+        "duration": 3.8,
+        "size": 8130,
+        "spec": {
+          "title": "회색-하늘-아래-내리는-비",
+          "layout": "photo",
+          "icons": [
+            "cloud",
+            "clock",
+            "image"
+          ],
+          "count": 3,
+          "highlight": 0,
+          "keyword": "",
+          "zoom": "out",
+          "note": "젖은 풀밭에서 회색 하늘까지 천천히 줌아웃해 하루 종일 조용히 비가 내리는 분위기를 넓게 보여 준다",
+          "useImages": true,
+          "imageQuery": "비 구름 풀밭 하늘",
+          "imagePrompt": "A soft pastel illustration of gentle rain falling from a gray overcast sky onto a quiet wet meadow, muted calm tones, no text, no logos."
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=out"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "3.8초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "회색 구름 아래, 하루 종일 조용히 비가 내립니다. 풀밭은 젖고 공기는 차분하게 가라앉아 있어요."
+      },
+      {
+        "images": [
+          {
+            "id": "codex_mxlsfiffv5m",
+            "url": "/imagedb/Codex%EC%83%9D%EC%84%B1/cx_mxlsfiffv5m.png",
+            "kind": "codex",
+            "license": "codex-generated",
+            "creator": "Codex (OpenAI 이미지 생성)",
+            "title": "아침 햇살에 비친 이슬이 머금은 지금 바로 딴 colorful한 찐한 색상의 풍성한 여러 과일이 담긴 바구니"
+          }
+        ],
+        "id": "02_00-06_구름-사이로-햇살",
+        "file": "scenes/02_00-06_구름-사이로-햇살.html",
+        "title": "구름-사이로-햇살",
+        "at": 6.3,
+        "duration": 3.5,
+        "size": 8783,
+        "spec": {
+          "title": "구름-사이로-햇살",
+          "layout": "flow",
+          "icons": [
+            "cloud",
+            "bolt",
+            "image",
+            "check"
+          ],
+          "count": 4,
+          "highlight": 3,
+          "keyword": "",
+          "zoom": "pan",
+          "note": "구름이 갈라지고 햇살이 풀밭에 닿기까지를 위에서 아래로 패닝하며 차례로 보여 준다",
+          "useImages": true,
+          "imageQuery": "구름 햇살 하늘 풀밭",
+          "imagePrompt": "A soft pastel painting of gray clouds parting as a single golden sunbeam pours down onto a green meadow, gentle light rays, no text, no logos."
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=pan"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 0.46초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "3.5초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "그때 구름 사이가 천천히 갈라지고, 한 줄기 햇살이 풀밭 위로 쏟아져 내립니다."
+      },
+      {
+        "images": [],
+        "id": "03_00-11_풀잎-끝-이슬-반짝임",
+        "file": "scenes/03_00-11_풀잎-끝-이슬-반짝임.html",
+        "title": "풀잎-끝-이슬-반짝임",
+        "at": 11.4,
+        "duration": 3.5,
+        "size": 8093,
+        "spec": {
+          "title": "풀잎-끝-이슬-반짝임",
+          "layout": "photo",
+          "icons": [
+            "image",
+            "search",
+            "bolt"
+          ],
+          "count": 3,
+          "highlight": 1,
+          "keyword": "",
+          "zoom": "in",
+          "note": "풀잎 끝 이슬방울로 천천히 줌인해 햇빛에 보석처럼 반짝이는 순간을 클로즈업한다",
+          "useImages": true,
+          "imageQuery": "풀잎 이슬 물방울 햇빛",
+          "imagePrompt": "A soft pastel macro illustration of a grass blade tip holding sparkling dewdrops that glitter like tiny jewels in warm sunlight, blurred green background, no text, no logos."
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=in"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "3.5초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "빗방울을 머금은 풀잎 끝마다 이슬이 맺히고, 햇빛을 받아 작은 보석처럼 반짝입니다."
+      },
+      {
+        "images": [],
+        "id": "04_00-16_이슬-떨어지고-빛-번짐",
+        "file": "scenes/04_00-16_이슬-떨어지고-빛-번짐.html",
+        "title": "이슬-떨어지고-빛-번짐",
+        "at": 16.9,
+        "duration": 3.7,
+        "size": 7609,
+        "spec": {
+          "title": "이슬-떨어지고-빛-번짐",
+          "layout": "stack",
+          "icons": [
+            "image",
+            "cloud",
+            "check"
+          ],
+          "count": 3,
+          "highlight": 2,
+          "keyword": "",
+          "zoom": "out",
+          "note": "이슬이 굴러 떨어지는 순간에서 줌아웃해 따스한 빛이 들판 가득 번지는 마무리로 이어 간다",
+          "useImages": true,
+          "imageQuery": "들판 햇빛 이슬 풀밭",
+          "imagePrompt": "A soft pastel painting of a single dewdrop rolling off a grass blade in a light breeze while warm golden light spreads across a fresh meadow after the rain, no text, no logos."
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=out"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "3.7초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "바람이 살짝 불자 이슬 한 방울이 또르르 굴러 떨어지고, 비 갠 들판에 따스한 빛이 가득 번집니다."
+      }
+    ],
+    "model": "opus",
+    "engine": "claude",
+    "account": "acc_mxoicuiat586",
+    "request": "전체 약 30초. 비 오는 회색 하늘 → 구름이 갈라지며 햇살 → 풀잎 끝 이슬이 반짝이는 클로즈업(줌인) → 이슬이 굴러 떨어지고 따스한 빛이 번지는 마무리. 텍스트 없이 그림과 움직임으로만.",
+    "keyword": "",
+    "jobId": "job_mxpiktc2udjk",
+    "engineUsed": "claude",
+    "fallback": "",
+    "totalSec": 23.1,
+    "duration": 14.5
+  },
+  {
+    "id": "vid_mxphmhvmkxdr",
+    "folder": "2026-12-16_1216-클로드-코드-스킬-3분-소개-흑백인포그래픽",
+    "title": "클로드 코드 스킬 3분 소개",
+    "style": "mono",
+    "styleName": "흑백 인포그래픽",
+    "topic": "MCP",
+    "date": "2026-12-16",
+    "createdAt": 1797386684674,
+    "updatedAt": 1797386684937,
+    "status": "done",
+    "archived": false,
+    "clips": [
+      {
+        "images": [],
+        "id": "01_00-00_클로드-코드의-스킬은-자주-하는",
+        "file": "scenes/01_00-00_클로드-코드의-스킬은-자주-하는.html",
+        "title": "클로드-코드의-스킬은-자주-하는",
+        "at": 0,
+        "duration": 3.5,
+        "size": 8038,
+        "spec": {
+          "title": "클로드-코드의-스킬은-자주-하는",
+          "layout": "cards",
+          "icons": [
+            "terminal",
+            "gear",
+            "chart"
+          ],
+          "count": 4,
+          "highlight": 1,
+          "keyword": "",
+          "zoom": "in",
+          "note": "로컬 엔진 자동 연출"
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=in"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "3.5초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "클로드 코드의 스킬은 자주 하는 일을 매뉴얼로 묶어 둔 것입니다."
+      },
+      {
+        "images": [],
+        "id": "02_00-04_폴더에-SKILL-md-파일-하나만",
+        "file": "scenes/02_00-04_폴더에-SKILL-md-파일-하나만.html",
+        "title": "폴더에-SKILL-md-파일-하나만",
+        "at": 4.2,
+        "duration": 3.5,
+        "size": 7326,
+        "spec": {
+          "title": "폴더에-SKILL-md-파일-하나만",
+          "layout": "flow",
+          "icons": [
+            "folder",
+            "gear",
+            "user"
+          ],
+          "count": 3,
+          "highlight": 2,
+          "keyword": "",
+          "zoom": "out",
+          "note": "로컬 엔진 자동 연출"
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=out"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 0.54초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "3.5초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "폴더에 SKILL.md 파일 하나만 두면 필요할 때 자동으로 불러옵니다."
+      },
+      {
+        "images": [],
+        "id": "03_00-09_오늘은-가장-많이-쓰는-스킬",
+        "file": "scenes/03_00-09_오늘은-가장-많이-쓰는-스킬.html",
+        "title": "오늘은-가장-많이-쓰는-스킬",
+        "at": 9.1,
+        "duration": 3.5,
+        "size": 12042,
+        "spec": {
+          "title": "오늘은-가장-많이-쓰는-스킬",
+          "layout": "grid",
+          "icons": [
+            "gear",
+            "terminal",
+            "github"
+          ],
+          "count": 8,
+          "highlight": 1,
+          "keyword": "",
+          "zoom": "pan",
+          "note": "로컬 엔진 자동 연출"
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=pan"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 0.54초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "3.5초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "오늘은 가장 많이 쓰는 스킬 세 가지를 차례로 살펴봅니다."
+      }
+    ],
+    "model": "로컬 엔진",
+    "engine": "local",
+    "account": "acc_mxoicuiat586",
+    "purpose": "broll",
+    "startPct": "",
+    "endPct": "",
+    "request": "",
+    "keyword": "",
+    "jobId": "job_mxphmhvmcusc",
+    "engineUsed": "local",
+    "fallback": "",
+    "totalSec": 12.8,
+    "duration": 10.5
+  },
+  {
+    "id": "vid_mxotl59hdb8n",
+    "folder": "2026-12-15_1215-제목없음-퍼플릭-v2",
+    "title": "제목없음",
+    "style": "puplic",
+    "styleName": "퍼플릭",
+    "topic": "temp",
+    "date": "2026-12-15",
+    "createdAt": 1797346310885,
+    "updatedAt": 1797346322261,
+    "status": "done",
+    "archived": false,
+    "clips": [
+      {
+        "images": [
+          {
+            "id": "codex_mxlr4ykmpb3",
+            "url": "/imagedb/Codex%EC%83%9D%EC%84%B1/cx_mxlr4ykmpb3.png",
+            "kind": "codex",
+            "license": "codex-generated",
+            "creator": "Codex (OpenAI 이미지 생성)",
+            "title": "A sleepy cat dozing on a sunny windowsill next to a steaming coffee cup in the warm afternoon light, no text or logos."
+          },
+          {
+            "id": "web_297a49179bb9",
+            "url": "/imagedb/%EC%B9%B4%EB%A9%94%EB%9D%BC%C2%B7%EC%98%81%EC%83%81/297a49179bb9.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "Nesster",
+            "landingUrl": "https://www.flickr.com/photos/80682954@N00/9479191394",
+            "title": "RCA CC010 Home Video Camera 1981"
+          },
+          {
+            "id": "web_78a71e792fa2",
+            "url": "/imagedb/%EC%B9%B4%EB%A9%94%EB%9D%BC%C2%B7%EC%98%81%EC%83%81/78a71e792fa2.jpg",
+            "kind": "web",
+            "license": "cc0",
+            "creator": "Wonderlane",
+            "landingUrl": "https://www.flickr.com/photos/71401718@N00/3948827046",
+            "title": "Photographer, videographer, Linda Lane taking a break with the video camera, praying using a white mala, at ruins of the"
+          },
+          {
+            "id": "web_882d766c7d94",
+            "url": "/imagedb/%EC%B9%B4%EB%A9%94%EB%9D%BC%C2%B7%EC%98%81%EC%83%81/882d766c7d94.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "Nesster",
+            "landingUrl": "https://www.flickr.com/photos/80682954@N00/3691764080",
+            "title": "RCA Home Video Camera 1982"
+          }
+        ],
+        "id": "01_00-00_노을-속-나무자세-요가",
+        "file": "scenes/01_00-00_노을-속-나무자세-요가.html",
+        "title": "노을-속-나무자세-요가",
+        "at": 0,
+        "duration": 12,
+        "size": 8883,
+        "spec": {
+          "title": "노을-속-나무자세-요가",
+          "layout": "photo",
+          "icons": [
+            "user",
+            "image",
+            "clock"
+          ],
+          "count": 3,
+          "highlight": -1,
+          "keyword": "",
+          "zoom": "in",
+          "note": "노을빛 반야외 한옥 공간에서 나무 자세를 취한 여성을 풀숏 사진으로 보여 주고, 켄 번즈 줌인으로 차분한 표정과 균형에 시선을 모아 도입부를 만든다",
+          "useImages": true,
+          "imageQuery": "요가 여성 한옥 노을",
+          "imagePrompt": "Cinematic hyperrealistic full shot of a Korean woman in her 20s holding the yoga tree pose at sunset, slightly sweating with a calm expression, wearing leggings with traditional Korean patterns, standing on a yoga mat on a wooden floor in a semi-outdoor space with traditional Korean hanok design elements, soft natural daylight, no text, no logos."
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=in"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "12초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "A Korean woman in her 20s practicing yoga during sunset, slightly sweating, with a calm expression. She is holding the tree pose. Her leggings are adorned with traditional Korean patterns. 인물) The setting is a semi-outdoor space with a wooden floor and a yoga mat laid out; the interior features traditional Korean design elements. 배경) The camera captures a full shot of her. 카메라) style cinematic, hyperrealism, lighting soft natural daylight. 스타일)"
+      }
+    ],
+    "model": "opus",
+    "engine": "claude",
+    "account": "acc_mxoicuiat586",
+    "purpose": "broll",
+    "startPct": "",
+    "endPct": "",
+    "request": "",
+    "keyword": "",
+    "jobId": "job_mxotl59hddks",
+    "engineUsed": "claude",
+    "fallback": "",
+    "totalSec": 58,
+    "duration": 12
+  },
+  {
+    "id": "vid_mxotcpxg6v69",
+    "folder": "2026-12-15_1215-제목없음-흑백인포그래픽",
+    "title": "제목없음",
+    "style": "mono",
+    "styleName": "흑백 인포그래픽",
+    "topic": "temp",
+    "date": "2026-12-15",
+    "createdAt": 1797345917764,
+    "updatedAt": 1797345951588,
+    "status": "done",
+    "archived": false,
+    "clips": [
+      {
+        "images": [
+          {
+            "id": "codex_mxlr4ykmpb3",
+            "url": "/imagedb/Codex%EC%83%9D%EC%84%B1/cx_mxlr4ykmpb3.png",
+            "kind": "codex",
+            "license": "codex-generated",
+            "creator": "Codex (OpenAI 이미지 생성)",
+            "title": "A sleepy cat dozing on a sunny windowsill next to a steaming coffee cup in the warm afternoon light, no text or logos."
+          },
+          {
+            "id": "web_297a49179bb9",
+            "url": "/imagedb/%EC%B9%B4%EB%A9%94%EB%9D%BC%C2%B7%EC%98%81%EC%83%81/297a49179bb9.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "Nesster",
+            "landingUrl": "https://www.flickr.com/photos/80682954@N00/9479191394",
+            "title": "RCA CC010 Home Video Camera 1981"
+          },
+          {
+            "id": "web_78a71e792fa2",
+            "url": "/imagedb/%EC%B9%B4%EB%A9%94%EB%9D%BC%C2%B7%EC%98%81%EC%83%81/78a71e792fa2.jpg",
+            "kind": "web",
+            "license": "cc0",
+            "creator": "Wonderlane",
+            "landingUrl": "https://www.flickr.com/photos/71401718@N00/3948827046",
+            "title": "Photographer, videographer, Linda Lane taking a break with the video camera, praying using a white mala, at ruins of the"
+          },
+          {
+            "id": "web_882d766c7d94",
+            "url": "/imagedb/%EC%B9%B4%EB%A9%94%EB%9D%BC%C2%B7%EC%98%81%EC%83%81/882d766c7d94.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "Nesster",
+            "landingUrl": "https://www.flickr.com/photos/80682954@N00/3691764080",
+            "title": "RCA Home Video Camera 1982"
+          }
+        ],
+        "id": "01_00-00_노을-속-나무자세-요가",
+        "file": "scenes/01_00-00_노을-속-나무자세-요가.html",
+        "title": "노을-속-나무자세-요가",
+        "at": 0,
+        "duration": 12,
+        "size": 8787,
+        "spec": {
+          "title": "노을-속-나무자세-요가",
+          "layout": "photo",
+          "icons": [
+            "user",
+            "image",
+            "clock"
+          ],
+          "count": 3,
+          "highlight": 0,
+          "keyword": "",
+          "zoom": "in",
+          "note": "전신 풀샷에서 나무 자세를 취한 인물로 천천히 줌인해 차분한 집중과 노을빛 분위기를 전한다",
+          "useImages": true,
+          "imageQuery": "요가 노을 한옥 인물",
+          "imagePrompt": "Cinematic hyperrealistic full shot of a Korean woman in her twenties holding the tree yoga pose at sunset on a yoga mat over a wooden floor in a semi-outdoor space with traditional Korean hanok design elements, slightly sweating with a calm expression, leggings with traditional Korean patterns, soft natural daylight, no text, no logos."
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=in"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "12초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "A Korean woman in her 20s practicing yoga during sunset, slightly sweating, with a calm expression. She is holding the tree pose. Her leggings are adorned with traditional Korean patterns. 인물) The setting is a semi-outdoor space with a wooden floor and a yoga mat laid out; the interior features traditional Korean design elements. 배경) The camera captures a full shot of her. 카메라) style cinematic, hyperrealism, lighting soft natural daylight. 스타일)"
+      }
+    ],
+    "model": "opus",
+    "engine": "claude",
+    "account": "acc_mxoicuiat586",
+    "purpose": "broll",
+    "startPct": "",
+    "endPct": "",
+    "request": "",
+    "keyword": "",
+    "jobId": "job_mxotcpxgwf95",
+    "engineUsed": "claude",
+    "fallback": "",
+    "totalSec": 58,
+    "duration": 12
+  },
+  {
     "id": "vid_mxluhg3mhweg",
     "folder": "2026-12-13_1213-제목없음-아이코닉",
     "title": "제목없음",
@@ -124,318 +1670,6 @@
     "request": "",
     "keyword": "",
     "jobId": "job_mxluhg3mhcpf",
-    "totalSec": 17.2,
-    "duration": 10.3
-  },
-  {
-    "id": "vid_mxluhg3kmr0o",
-    "folder": "2026-12-13_1213-제목없음-퍼플릭",
-    "title": "제목없음",
-    "style": "puplic",
-    "styleName": "퍼플릭",
-    "topic": "temp",
-    "date": "2026-12-13",
-    "createdAt": 1797166419392,
-    "updatedAt": 1797166440228,
-    "status": "done",
-    "archived": false,
-    "clips": [
-      {
-        "images": [
-          {
-            "id": "codex_mxlr4ykmpb3",
-            "url": "/imagedb/Codex%EC%83%9D%EC%84%B1/cx_mxlr4ykmpb3.png",
-            "kind": "codex",
-            "license": "codex-generated",
-            "creator": "Codex (OpenAI 이미지 생성)",
-            "title": "A sleepy cat dozing on a sunny windowsill next to a steaming coffee cup in the warm afternoon light, no text or logos."
-          }
-        ],
-        "id": "01_00-00_창틀-고양이-유화-그리기",
-        "file": "scenes/01_00-00_창틀-고양이-유화-그리기.html",
-        "title": "창틀-고양이-유화-그리기",
-        "at": 0,
-        "duration": 10.3,
-        "size": 8586,
-        "spec": {
-          "title": "창틀-고양이-유화-그리기",
-          "layout": "photo",
-          "icons": [
-            "image",
-            "bolt",
-            "gear"
-          ],
-          "count": 3,
-          "highlight": 0,
-          "keyword": "표현주의 고양이 유화",
-          "zoom": "in",
-          "note": "훅 장면이라 완성된 표현주의 유화 한 장을 크게 보여 준다. 소용돌이치는 털 붓터치 쪽으로 켄 번즈 줌인을 해서 원고의 '역동적인 붓터치'를 눈으로 보이게 하고, 보조 카드 3장으로 이미지·대담한 색·스타일 변환을 짚는다.",
-          "useImages": true,
-          "imageQuery": "고양이 유화 창틀 그림",
-          "imagePrompt": "A vivid expressionist oil painting of a cat lounging lazily on a sunlit windowsill, with distorted, expressive swirling brushstrokes in the fur, bold saturated colors, and an abstracted early 20th-century expressionist window frame and background, no text or logos."
-        },
-        "verdict": "PASS",
-        "checks": [
-          {
-            "id": "zoom",
-            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
-            "ok": true,
-            "detail": "zoom=in"
-          },
-          {
-            "id": "still",
-            "label": "1.5초 이상 멈춤 없음",
-            "ok": true,
-            "detail": "최대 공백 1.20초"
-          },
-          {
-            "id": "number",
-            "label": "화면에 장면 번호 없음",
-            "ok": true,
-            "detail": "없음"
-          },
-          {
-            "id": "safe",
-            "label": "세이프 존(6%) 안",
-            "ok": true,
-            "detail": "모두 안쪽"
-          },
-          {
-            "id": "font",
-            "label": "키워드 글자 크기 ≥ 28px",
-            "ok": true,
-            "detail": "키워드 없음"
-          },
-          {
-            "id": "length",
-            "label": "장면 길이 2.5~14초",
-            "ok": true,
-            "detail": "10.3초"
-          }
-        ],
-        "status": "review",
-        "memo": "",
-        "version": 1,
-        "paragraph": "창틀에서 나른하게 쉬고 있는 고양이를 생동감 넘치는 유화로 그려보세요. 왜곡되고 표현력 있는 붓터치와 대담하고 선명한 색상으로 표현하세요. 고양이의 털은 역동적이고 소용돌이치는 붓터치로 표현하고, 창틀과 배경은 20세기 표현주의 스타일로 추상화하세요."
-      }
-    ],
-    "model": "opus",
-    "engine": "claude",
-    "account": "acc_mxoicuiat586",
-    "purpose": "broll",
-    "startPct": "",
-    "endPct": "",
-    "request": "",
-    "keyword": "",
-    "jobId": "job_mxluhg3kwidz",
-    "totalSec": 17.2,
-    "duration": 10.3
-  },
-  {
-    "id": "vid_mxluhg3hzuzq",
-    "folder": "2026-12-13_1213-제목없음-파스텔",
-    "title": "제목없음",
-    "style": "pastel",
-    "styleName": "파스텔",
-    "topic": "temp",
-    "date": "2026-12-13",
-    "createdAt": 1797166419389,
-    "updatedAt": 1797166450111,
-    "status": "done",
-    "archived": false,
-    "clips": [
-      {
-        "images": [
-          {
-            "id": "codex_mxlr4ykmpb3",
-            "url": "/imagedb/Codex%EC%83%9D%EC%84%B1/cx_mxlr4ykmpb3.png",
-            "kind": "codex",
-            "license": "codex-generated",
-            "creator": "Codex (OpenAI 이미지 생성)",
-            "title": "A sleepy cat dozing on a sunny windowsill next to a steaming coffee cup in the warm afternoon light, no text or logos."
-          }
-        ],
-        "id": "01_00-00_창틀-고양이-표현주의-유화",
-        "file": "scenes/01_00-00_창틀-고양이-표현주의-유화.html",
-        "title": "창틀-고양이-표현주의-유화",
-        "at": 0,
-        "duration": 10.3,
-        "size": 8491,
-        "spec": {
-          "title": "창틀-고양이-표현주의-유화",
-          "layout": "photo",
-          "icons": [
-            "image",
-            "bolt",
-            "gear"
-          ],
-          "count": 3,
-          "highlight": 0,
-          "keyword": "표현주의 유화 고양이",
-          "zoom": "in",
-          "note": "훅 장면이라 그림 속 고양이로 천천히 줌인하고, 붓터치·색·배경 추상화 세 요소를 보조 카드로 차례로 띄운다",
-          "useImages": true,
-          "imageQuery": "고양이 창틀 유화 그림",
-          "imagePrompt": "A vivid expressionist oil painting of a cat lounging lazily on a windowsill, with swirling dynamic brushstrokes in its fur, bold saturated colors, and an abstracted distorted window frame and background in early 20th-century expressionist style, no text"
-        },
-        "verdict": "PASS",
-        "checks": [
-          {
-            "id": "zoom",
-            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
-            "ok": true,
-            "detail": "zoom=in"
-          },
-          {
-            "id": "still",
-            "label": "1.5초 이상 멈춤 없음",
-            "ok": true,
-            "detail": "최대 공백 1.20초"
-          },
-          {
-            "id": "number",
-            "label": "화면에 장면 번호 없음",
-            "ok": true,
-            "detail": "없음"
-          },
-          {
-            "id": "safe",
-            "label": "세이프 존(6%) 안",
-            "ok": true,
-            "detail": "모두 안쪽"
-          },
-          {
-            "id": "font",
-            "label": "키워드 글자 크기 ≥ 28px",
-            "ok": true,
-            "detail": "키워드 없음"
-          },
-          {
-            "id": "length",
-            "label": "장면 길이 2.5~14초",
-            "ok": true,
-            "detail": "10.3초"
-          }
-        ],
-        "status": "review",
-        "memo": "",
-        "version": 1,
-        "paragraph": "창틀에서 나른하게 쉬고 있는 고양이를 생동감 넘치는 유화로 그려보세요. 왜곡되고 표현력 있는 붓터치와 대담하고 선명한 색상으로 표현하세요. 고양이의 털은 역동적이고 소용돌이치는 붓터치로 표현하고, 창틀과 배경은 20세기 표현주의 스타일로 추상화하세요."
-      }
-    ],
-    "model": "opus",
-    "engine": "claude",
-    "account": "acc_mxoicuiat586",
-    "purpose": "broll",
-    "startPct": "",
-    "endPct": "",
-    "request": "",
-    "keyword": "",
-    "jobId": "job_mxluhg3hpejx",
-    "totalSec": 17.2,
-    "duration": 10.3
-  },
-  {
-    "id": "vid_mxluhg3ebo4g",
-    "folder": "2026-12-13_1213-제목없음-흑백인포그래픽",
-    "title": "제목없음",
-    "style": "mono",
-    "styleName": "흑백 인포그래픽",
-    "topic": "temp",
-    "date": "2026-12-13",
-    "createdAt": 1797166419386,
-    "updatedAt": 1797166460904,
-    "status": "done",
-    "archived": false,
-    "clips": [
-      {
-        "images": [
-          {
-            "id": "codex_mxlr4ykmpb3",
-            "url": "/imagedb/Codex%EC%83%9D%EC%84%B1/cx_mxlr4ykmpb3.png",
-            "kind": "codex",
-            "license": "codex-generated",
-            "creator": "Codex (OpenAI 이미지 생성)",
-            "title": "A sleepy cat dozing on a sunny windowsill next to a steaming coffee cup in the warm afternoon light, no text or logos."
-          }
-        ],
-        "id": "01_00-00_창틀-고양이-표현주의-유화",
-        "file": "scenes/01_00-00_창틀-고양이-표현주의-유화.html",
-        "title": "창틀-고양이-표현주의-유화",
-        "at": 0,
-        "duration": 10.3,
-        "size": 8427,
-        "spec": {
-          "title": "창틀-고양이-표현주의-유화",
-          "layout": "photo",
-          "icons": [
-            "image",
-            "bolt",
-            "search"
-          ],
-          "count": 3,
-          "highlight": 0,
-          "keyword": "표현주의 유화",
-          "zoom": "in",
-          "note": "훅 장면이라 고양이 유화를 크게 보여 주고 켄 번즈 줌인으로 소용돌이치는 붓터치까지 다가가 프롬프트가 만든 결과를 바로 이해시킨다",
-          "useImages": true,
-          "imageQuery": "고양이 유화 창틀 그림",
-          "imagePrompt": "A vivid expressionist oil painting of a cat lounging lazily on a windowsill, with distorted expressive brushstrokes, bold saturated colors, swirling dynamic fur texture, and an abstracted early 20th-century expressionist window frame and background, no text or logos."
-        },
-        "verdict": "PASS",
-        "checks": [
-          {
-            "id": "zoom",
-            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
-            "ok": true,
-            "detail": "zoom=in"
-          },
-          {
-            "id": "still",
-            "label": "1.5초 이상 멈춤 없음",
-            "ok": true,
-            "detail": "최대 공백 1.20초"
-          },
-          {
-            "id": "number",
-            "label": "화면에 장면 번호 없음",
-            "ok": true,
-            "detail": "없음"
-          },
-          {
-            "id": "safe",
-            "label": "세이프 존(6%) 안",
-            "ok": true,
-            "detail": "모두 안쪽"
-          },
-          {
-            "id": "font",
-            "label": "키워드 글자 크기 ≥ 28px",
-            "ok": true,
-            "detail": "46px"
-          },
-          {
-            "id": "length",
-            "label": "장면 길이 2.5~14초",
-            "ok": true,
-            "detail": "10.3초"
-          }
-        ],
-        "status": "review",
-        "memo": "",
-        "version": 1,
-        "paragraph": "창틀에서 나른하게 쉬고 있는 고양이를 생동감 넘치는 유화로 그려보세요. 왜곡되고 표현력 있는 붓터치와 대담하고 선명한 색상으로 표현하세요. 고양이의 털은 역동적이고 소용돌이치는 붓터치로 표현하고, 창틀과 배경은 20세기 표현주의 스타일로 추상화하세요."
-      }
-    ],
-    "model": "opus",
-    "engine": "claude",
-    "account": "acc_mxoicuiat586",
-    "purpose": "broll",
-    "startPct": "",
-    "endPct": "",
-    "request": "",
-    "keyword": "",
-    "jobId": "job_mxluhg3ewb31",
     "totalSec": 17.2,
     "duration": 10.3
   },

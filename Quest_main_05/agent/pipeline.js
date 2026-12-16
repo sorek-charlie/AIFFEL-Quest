@@ -137,7 +137,11 @@ function runClaude(job, prompt) {
     child.on('close', code => {
       clearTimeout(timer); running.delete(job.id);
       if (job.status === 'cancelled') return reject(new Error('취소됨'));
-      if (code !== 0) return reject(new Error(`claude 종료 코드 ${code}: ${err.slice(0, 300)}`));
+      if (code !== 0) { // --output-format json 이면 오류 내용(사용량 한도 등)이 stderr 가 아니라 stdout 의 result 에 온다
+        let why = err.trim();
+        if (!why) { try { const j = JSON.parse(out); const r = Array.isArray(j) ? [...j].reverse().find(x => x && x.type === 'result') : j; why = [r.api_error, r.result].filter(Boolean).join(' · '); } catch { why = out.trim(); } }
+        return reject(new Error(`claude 종료 코드 ${code}: ${String(why).slice(0, 300)}`));
+      }
       resolve(readClaude(job, out));
     });
     child.stdin.write(prompt);

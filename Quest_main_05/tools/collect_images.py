@@ -43,6 +43,10 @@ CATEGORIES = [
     ('보안·자물쇠', ['padlock', 'security lock'], ['보안', '자물쇠', '권한', '검증', '안전']),
     ('검색·돋보기', ['magnifying glass', 'binoculars'], ['검색', '찾기', '리서치', '조사', '돋보기']),
     ('퍼즐·연결', ['puzzle pieces', 'chain links'], ['퍼즐', '구조', '연결', '조합', '부품']),
+    ('비·비오는날', ['rain drops', 'rainy day'], ['비', '빗방울', '비오는', '내리는', '흐린', '회색', '구름']),
+    ('햇살·구름', ['sunbeams through clouds', 'sun rays clouds'], ['햇살', '햇빛', '갈라지', '하늘', '구름', '빛']),
+    ('풀잎·이슬', ['dew drops grass', 'water droplets leaf'], ['이슬', '풀잎', '물방울', '반짝', '보석', '맺히']),
+    ('들판·풀밭', ['green meadow', 'grass field sunlight'], ['풀밭', '들판', '초원', '바람', '따스한', '번지']),
 ]
 
 

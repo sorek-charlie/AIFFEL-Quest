@@ -1,0 +1,133 @@
+{
+  "id": "vid_mxotl59hdb8n",
+  "folder": "2026-12-15_1215-제목없음-퍼플릭-v2",
+  "title": "제목없음",
+  "style": "puplic",
+  "styleName": "퍼플릭",
+  "topic": "temp",
+  "date": "2026-12-15",
+  "createdAt": 1797346310885,
+  "updatedAt": 1797346322261,
+  "status": "done",
+  "archived": false,
+  "clips": [
+    {
+      "images": [
+        {
+          "id": "codex_mxlr4ykmpb3",
+          "url": "/imagedb/Codex%EC%83%9D%EC%84%B1/cx_mxlr4ykmpb3.png",
+          "kind": "codex",
+          "license": "codex-generated",
+          "creator": "Codex (OpenAI 이미지 생성)",
+          "title": "A sleepy cat dozing on a sunny windowsill next to a steaming coffee cup in the warm afternoon light, no text or logos."
+        },
+        {
+          "id": "web_297a49179bb9",
+          "url": "/imagedb/%EC%B9%B4%EB%A9%94%EB%9D%BC%C2%B7%EC%98%81%EC%83%81/297a49179bb9.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "Nesster",
+          "landingUrl": "https://www.flickr.com/photos/80682954@N00/9479191394",
+          "title": "RCA CC010 Home Video Camera 1981"
+        },
+        {
+          "id": "web_78a71e792fa2",
+          "url": "/imagedb/%EC%B9%B4%EB%A9%94%EB%9D%BC%C2%B7%EC%98%81%EC%83%81/78a71e792fa2.jpg",
+          "kind": "web",
+          "license": "cc0",
+          "creator": "Wonderlane",
+          "landingUrl": "https://www.flickr.com/photos/71401718@N00/3948827046",
+          "title": "Photographer, videographer, Linda Lane taking a break with the video camera, praying using a white mala, at ruins of the"
+        },
+        {
+          "id": "web_882d766c7d94",
+          "url": "/imagedb/%EC%B9%B4%EB%A9%94%EB%9D%BC%C2%B7%EC%98%81%EC%83%81/882d766c7d94.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "Nesster",
+          "landingUrl": "https://www.flickr.com/photos/80682954@N00/3691764080",
+          "title": "RCA Home Video Camera 1982"
+        }
+      ],
+      "id": "01_00-00_노을-속-나무자세-요가",
+      "file": "scenes/01_00-00_노을-속-나무자세-요가.html",
+      "title": "노을-속-나무자세-요가",
+      "at": 0,
+      "duration": 12,
+      "size": 8883,
+      "spec": {
+        "title": "노을-속-나무자세-요가",
+        "layout": "photo",
+        "icons": [
+          "user",
+          "image",
+          "clock"
+        ],
+        "count": 3,
+        "highlight": -1,
+        "keyword": "",
+        "zoom": "in",
+        "note": "노을빛 반야외 한옥 공간에서 나무 자세를 취한 여성을 풀숏 사진으로 보여 주고, 켄 번즈 줌인으로 차분한 표정과 균형에 시선을 모아 도입부를 만든다",
+        "useImages": true,
+        "imageQuery": "요가 여성 한옥 노을",
+        "imagePrompt": "Cinematic hyperrealistic full shot of a Korean woman in her 20s holding the yoga tree pose at sunset, slightly sweating with a calm expression, wearing leggings with traditional Korean patterns, standing on a yoga mat on a wooden floor in a semi-outdoor space with traditional Korean hanok design elements, soft natural daylight, no text, no logos."
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "id": "zoom",
+          "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+          "ok": true,
+          "detail": "zoom=in"
+        },
+        {
+          "id": "still",
+          "label": "1.5초 이상 멈춤 없음",
+          "ok": true,
+          "detail": "최대 공백 1.20초"
+        },
+        {
+          "id": "number",
+          "label": "화면에 장면 번호 없음",
+          "ok": true,
+          "detail": "없음"
+        },
+        {
+          "id": "safe",
+          "label": "세이프 존(6%) 안",
+          "ok": true,
+          "detail": "모두 안쪽"
+        },
+        {
+          "id": "font",
+          "label": "키워드 글자 크기 ≥ 28px",
+          "ok": true,
+          "detail": "키워드 없음"
+        },
+        {
+          "id": "length",
+          "label": "장면 길이 2.5~14초",
+          "ok": true,
+          "detail": "12초"
+        }
+      ],
+      "status": "review",
+      "memo": "",
+      "version": 1,
+      "paragraph": "A Korean woman in her 20s practicing yoga during sunset, slightly sweating, with a calm expression. She is holding the tree pose. Her leggings are adorned with traditional Korean patterns. 인물) The setting is a semi-outdoor space with a wooden floor and a yoga mat laid out; the interior features traditional Korean design elements. 배경) The camera captures a full shot of her. 카메라) style cinematic, hyperrealism, lighting soft natural daylight. 스타일)"
+    }
+  ],
+  "model": "opus",
+  "engine": "claude",
+  "account": "acc_mxoicuiat586",
+  "purpose": "broll",
+  "startPct": "",
+  "endPct": "",
+  "request": "",
+  "keyword": "",
+  "jobId": "job_mxotl59hddks",
+  "engineUsed": "claude",
+  "fallback": "",
+  "totalSec": 58,
+  "duration": 12
+}

@@ -3,54 +3,1062 @@
 출처: Openverse (openverse.org) 검색 결과 중 CC0 / Public Domain Mark / CC BY 만 수집.
 CC BY 이미지는 영상 설명란 등에 아래 표기를 함께 적어야 합니다. Codex 생성 이미지는 kind=codex 로 구분됩니다.
 
-> 이 저장소에는 전체 1001장 중 샘플 50장만 들어 있습니다. 전체는 `python tools/collect_images.py` 로 다시 받습니다.
-
+- 서버·데이터센터/1b1821ece918.jpg — "Google early server rack" by leokoivulehto (flickr), BY 2.0 — https://www.flickr.com/photos/41664750@N00/2437695125
+- 서버·데이터센터/606988ee64a3.jpg — "My server rack." by mikeshelby (flickr), BY 2.0 — https://www.flickr.com/photos/64891221@N00/5224923745
+- 서버·데이터센터/0ca560d6158b.jpg — "Early Google server rack" by Steve Parker (flickr), BY 2.0 — https://www.flickr.com/photos/56553246@N00/173567346
+- 서버·데이터센터/e2b5ae49c038.jpg — "Binero Gingerbread server rack 20091214" by binero (flickr), BY 2.0 — https://www.flickr.com/photos/13868299@N02/4184481490
+- 서버·데이터센터/0f146f0ba757.jpg — "Element with server rack" by The_Gut (flickr), BY 2.0 — https://www.flickr.com/photos/60704492@N00/4435303947
+- 서버·데이터센터/ee230f5f7ae5.jpg — "mvc-230s.yossman.2000-08-01.quakecon2000.quakecon2000-server-racks-from-AMD--awesomely-dressed-in-glowing-green" by QuakeCon (flickr), BY 2.0 — https://www.flickr.com/photos/55146159@N00/9435338046
+- 서버·데이터센터/fd4914955290.jpg — "My old server rack" by mjmalone (flickr), BY 2.0 — https://www.flickr.com/photos/83244649@N00/2722603223
+- 서버·데이터센터/a835d55c739e.jpg — "Technician with laptop working on server rack at NERSC" by D Coetzee (flickr), CC0 1.0 — https://www.flickr.com/photos/29507259@N02/6271158853
+- 서버·데이터센터/3ab41f548d54.jpg — "Front of server racks at NERSC data center" by D Coetzee (flickr), CC0 1.0 — https://www.flickr.com/photos/29507259@N02/6271688786
+- 서버·데이터센터/3a991d710fdb.jpg — "Home Server Rack" by mikeshelby (flickr), BY 2.0 — https://www.flickr.com/photos/64891221@N00/8571068602
+- 서버·데이터센터/617bcbad2ccd.jpg — "Server Rack" by mikeshelby (flickr), BY 2.0 — https://www.flickr.com/photos/64891221@N00/8569977711
+- 서버·데이터센터/e4f3ebd9c9ce.jpg — "Shane Canon in front of server racks at NERSC" by D Coetzee (flickr), CC0 1.0 — https://www.flickr.com/photos/29507259@N02/6271691100
+- 서버·데이터센터/7e1c410a5576.jpg — "19 in. server rack with a tapestry of Tsukimiya Ayu from Kanon" by HIRATA Yasuyuki (flickr), BY 2.0 — https://www.flickr.com/photos/16521641@N04/3877571419
+- 서버·데이터센터/8faaae34c67d.jpg — "My Server Rack" by mikeshelby (flickr), BY 2.0 — https://www.flickr.com/photos/64891221@N00/8571077864
+- 서버·데이터센터/0b96d34da023.jpg — "Rear of server racks at NERSC with orange cabling - closeup" by D Coetzee (flickr), CC0 1.0 — https://www.flickr.com/photos/29507259@N02/6271164509
 - 서버·데이터센터/0696b0425957.jpg — "Jason Scott with an Internet Archive server rack" by Eric Fischer (flickr), BY 2.0 — https://www.flickr.com/photos/24431382@N03/6729743495
+- 서버·데이터센터/afdd59c136e5.jpg — "Rear of server racks at NERSC with orange cabling" by D Coetzee (flickr), CC0 1.0 — https://www.flickr.com/photos/29507259@N02/6271163689
+- 서버·데이터센터/6903c2dbbb82.jpg — "Server racks and technician at NERSC" by D Coetzee (flickr), CC0 1.0 — https://www.flickr.com/photos/29507259@N02/6271678248
+- 서버·데이터센터/bcb5ddda3ee8.jpg — "Rear of server racks at NERSC with yellow cabling" by D Coetzee (flickr), CC0 1.0 — https://www.flickr.com/photos/29507259@N02/6271166691
 - 서버·데이터센터/2faa6a8e2734.jpg — "Google's first server rack" by Doug Letterman (flickr), BY 2.0 — https://www.flickr.com/photos/47335827@N00/4311944402
+- 서버·데이터센터/ec6709ca5bc9.jpg — "qc2k3.ym.2003-08-14.518.quakecon2003-servers-rack" by QuakeCon (flickr), BY 2.0 — https://www.flickr.com/photos/55146159@N00/9434736435
+- 서버·데이터센터/0bbd6ad58a1f.jpg — "server rack" by epicbeer (flickr), BY 2.0 — https://www.flickr.com/photos/48089112@N00/4350201921
+- 서버·데이터센터/69a14f8d579b.jpg — "Server Racks.." by Y a T R a (flickr), BY 2.0 — https://www.flickr.com/photos/27827673@N00/1097801963
+- 서버·데이터센터/6162b4d5d811.jpg — "Original Google server rack" by alexlomas (flickr), BY 2.0 — https://www.flickr.com/photos/51464530@N00/5914079322
+- 서버·데이터센터/9cab699f2183.jpg — "Mvc-241s.yossman.2000-08-02.quakecon2000.hey-is-that-dlisters-ass-sticking-out-of-that-server-rack" by QuakeCon (flickr), BY 2.0 — https://www.flickr.com/photos/55146159@N00/9435337790
+- 서버·데이터센터/52998cf7f493.jpg — "Mvc-223s.yossman.2000-08-01.quakecon2000.the-AMD-server-racks-start-coming-together" by QuakeCon (flickr), BY 2.0 — https://www.flickr.com/photos/55146159@N00/9432564405
 - 서버·데이터센터/32cf50cd41f0.jpg — "MVC-250S.yossman.2000-08-02.quakecon2000.server-racks-go-online" by QuakeCon (flickr), BY 2.0 — https://www.flickr.com/photos/55146159@N00/9432563705
+- 서버·데이터센터/d1b65af3fa9c.jpg — "mvc-380s.yossman.2000-08-03.quakecon2000.impressive-amd-server-racks-for-free-for-all-lan-gaming-on-byoc" by QuakeCon (flickr), BY 2.0 — https://www.flickr.com/photos/55146159@N00/9435334760
+- 서버·데이터센터/5a32d55d9f33.jpg — "Home server rack...." by KellyMercer (flickr), BY 2.0 — https://www.flickr.com/photos/7288823@N03/12929873795
+- 서버·데이터센터/5f7fecc076c8.jpg — "cabanova server rack" by bras_vic (flickr), BY 2.0 — https://www.flickr.com/photos/8951435@N04/2415992787
+- 서버·데이터센터/f44466484a7d.jpg — "cabanova server rack" by bras_vic (flickr), BY 2.0 — https://www.flickr.com/photos/8951435@N04/2415993039
+- 서버·데이터센터/5a10337a55f2.jpg — "Server Rack at Kappe 2001" by kawanet (flickr), BY 2.0 — https://www.flickr.com/photos/50902562@N00/7131408551
+- 서버·데이터센터/aead3dc3b43d.jpg — "(1) Server rack-5 ft tall" by bonnerlibrary (flickr), BY 2.0 — https://www.flickr.com/photos/38877015@N03/4791228399
+- 서버·데이터센터/3607d1c0b173.jpg — "Church server rack. Prob overkill. I pray. #delirene" by diaper (flickr), BY 2.0 — https://www.flickr.com/photos/7608165@N06/6086204129
+- 서버·데이터센터/9bd3b7097a05.jpg — "Server Rack" by ampmouse1 (flickr), BY 2.0 — https://www.flickr.com/photos/27660031@N02/24160013499
+- 서버·데이터센터/15dbdc7b9171.jpg — "Server Rack" by ampmouse1 (flickr), BY 2.0 — https://www.flickr.com/photos/27660031@N02/24445429211
+- 서버·데이터센터/b30a540548cb.jpg — "One of Google's first server racks" by m.hawksey (flickr), BY 2.0 — https://www.flickr.com/photos/13151915@N00/15874674195
+- 서버·데이터센터/2f57708152cc.jpg — "server rack close up" by epicbeer (flickr), BY 2.0 — https://www.flickr.com/photos/48089112@N00/4350948428
+- 서버·데이터센터/fcb1f5ee93c1.jpg — "Google's First Server Rack" by Photographing Travis (wikimedia), BY 2.0 — https://commons.wikimedia.org/w/index.php?curid=92923703
 - 서버·데이터센터/0018aca0fc2d.jpg — "Technician with laptop working on server rack at NERSC" by Derrick Coetzee from Berkeley, CA, USA (wikimedia), CC0 1.0 — https://commons.wikimedia.org/w/index.php?curid=17445570
 - 컴퓨터·노트북/f29708ba933e.jpg — "Man Holding Laptop Computer Typing While Dog Watches" by Image Catalog (flickr), CC0 1.0 — https://www.flickr.com/photos/132795455@N08/17783465600
+- 컴퓨터·노트북/c8851406bc72.jpg — "classroom-laptops-computers-boy.jpg" by r.nial.bradshaw (flickr), BY 2.0 — https://www.flickr.com/photos/33227787@N05/14229163349
+- 컴퓨터·노트북/d37b458c4fc5.jpg — "Apple Laptop Computer with Headphones, Camera, and Open Notebook" by Image Catalog (flickr), CC0 1.0 — https://www.flickr.com/photos/132795455@N08/17652700524
+- 컴퓨터·노트북/d928adf72ef8.jpg — "Eco-Guide Ariel communicating via laptop computer, white cat, kitchen, his house, Guadalajara, Jalisco, Mexico" by Wonderlane (flickr), BY 2.0 — https://www.flickr.com/photos/71401718@N00/3410024503
+- 컴퓨터·노트북/b7230e1484f4.jpg — "pink and red carnations and roses in a glass vase on a desk with laptop computer pencils books stapler tape roll tank" by ProFlowers.com (flickr), BY 2.0 — https://www.flickr.com/photos/127365614@N08/16617338118
+- 컴퓨터·노트북/a1653462e6af.jpg — "potted ombre pink white and purple hyacinth plant tank pencil sharpener books laptop computer paper clips stapler and ta" by ProFlowers.com (flickr), BY 2.0 — https://www.flickr.com/photos/127365614@N08/16597629177
+- 컴퓨터·노트북/f48231693dbd.jpg — "Reasoning open hand gesture, laptop computer screen, browser, questioning in class, Information technology, Mary Gates H" by Wonderlane (flickr), BY 2.0 — https://www.flickr.com/photos/71401718@N00/5866038566
+- 컴퓨터·노트북/af5c487e74f9.jpg — "Questions and considerations, laptop computer screen, browser, questioning in class, Information technology, Mary Gates " by Wonderlane (flickr), BY 2.0 — https://www.flickr.com/photos/71401718@N00/5865501527
+- 컴퓨터·노트북/86d6b7955579.jpg — "Desktop Still Life with Books and Laptop Computer" by Image Catalog (flickr), CC0 1.0 — https://www.flickr.com/photos/132795455@N08/17652642364
+- 컴퓨터·노트북/50c77f5b4c24.jpg — "Masks and Faces, educational lecture, Metal gong, brass bell, Apple laptop computer, blackboard, screen, sheep skin, rug" by Wonderlane (flickr), BY 2.0 — https://www.flickr.com/photos/71401718@N00/5109863984
+- 컴퓨터·노트북/df82cd1d09d0.jpg — "Laptop computer" by Lyn Lomasi (flickr), BY 2.0 — https://www.flickr.com/photos/61350948@N03/7782743756
+- 컴퓨터·노트북/8616b6979af9.jpg — "Metal gong, brass bell, Apple laptop computer, blackboard, screen, sheep skin, Wu Hsing Tao School, Traditional 5 Elemen" by Wonderlane (flickr), BY 2.0 — https://www.flickr.com/photos/71401718@N00/5109863600
+- 컴퓨터·노트북/dca53784b831.jpg — "Metal gong, school brass bell, Apple laptop computer, blackboard, screen, sheep skin, Wu Hsing Tao School, Traditional 5" by Wonderlane (flickr), BY 2.0 — https://www.flickr.com/photos/71401718@N00/5109863252
+- 컴퓨터·노트북/4299794f0713.jpg — "Laptop Computer" by Startup Stock Photos (stocksnap), CC0 1.0 — https://stocksnap.io/photo/laptop-computer-4O4FZUVSIU
+- 컴퓨터·노트북/6101ffcb4952.jpg — "Laptop Computer Windows Operating System Install Installation" by qubodup (flickr), BY 2.0 — https://www.flickr.com/photos/21051491@N02/23570504174
+- 컴퓨터·노트북/94d28bd2d261.jpg — "Laptop Computer" by Marcin Milewski (stocksnap), CC0 1.0 — https://stocksnap.io/photo/laptop-computer-3H0L8CNXUO
+- 컴퓨터·노트북/586e0178bde4.jpg — "Laptop Computer" by Tomasz Bazylinski (stocksnap), CC0 1.0 — https://stocksnap.io/photo/laptop-computer-S6L2DPGXUW
+- 컴퓨터·노트북/74a00ec0be0f.jpg — "Laptop Computer" by Kamil Kisiela (stocksnap), CC0 1.0 — https://stocksnap.io/photo/laptop-computer-7NX0N5EDZ6
+- 컴퓨터·노트북/9ec76739e246.jpg — "people working on laptop computers" by UN Climate Change (flickr), BY 2.0 — https://www.flickr.com/photos/45289935@N08/4178557415
+- 컴퓨터·노트북/8421b86bdb10.jpg — "Laptop Computer" by Piotr Lohunko (stocksnap), CC0 1.0 — https://stocksnap.io/photo/laptop-computer-GEO0HH5KL9
+- 컴퓨터·노트북/9b2263cb1184.jpg — "Laptop Computer" by %C9mile%20Perron (stocksnap), CC0 1.0 — https://stocksnap.io/photo/laptop-computer-W0RUS6FWBJ
+- 컴퓨터·노트북/7fbcb81ad272.jpg — "Laptop move #work #laptop #computers" by Leonid Mamchenkov (flickr), BY 2.0 — https://www.flickr.com/photos/37165469@N00/33972996815
+- 컴퓨터·노트북/ad237fcdfcdb.jpg — "Laptop Computer" by Tomasz Bazylinski (stocksnap), CC0 1.0 — https://stocksnap.io/photo/laptop-computer-BBX50H7QEZ
+- 컴퓨터·노트북/1435cff398b5.jpg — "Laptop Computer Windows Operating System Install Installation" by qubodup (flickr), BY 2.0 — https://www.flickr.com/photos/21051491@N02/24198677555
+- 컴퓨터·노트북/3be04c1ddc89.jpg — "Laptop Computer" by Marc Chouinard (stocksnap), CC0 1.0 — https://stocksnap.io/photo/laptop-computer-54B2TTIV9T
+- 컴퓨터·노트북/df6b1b11de94.jpg — "black pencil on ruled notepad beside white ceramic mug and gray laptop computer - Credit to https://myfriendscoffee.com/" by John Beans (flickr), BY 2.0 — https://www.flickr.com/photos/147592390@N06/32644268967
+- 컴퓨터·노트북/83f8871ceba8.jpg — "Developer walking through a contemporary open office, open, agile, development space, desks, developers, backpack, lapto" by Wonderlane (flickr), CC0 1.0 — https://www.flickr.com/photos/71401718@N00/26650832672
+- 컴퓨터·노트북/bb3a45371854.jpg — "New Laptop computer, HP start here, laptop, Seattle, Washington, USA" by Wonderlane (flickr), BY 2.0 — https://www.flickr.com/photos/71401718@N00/6448700727
+- 컴퓨터·노트북/344e4fd6d000.jpg — "c.2002. Wooden rack built by Mike McWilliams holding power boards and laptop computers components of the first Digital A" by USDA Forest Service (flickr), PDM 1.0 — https://www.flickr.com/photos/151887236@N05/35409962776
+- 컴퓨터·노트북/6ec38e9ecc03.jpg — "laptop computer 2006 to current" by elizabeth.hargis (flickr), PDM 1.0 — https://www.flickr.com/photos/160991315@N03/44992095892
+- 컴퓨터·노트북/2b75ecc2db81.jpg — "Laptop Computer" by Ovan (stocksnap), CC0 1.0 — https://stocksnap.io/photo/laptop-computer-64HTSUARQX
+- 컴퓨터·노트북/aaa0f4890a17.jpg — "c.2002. Wooden rack built by Mike McWilliams holding power boards and laptop computers used for early Digital Aerial Ske" by USDA Forest Service (flickr), PDM 1.0 — https://www.flickr.com/photos/151887236@N05/35283304212
+- 컴퓨터·노트북/3be587b35543.jpg — "Laptop Computer" by Mary Whitney (stocksnap), CC0 1.0 — https://stocksnap.io/photo/laptop-computer-8B0Z5GDJT1
+- 컴퓨터·노트북/ebf42ede91ad.jpg — "Person Using Laptop Computer during Daytime - Credit to http://homedust.com/" by Homedust (flickr), BY 2.0 — https://www.flickr.com/photos/159630537@N08/27865793697
+- 컴퓨터·노트북/002590a9131b.jpg — "John's hands installing and testing a new motherboard, laptop computer, grounding, copper, Amazon Helpdesk, Seattle, Was" by Wonderlane (flickr), BY 2.0 — https://www.flickr.com/photos/71401718@N00/9709212711
+- 컴퓨터·노트북/7579f9a6d5e6.jpg — "Tweaks didn't resolve blue screen of death. Pwes, reformat the OS. www.thriftylook.com #thriftylook #windows7 #windows #" by Thrifty Look (flickr), BY 2.0 — https://www.flickr.com/photos/77182016@N04/10320942944
+- 컴퓨터·노트북/7b09f5beb569.jpg — "Acer Swift 7 laptop computer" by Andri Koolme (flickr), BY 2.0 — https://www.flickr.com/photos/125858571@N04/33134624561
+- 컴퓨터·노트북/3ce4b253a9b8.jpg — "Dell XPS 13 laptop computer" by Andri Koolme (flickr), BY 2.0 — https://www.flickr.com/photos/125858571@N04/33221336616
+- 컴퓨터·노트북/8b310d0c6c01.jpg — "Acer Swift 7 laptop computer" by Andri Koolme (flickr), BY 2.0 — https://www.flickr.com/photos/125858571@N04/32419618804
+- 컴퓨터·노트북/d668359f7112.jpg — "Laptop Computers" by Startup Stock Photos (stocksnap), CC0 1.0 — https://stocksnap.io/photo/laptop-computers-3F4MTG9JSR
 - 코드·프로그래밍/a0d0260e2c9f.jpg — "Jon Satrom - QTzrk (2011) http://Jonsatrom.com/ & Videogramo - olympic Games (2010) http://www.videogramo.8bitpeoples.co" by Rosa Menkman (flickr), BY 2.0 — https://www.flickr.com/photos/68716054@N00/5486667090
+- 코드·프로그래밍/5a5dba044590.jpg — "Game Development" by qubodup (flickr), BY 2.0 — https://www.flickr.com/photos/21051491@N02/15390909095
+- 코드·프로그래밍/9371b19d680f.jpg — "iPhone Wallpaper - Freemason" by Patrick Hoesly (flickr), BY 2.0 — https://www.flickr.com/photos/60057912@N00/5716394887
+- 코드·프로그래밍/0e95b77a48ef.jpg — "Data Security Breach" by Visual Content (flickr), BY 2.0 — https://www.flickr.com/photos/143601516@N03/29723649810
+- 코드·프로그래밍/5d93817ca245.jpg — "my green Psion 5mx Pro" by insidious_plots (flickr), BY 2.0 — https://www.flickr.com/photos/70928775@N00/4101477686
+- 코드·프로그래밍/983f0fe1b373.jpg — "Day 61: 'AppInventor'" by seanmfreese (flickr), BY 2.0 — https://www.flickr.com/photos/66779558@N02/6799663908
+- 코드·프로그래밍/cdfd99e4d63f.jpg — "Unity Editor at Game Jam" by qubodup (flickr), BY 2.0 — https://www.flickr.com/photos/21051491@N02/15204156909
+- 코드·프로그래밍/692b38e8b281.jpg — "Programmers Reflection on Screen Showing Code" by qubodup (flickr), BY 2.0 — https://www.flickr.com/photos/21051491@N02/15204215650
+- 코드·프로그래밍/680975038b19.jpg — "Current Setup" by Yutaka Tsutano (flickr), BY 2.0 — https://www.flickr.com/photos/23208360@N07/4532962327
+- 코드·프로그래밍/25557c771c77.jpg — "86th of 4th 365: Working late on a Friday" by dumbledad (flickr), BY 2.0 — https://www.flickr.com/photos/27141279@N00/10481690626
+- 코드·프로그래밍/081116524698.jpg — "water droplet on the screen" by rick (flickr), BY 2.0 — https://www.flickr.com/photos/35034361412@N01/2425394931
+- 코드·프로그래밍/48914c5e182d.jpg — "365 x31 Obsessive Compulsive" by David Masters (flickr), BY 2.0 — https://www.flickr.com/photos/25652278@N03/3674965537
+- 코드·프로그래밍/f9b9ca7ac1cc.jpg — "Java Code on Laptop Screen" by qubodup (flickr), BY 2.0 — https://www.flickr.com/photos/21051491@N02/15390902985
+- 코드·프로그래밍/d94775f0b90d.jpg — "HTML PHP Javascript Source Code" by markus spiske (flickr), CC0 1.0 — https://www.flickr.com/photos/125167502@N02/31906693748
+- 코드·프로그래밍/4086d5d565cf.jpg — "Code and Dance" by wwward0 (flickr), BY 2.0 — https://www.flickr.com/photos/15802578@N00/8500042660
+- 코드·프로그래밍/09034cac3a53.jpg — "last test before the release build ND0_4581" by Nicola since 1972 (flickr), BY 2.0 — https://www.flickr.com/photos/15216811@N06/8520246959
+- 코드·프로그래밍/9da11cc8b403.jpg — "Peer Programming" by qubodup (flickr), BY 2.0 — https://www.flickr.com/photos/21051491@N02/15204149499
+- 코드·프로그래밍/faa3590afa3f.jpg — "Start Continue - 80/365" by Mr Moss (flickr), BY 2.0 — https://www.flickr.com/photos/49734171@N00/16724650199
+- 코드·프로그래밍/042207c061ab.jpg — "Blue Screen of Death in Silver Black Laptop - Credit to http://homedust.com/" by Homedust (flickr), BY 2.0 — https://www.flickr.com/photos/159630537@N08/41063797710
+- 코드·프로그래밍/8d3ae8754299.jpg — "Start my tour" by Kamil Rejczyk (flickr), BY 2.0 — https://www.flickr.com/photos/45851663@N03/14491659448
+- 코드·프로그래밍/eeacdfc269d6.jpg — "Coding on the train" by Kai Hendry (flickr), BY 2.0 — https://www.flickr.com/photos/16105436@N00/4105617124
+- 코드·프로그래밍/2391642b630c.jpg — "Code Coding" by Lorenzo Cafaro (stocksnap), CC0 1.0 — https://stocksnap.io/photo/code-coding-TIV258VG3N
+- 코드·프로그래밍/8f178ab4e060.jpg — "Summer of Code, first week" by Dmitry Djouce (flickr), BY 2.0 — https://www.flickr.com/photos/46721940@N00/3578254327
+- 코드·프로그래밍/a9c3d720aaad.jpg — "Code (6)" by microsiervos (flickr), BY 2.0 — https://www.flickr.com/photos/127580645@N07/32968522731
+- 코드·프로그래밍/1d46c65454cd.jpg — "Programming Code" by One Idea LLC (stocksnap), CC0 1.0 — https://stocksnap.io/photo/programming-code-1STVFMTBJY
+- 코드·프로그래밍/f6185f4a808a.jpg — "Code (5)" by microsiervos (flickr), BY 2.0 — https://www.flickr.com/photos/127580645@N07/33053696556
+- 코드·프로그래밍/2ea89e8f23bf.jpg — "Code (3)" by microsiervos (flickr), BY 2.0 — https://www.flickr.com/photos/127580645@N07/33095464045
+- 코드·프로그래밍/42d872713334.jpg — "Code (4)" by microsiervos (flickr), BY 2.0 — https://www.flickr.com/photos/127580645@N07/33095463375
+- 코드·프로그래밍/2a3fee9dce71.jpg — "My Messy Desktop" by Racum (flickr), BY 2.0 — https://www.flickr.com/photos/23767648@N04/2960597160
+- 코드·프로그래밍/591a42dce1db.jpg — "SparkFun Inventor's Kit - V3.2" by SparkFunElectronics (flickr), BY 2.0 — https://www.flickr.com/photos/41898857@N04/15372416886
+- 코드·프로그래밍/286adde2910c.jpg — "Code (1)" by microsiervos (flickr), BY 2.0 — https://www.flickr.com/photos/127580645@N07/32705510330
+- 코드·프로그래밍/709bca20bd3e.jpg — "day in the life workspace" by jared (flickr), BY 2.0 — https://www.flickr.com/photos/35468148654@N01/3152880304
+- 코드·프로그래밍/c94ffb81d656.jpg — "Lego Mindstorms and Fischertechnik" by fotoopa (flickr), BY 2.0 — https://www.flickr.com/photos/24851601@N02/51967063844
+- 코드·프로그래밍/f597007a0073.jpg — "julia editing zen mode with Vim and Goyo" by ∁ormullion (flickr), CC0 1.0 — https://www.flickr.com/photos/153311384@N03/40912381552
+- 코드·프로그래밍/64cb88f6d910.jpg — "julia editing vim fish-eye blur" by ∁ormullion (flickr), CC0 1.0 — https://www.flickr.com/photos/153311384@N03/40245487334
+- 코드·프로그래밍/b3e4763a4444.jpg — "Nice programming font" by mjhagen (flickr), BY 2.0 — https://www.flickr.com/photos/31353185@N00/2068617038
+- 코드·프로그래밍/31dba843f248.jpg — "julia vim tilt-shift blur" by ∁ormullion (flickr), CC0 1.0 — https://www.flickr.com/photos/153311384@N03/40912382662
+- 코드·프로그래밍/0c548c0b0efa.jpg — "julia vim editing terminal" by ∁ormullion (flickr), CC0 1.0 — https://www.flickr.com/photos/153311384@N03/40245495764
+- 코드·프로그래밍/241114ef813b.jpg — "julia juno atom IDE editing REPL" by ∁ormullion (flickr), CC0 1.0 — https://www.flickr.com/photos/153311384@N03/40912381892
+- 코드·프로그래밍/b7c59bcc4de8.jpg — "Changing Images of Man" by ₡ґǘșϯγ Ɗᶏ Ⱪᶅṏⱳդ (flickr), CC0 1.0 — https://www.flickr.com/photos/148598741@N02/54855871702
 - 로봇·AI/a0c50b33978c.jpg — "Robot" by smaedli (flickr), BY 2.0 — https://www.flickr.com/photos/75264768@N00/336498925
 - 로봇·AI/eceaa730e9f3.jpg — "Robot" by firepile (flickr), BY 2.0 — https://www.flickr.com/photos/17643132@N00/438134701
+- 로봇·AI/79686113e4ea.jpg — "Robot" by ♕ Lilla Coelho (flickr), BY 2.0 — https://www.flickr.com/photos/73269789@N00/4952612093
+- 로봇·AI/819da71a6cc6.jpg — "Robots" by renaissancechambara (flickr), BY 2.0 — https://www.flickr.com/photos/39435232@N00/6919332022
+- 로봇·AI/ad047047c06f.jpg — "Robot" by Jacob Reyes (flickr), BY 2.0 — https://www.flickr.com/photos/90938583@N04/10077639886
+- 로봇·AI/7ead7b696ddb.jpg — "Robot" by firepile (flickr), BY 2.0 — https://www.flickr.com/photos/17643132@N00/430119266
+- 로봇·AI/25dfd08c7154.jpg — "Robot" by renaissancechambara (flickr), BY 2.0 — https://www.flickr.com/photos/39435232@N00/5516283584
+- 로봇·AI/76219099e7fc.jpg — "Robot" by ♕ Lilla Coelho (flickr), BY 2.0 — https://www.flickr.com/photos/73269789@N00/4953204502
+- 로봇·AI/e5b61ac838d1.jpg — "Robot" by firepile (flickr), BY 2.0 — https://www.flickr.com/photos/17643132@N00/438134733
+- 로봇·AI/dab47e247c28.jpg — "Robot" by dangthephong (flickr), BY 2.0 — https://www.flickr.com/photos/44685404@N04/4392554310
+- 로봇·AI/a88e7b0fbb29.jpg — "Robot" by Radio Saigón (flickr), BY 2.0 — https://www.flickr.com/photos/34928082@N05/3396619316
+- 로봇·AI/64749e8dd0c3.jpg — "robots" by roboticage® (flickr), BY 2.0 — https://www.flickr.com/photos/24178047@N06/3443039874
+- 로봇·AI/1a0319e94626.jpg — "Broken robot toy" by Plutor (flickr), BY 2.0 — https://www.flickr.com/photos/11831132@N00/1818329845
+- 로봇·AI/e4be5850a0bb.jpg — "Robot" by Robbie1 (flickr), BY 2.0 — https://www.flickr.com/photos/85278812@N00/3456107038
+- 로봇·AI/3c5d380eb4be.jpg — "Robot" by israelavila (flickr), BY 2.0 — https://www.flickr.com/photos/35824610@N00/5373479233
+- 로봇·AI/6a02866b1e82.jpg — "Robot" by oatsy40 (flickr), BY 2.0 — https://www.flickr.com/photos/68089229@N06/22673404428
+- 로봇·AI/e27d1d51d34b.jpg — "Robots" by Foto di ABA (flickr), BY 2.0 — https://www.flickr.com/photos/30725628@N07/3934277032
+- 로봇·AI/9dec0795a854.jpg — "Robot" by steakpinball (flickr), BY 2.0 — https://www.flickr.com/photos/60588258@N00/3189214287
+- 로봇·AI/1b174f92362c.jpg — "Robot Lady by Tucia" by Tucia (flickr), BY 2.0 — https://www.flickr.com/photos/38861831@N07/3787638753
+- 로봇·AI/a0c30c92c042.jpg — "robot" by uberculture (flickr), BY 2.0 — https://www.flickr.com/photos/69745777@N00/1385828839
+- 로봇·AI/3a1acc237ea4.jpg — "Robot" by Sebastianlund (flickr), BY 2.0 — https://www.flickr.com/photos/40349446@N00/3127953038
+- 로봇·AI/2d702b011fd9.jpg — "robot" by zombieite (flickr), BY 2.0 — https://www.flickr.com/photos/78593866@N00/3342862436
+- 로봇·AI/7f27640fbfe5.jpg — "fortune telling robot" by Paul Keller (flickr), BY 2.0 — https://www.flickr.com/photos/18259771@N00/65536959
+- 로봇·AI/0669e543656e.jpg — "Mozilla Robot Shirt" by 20after4 (flickr), BY 2.0 — https://www.flickr.com/photos/52792375@N00/2435081502
+- 로봇·AI/32791d359be5.jpg — "Industrial-Grade P-8 Lifter Robot" by gIadius (flickr), BY 2.0 — https://www.flickr.com/photos/48152057@N00/2304942509
+- 로봇·AI/a67eec6a97b2.jpg — "Robot" by firepile (flickr), BY 2.0 — https://www.flickr.com/photos/17643132@N00/438134661
+- 로봇·AI/555724662051.jpg — "Robot!" by psd (flickr), BY 2.0 — https://www.flickr.com/photos/45581782@N00/2604675896
+- 로봇·AI/da89add2d6fd.jpg — "Rethink Robotics — Brooks and Baxter" by jurvetson (flickr), BY 2.0 — https://www.flickr.com/photos/44124348109@N01/8000143255
+- 로봇·AI/a638bb6474ac.jpg — "High-five with a Humanoid Robot" by jurvetson (flickr), BY 2.0 — https://www.flickr.com/photos/44124348109@N01/13023077404
+- 로봇·AI/5651c3234a5d.jpg — "Robot" by firepile (flickr), BY 2.0 — https://www.flickr.com/photos/17643132@N00/438125735
+- 로봇·AI/31b3ec4bf88b.jpg — "Robotic Parenting" by jurvetson (flickr), BY 2.0 — https://www.flickr.com/photos/44124348109@N01/483475990
+- 로봇·AI/e923367230c7.jpg — "We Welcome Our Humanoid Robot" by jurvetson (flickr), BY 2.0 — https://www.flickr.com/photos/44124348109@N01/8681665751
+- 로봇·AI/3964cc57661e.jpg — "Robot Uprising has Begun" by jurvetson (flickr), BY 2.0 — https://www.flickr.com/photos/44124348109@N01/2278258249
+- 로봇·AI/87436602c720.jpg — "my robot" by Rahul-Shah (flickr), BY 2.0 — https://www.flickr.com/photos/24847325@N07/3092519899
+- 로봇·AI/f0910281dd13.jpg — "Bender vs. Robby the Robot (121/365)" by JD Hancock (flickr), BY 2.0 — https://www.flickr.com/photos/83346641@N00/4570077170
+- 로봇·AI/7904770ab036.jpg — "My robot" by fringley (flickr), BY 2.0 — https://www.flickr.com/photos/35009491@N08/4244586360
+- 로봇·AI/13292e2c76a0.jpg — "robot!" by Crystl (flickr), BY 2.0 — https://www.flickr.com/photos/10953991@N00/392972359
+- 로봇·AI/c1d9bbd5b7fb.jpg — "Telepresence Robots @ Cool Product Expo" by jurvetson (flickr), BY 2.0 — https://www.flickr.com/photos/44124348109@N01/8640552285
+- 로봇·AI/a7427742ff48.jpg — "Sleeping Robot" by gudmundur.bjarni (flickr), BY 2.0 — https://www.flickr.com/photos/29239089@N08/4163177408
+- 로봇·AI/9b498483a0c6.jpg — "Kids Robot Build Party" by Arne Hendriks (flickr), BY 2.0 — https://www.flickr.com/photos/31774856@N00/5078733242
+- 회의·팀워크/25dec6584654.jpg — "TriCounty Council for Southern Maryland's Business Meeting" by MDGovpics (flickr), BY 2.0 — https://www.flickr.com/photos/64018555@N03/8435596116
+- 회의·팀워크/3e8a3fffacbb.jpg — "TriCounty Council for Southern Maryland's Business Meeting" by MDGovpics (flickr), BY 2.0 — https://www.flickr.com/photos/64018555@N03/8434513189
+- 회의·팀워크/072c5035628f.jpg — "Important, Business MEETING" by Spider.Dog (flickr), BY 2.0 — https://www.flickr.com/photos/88728149@N00/3267859432
+- 회의·팀워크/720f55e20809.jpg — "TriCounty Council for Southern Maryland's Business Meeting" by MDGovpics (flickr), BY 2.0 — https://www.flickr.com/photos/64018555@N03/8435601230
+- 회의·팀워크/664c574811d1.jpg — "TriCounty Council for Southern Maryland's Business Meeting" by MDGovpics (flickr), BY 2.0 — https://www.flickr.com/photos/64018555@N03/8434510577
+- 회의·팀워크/782e19b3aa4d.jpg — "Sundeep Waslekar, President, Strategic Foresight Group, India, listening to his co-panelists, at the 2009 Horasis Global" by Horasis (flickr), BY 2.0 — https://www.flickr.com/photos/50021861@N06/4671512713
+- 회의·팀워크/c94413a0b22e.jpg — "Jose Dirceu, former Chief Minister of Brazil, on the growing trade between China and Brazil, at the 2009 Horasis Global " by Horasis (flickr), BY 2.0 — https://www.flickr.com/photos/50021861@N06/4671514035
+- 회의·팀워크/62c44162cf80.jpg — "Samir Brikho, Chief Executive Officer, Amec, United Kingdom, on the key building blocks for Chinese firms to move from d" by Horasis (flickr), BY 2.0 — https://www.flickr.com/photos/50021861@N06/4672138008
+- 회의·팀워크/8a90bb86e09d.jpg — "Cabin 12 business meeting" by cabin12bc (flickr), BY 2.0 — https://www.flickr.com/photos/61004342@N06/5599339695
+- 회의·팀워크/5cd38356a467.jpg — "Smile, Important Business Meeting" by Spider.Dog (flickr), BY 2.0 — https://www.flickr.com/photos/88728149@N00/3267039733
+- 회의·팀워크/439c09a2d74f.jpg — "Business meeting" by Rotary Club of Nagpur (flickr), BY 2.0 — https://www.flickr.com/photos/65145438@N07/15199924453
+- 회의·팀워크/6c86bde4b681.jpg — "Business meeting" by Rotary Club of Nagpur (flickr), BY 2.0 — https://www.flickr.com/photos/65145438@N07/15634337257
+- 회의·팀워크/442e80d7abc0.jpg — "TriCounty Council for Southern Maryland's Business Meeting" by MDGovpics (flickr), BY 2.0 — https://www.flickr.com/photos/64018555@N03/8434519813
+- 회의·팀워크/6ff6c0424922.jpg — "TriCounty Council for Southern Maryland's Business Meeting" by MDGovpics (flickr), BY 2.0 — https://www.flickr.com/photos/64018555@N03/8434521421
+- 회의·팀워크/b49e66f5c072.jpg — "TriCounty Council for Southern Maryland's Business Meeting" by MDGovpics (flickr), BY 2.0 — https://www.flickr.com/photos/64018555@N03/8435602234
+- 회의·팀워크/c3a90470bb9a.jpg — "TriCounty Council for Southern Maryland's Business Meeting" by MDGovpics (flickr), BY 2.0 — https://www.flickr.com/photos/64018555@N03/8435596696
+- 회의·팀워크/0e35bad1ef28.jpg — "TriCounty Council for Southern Maryland's Business Meeting" by MDGovpics (flickr), BY 2.0 — https://www.flickr.com/photos/64018555@N03/8435605286
+- 회의·팀워크/0a35c5af1492.jpg — "TriCounty Council for Southern Maryland's Business Meeting" by MDGovpics (flickr), BY 2.0 — https://www.flickr.com/photos/64018555@N03/8434515867
+- 회의·팀워크/4ef467cceec0.jpg — "TriCounty Council for Southern Maryland's Business Meeting" by MDGovpics (flickr), BY 2.0 — https://www.flickr.com/photos/64018555@N03/8435603518
+- 회의·팀워크/cea1889ad3a9.jpg — "Business meets Diplomacy" by Österreichisches Außenministerium (flickr), BY 2.0 — https://www.flickr.com/photos/88775815@N04/17518027011
+- 회의·팀워크/a882e849b1da.jpg — "Business Meeting" by emilio labrador (flickr), BY 2.0 — https://www.flickr.com/photos/35914311@N03/3754195390
+- 회의·팀워크/fd7912d00793.jpg — "Business Meeting" by DaveFayram (flickr), BY 2.0 — https://www.flickr.com/photos/9511824@N05/4326574134
 - 회의·팀워크/039a02cdcc57.jpg — "Business Meeting" by Rotary Club of Nagpur (flickr), BY 2.0 — https://www.flickr.com/photos/65145438@N07/16722711245
+- 회의·팀워크/2619ff670b38.jpg — "Business meeting" by Rotary Club of Nagpur (flickr), BY 2.0 — https://www.flickr.com/photos/65145438@N07/15634191747
+- 회의·팀워크/a2c61e78ef93.jpg — "Business Meeting" by Rotary Club of Nagpur (flickr), BY 2.0 — https://www.flickr.com/photos/65145438@N07/16696830096
+- 회의·팀워크/b7ff2f2873eb.jpg — "Business Meeting" by Rotary Club of Nagpur (flickr), BY 2.0 — https://www.flickr.com/photos/65145438@N07/16054679705
+- 회의·팀워크/b850a653b329.jpg — "Business Meeting" by Rotary Club of Nagpur (flickr), BY 2.0 — https://www.flickr.com/photos/65145438@N07/16536624759
+- 회의·팀워크/a3b6f6715a44.jpg — "Business Meeting" by Rotary Club of Nagpur (flickr), BY 2.0 — https://www.flickr.com/photos/65145438@N07/16054677775
+- 회의·팀워크/6e5cbc345e4d.jpg — "TriCounty Council for Southern Maryland's Business Meeting" by MDGovpics (flickr), BY 2.0 — https://www.flickr.com/photos/64018555@N03/8435599358
+- 회의·팀워크/10e0c7f8ec9f.jpg — "Business meeting" by Rotary Club of Nagpur (flickr), BY 2.0 — https://www.flickr.com/photos/65145438@N07/15817472481
+- 회의·팀워크/a98047d8739c.jpg — "Business Meeting" by Rotary Club of Nagpur (flickr), BY 2.0 — https://www.flickr.com/photos/65145438@N07/16696851726
+- 회의·팀워크/2e78ed788c91.jpg — "Becky and Sheila business meeting Blue Dome Diner Tulsa" by TheSeafarer (flickr), BY 2.0 — https://www.flickr.com/photos/22028494@N03/7275437770
+- 회의·팀워크/69683a08c9bd.jpg — "Business meets Diplomacy" by Österreichisches Außenministerium (flickr), BY 2.0 — https://www.flickr.com/photos/88775815@N04/17516004332
+- 회의·팀워크/95e48b464f7f.jpg — "Gettng ready for a business meeting with the boss not sure if I should wear shoes or boots It is quite formal so I will " by rallie1@yahoo.com (flickr), PDM 1.0 — https://www.flickr.com/photos/40129118@N08/49401505137
+- 회의·팀워크/39b546252acb.jpg — "Business meets Diplomacy" by Österreichisches Außenministerium (flickr), BY 2.0 — https://www.flickr.com/photos/88775815@N04/17331879189
+- 회의·팀워크/e2a75c47b3e9.jpg — "David K.P. Li, Chairman, Bank of East Asia - what is China's impact on global growth, at the Horasis Global China Busine" by Horasis (flickr), BY 2.0 — https://www.flickr.com/photos/50021861@N06/4588800304
 - 회의·팀워크/003051de95fb.jpg — "Business meets Diplomacy" by Österreichisches Außenministerium (flickr), BY 2.0 — https://www.flickr.com/photos/88775815@N04/16895639454
+- 회의·팀워크/a2c289338753.jpg — "'Business meets Diplomacy'" by Österreichisches Außenministerium (flickr), BY 2.0 — https://www.flickr.com/photos/88775815@N04/29966398316
+- 회의·팀워크/a09f775e72e2.jpg — "'Business meets Diplomacy'" by Österreichisches Außenministerium (flickr), BY 2.0 — https://www.flickr.com/photos/88775815@N04/29966398506
+- 회의·팀워크/655b0ca42746.jpg — "Business Meeting" by Rotary Club of Nagpur (flickr), BY 2.0 — https://www.flickr.com/photos/65145438@N07/16696825176
 - 사무실·책상/0a3dab7f57f2.jpg — "My office desk" by Channy Yun (flickr), BY 2.0 — https://www.flickr.com/photos/91793590@N00/2634935191
+- 사무실·책상/6ab5eaa21172.jpg — "office desk" by Sean MacEntee (flickr), BY 2.0 — https://www.flickr.com/photos/18090920@N07/5730523107
+- 사무실·책상/f7916e977871.jpg — "my tidy office desk" by hansbrastad (flickr), BY 2.0 — https://www.flickr.com/photos/31300715@N06/3370238964
+- 사무실·책상/e20941b94523.jpg — "my LED-heavy office desk" by blakespot (flickr), BY 2.0 — https://www.flickr.com/photos/35448539@N00/2631932644
+- 사무실·책상/42ed6931d975.jpg — "Office Desk" by Bench Accounting (stocksnap), CC0 1.0 — https://stocksnap.io/photo/office-desk-N7FUTW0RY5
+- 사무실·책상/739ec37e97c7.jpg — "View from behind my office desk" by Rochelle Hartman (flickr), BY 2.0 — https://www.flickr.com/photos/34756977@N00/5167267688
+- 사무실·책상/61c2ca73f5d1.jpg — "New office, desks" by jyri (flickr), BY 2.0 — https://www.flickr.com/photos/35034362983@N01/995405481
+- 사무실·책상/e3761f5b5408.jpg — "New Office Desks" by Mountain/\Ash (flickr), BY 2.0 — https://www.flickr.com/photos/36692429@N00/3660999583
+- 사무실·책상/5b5ec0b324a7.jpg — "1965 Shaw-Walker Office Desk Advertisement Newsweek March 29 1965" by SenseiAlan (flickr), BY 2.0 — https://www.flickr.com/photos/91591049@N00/14883726354
+- 사무실·책상/be2547f761c7.jpg — "office desk" by Rochelle Hartman (flickr), BY 2.0 — https://www.flickr.com/photos/34756977@N00/5167267622
+- 사무실·책상/9ab23964fe45.jpg — "David Dubinsky seated at his office desk" by Kheel Center, Cornell University Library (flickr), BY 2.0 — https://www.flickr.com/photos/38445726@N04/5279616618
+- 사무실·책상/8d8e29f5c0ac.jpg — "Church Office Desk" by Accretion Disc (flickr), BY 2.0 — https://www.flickr.com/photos/23642145@N00/483097020
+- 사무실·책상/da67ae943291.jpg — "Office desk" by David Leo Veksler (flickr), BY 2.0 — https://www.flickr.com/photos/45856998@N00/405192841
+- 사무실·책상/3abec36f3d07.jpg — "Person Sitting at Office Desk in Warehouse by Pillar" by Image Catalog (flickr), CC0 1.0 — https://www.flickr.com/photos/132795455@N08/18019403462
+- 사무실·책상/fe1ce575e9d2.jpg — "Office Desk" by Bench Accounting (stocksnap), CC0 1.0 — https://stocksnap.io/photo/office-desk-0NML1Q2CFH
+- 사무실·책상/da60aa1ffc46.jpg — "Office desk" by nSeika (flickr), BY 2.0 — https://www.flickr.com/photos/33542052@N07/5720595132
+- 사무실·책상/e8ffe0ec6ead.jpg — "my tidy office desk 2" by hansbrastad (flickr), BY 2.0 — https://www.flickr.com/photos/31300715@N06/3369416007
+- 사무실·책상/3282f565c2c4.jpg — "Office desk (fisheye)" by jremick (flickr), BY 2.0 — https://www.flickr.com/photos/48772523@N08/5279661654
+- 사무실·책상/8631fa67f61d.jpg — "The office desk downstairs" by crazytales562 (flickr), BY 2.0 — https://www.flickr.com/photos/73798453@N00/3075265456
+- 사무실·책상/e179978f8be1.jpg — "Office Desk Computer PC Laptop Setup" by anantal (flickr), BY 2.0 — https://www.flickr.com/photos/33088287@N00/16916258456
+- 사무실·책상/33b70b0516bb.jpg — "FDR's Oval Office Desk" by FDR Presidential Library & Museum (flickr), BY 2.0 — https://www.flickr.com/photos/54078784@N08/4998715384
+- 사무실·책상/9b508592b74e.jpg — "Modern Styled Workstation Office Desk" by markus spiske (flickr), CC0 1.0 — https://www.flickr.com/photos/125167502@N02/43960846210
+- 사무실·책상/9c40a7f8b506.jpg — "Doctor at his office desk" by simpleinsomnia (flickr), BY 2.0 — https://www.flickr.com/photos/95329455@N02/25920395056
+- 사무실·책상/b21d80b1466f.jpg — "FLOWN: Retro office desk of unusual size by DesignCraft" by TheLivingRoominKenmore (flickr), BY 2.0 — https://www.flickr.com/photos/36910487@N07/4546678777
+- 사무실·책상/cb43d0e3d23d.jpg — "FLOWN: Large, office desk by DesignCraft. Basic pneumatic office chair." by TheLivingRoominKenmore (flickr), BY 2.0 — https://www.flickr.com/photos/36910487@N07/4546678829
+- 사무실·책상/b149c360f145.jpg — "Home Office Desk" by Sean MacEntee (flickr), BY 2.0 — https://www.flickr.com/photos/18090920@N07/11893291293
+- 사무실·책상/83b406862a58.jpg — "Whats on the office desk on 10 mar 09" by koalazymonkey (flickr), BY 2.0 — https://www.flickr.com/photos/9544998@N04/3342174559
+- 사무실·책상/5528a96c4748.jpg — "A man's bedroom office desk" by simpleinsomnia (flickr), BY 2.0 — https://www.flickr.com/photos/95329455@N02/21857372126
+- 사무실·책상/48e05077e9f5.jpg — "Home Office Desk" by Sean MacEntee (flickr), BY 2.0 — https://www.flickr.com/photos/18090920@N07/11893288373
+- 사무실·책상/3e5552656c45.jpg — "Dumbledore's Office desk and bookshelves" by byzantiumbooks (flickr), BY 2.0 — https://www.flickr.com/photos/10688882@N00/14971833437
+- 사무실·책상/3d4935887659.jpg — "the office desk" by blakespot (flickr), BY 2.0 — https://www.flickr.com/photos/35448539@N00/7749059916
+- 사무실·책상/7483bbf8c91c.jpg — "Office Desk" by Cathryn Lavery (stocksnap), CC0 1.0 — https://stocksnap.io/photo/office-desk-0EFDQKW84D
+- 사무실·책상/324a305aed14.jpg — "Office Desk" by Snappa.io (stocksnap), CC0 1.0 — https://stocksnap.io/photo/office-desk-QFLSQDYET6
+- 사무실·책상/e209c44433f9.jpg — "Dumbledore's Office desk" by byzantiumbooks (flickr), BY 2.0 — https://www.flickr.com/photos/10688882@N00/14971674639
+- 사무실·책상/c138b94ef266.jpg — "Office Desk" by pixelmattic (flickr), BY 2.0 — https://www.flickr.com/photos/137422563@N02/22381140479
+- 사무실·책상/8435a3fe7d7a.jpg — "My Office Desk" by godber (flickr), BY 2.0 — https://www.flickr.com/photos/41057695@N00/2873119295
+- 사무실·책상/d147fbdd917e.jpg — "Israeli flag on office desk, 29 June 2008." by Dhanan Sekhar Edathara (flickr), BY 2.0 — https://www.flickr.com/photos/7190761@N04/2625240203
+- 사무실·책상/4f50a47d06bb.jpg — "SGI O2 on the DC office desk" by blakespot (flickr), BY 2.0 — https://www.flickr.com/photos/35448539@N00/31148035251
+- 사무실·책상/8372489b460b.jpg — "office desk with wood tray and valet for sunglasses watch passport cufflinks lamp by window" by PersonalCreations.com (flickr), BY 2.0 — https://www.flickr.com/photos/127294011@N07/18684169982
+- 사무실·책상/87735b0b91b3.jpg — "Office Desk" by Startup Stock Photos (stocksnap), CC0 1.0 — https://stocksnap.io/photo/office-desk-MWVZ2HPTP0
 - 문서·서류/94978fede1ff.jpg — "Box Documents Papers (ryoshi bako)" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/10143319/photo-image-papers-animal-bird
 - 문서·서류/77859e3e54ac.jpg — "THANK YOU" by whologwhy (flickr), BY 2.0 — https://www.flickr.com/photos/60417477@N00/8982680446
+- 문서·서류/3024dbbe9d83.jpg — "dissertation" by Sean MacEntee (flickr), BY 2.0 — https://www.flickr.com/photos/18090920@N07/5613420827
+- 문서·서류/c4ca1f6127ac.jpg — "1 decembrie" by peromaneste (flickr), BY 2.0 — https://www.flickr.com/photos/37011992@N08/4151988974
+- 문서·서류/db6030c3de3d.jpg — "photographer's release form" by j3ssl33 (flickr), BY 2.0 — https://www.flickr.com/photos/86251769@N00/521686870
+- 문서·서류/cdb9f9aeaf59.jpg — "Japanese Notebooks" by 1lenore (flickr), BY 2.0 — https://www.flickr.com/photos/80522246@N00/2812598573
+- 문서·서류/a3e7b908f2b6.jpg — "Garde du Nord Missed. Sunday. Hélas" by SLR Jester (flickr), BY 2.0 — https://www.flickr.com/photos/16549191@N00/10210104476
+- 문서·서류/dc087a749fcb.jpg — "最新マーケティングの教科書" by Tokuriki (flickr), BY 2.0 — https://www.flickr.com/photos/59722994@N00/10725180083
+- 문서·서류/7c7f190e8de3.jpg — "最新マーケティングの教科書" by Tokuriki (flickr), BY 2.0 — https://www.flickr.com/photos/59722994@N00/10724880845
+- 문서·서류/a704b62f8b39.jpg — "Newspapers yellow" by NS Newsflash (flickr), BY 2.0 — https://www.flickr.com/photos/62693815@N03/6276689347
+- 문서·서류/84077d78e7a7.jpg — "This is what the ball should look like while being pumped." by Wendel F. (flickr), BY 2.0 — https://www.flickr.com/photos/31104912@N06/4195608654
+- 문서·서류/30c279c845af.jpg — "This is what the makeshift needle looks like after taking it out of the pump." by Wendel F. (flickr), BY 2.0 — https://www.flickr.com/photos/31104912@N06/4195608554
+- 문서·서류/4fab884ddd60.jpg — "Map of Kraków Ghetto walls - Oskar Schindler's Deutsche Emaillewaren-Fabrik (German Enamelware Factory)" by Jorge Lascar (flickr), BY 2.0 — https://www.flickr.com/photos/8721758@N06/9159016602
+- 문서·서류/c69ff4e2b1b6.jpg — "Brain Pocket" by koalazymonkey (flickr), BY 2.0 — https://www.flickr.com/photos/9544998@N04/3367197274
+- 문서·서류/b03a94798b0e.jpg — "The contents of an 'empty' bag" by janetmck (flickr), BY 2.0 — https://www.flickr.com/photos/43188309@N00/3263929884
+- 문서·서류/5c279a044ee0.jpg — "Hipster PDA photo journal" by koalazymonkey (flickr), BY 2.0 — https://www.flickr.com/photos/9544998@N04/3677353738
+- 문서·서류/ae5f7be5841b.jpg — "Hands of Time" by cogdogblog (flickr), BY 2.0 — https://www.flickr.com/photos/37996646802@N01/5227755871
+- 문서·서류/68ee8a519916.jpg — "Breakfast with Buzz and T.A. — with Buzz, T.A." by Robert Scoble (flickr), BY 2.0 — https://www.flickr.com/photos/35034363287@N01/10071345555
+- 문서·서류/5a9865804ac8.jpg — "Brain Pocket - Ruled Paper" by koalazymonkey (flickr), BY 2.0 — https://www.flickr.com/photos/9544998@N04/3367200362
+- 문서·서류/e03c086de412.jpg — "Netflix Hearts HTML" by justinbaeder (flickr), BY 2.0 — https://www.flickr.com/photos/49503074211@N01/175704451
+- 문서·서류/7e4dda9810f2.jpg — "Notes and ideas for my first book" by TheCreativePenn (flickr), BY 2.0 — https://www.flickr.com/photos/38314728@N08/3997690208
+- 문서·서류/5241d8bb3c73.jpg — "What's in the bag? Business of Software 2010" by betsyweber (flickr), BY 2.0 — https://www.flickr.com/photos/34666709@N00/5049258081
+- 문서·서류/01678e9c8e67.jpg — "Writing Apparatus" by Kazarelth (flickr), BY 2.0 — https://www.flickr.com/photos/83591722@N00/4504860888
+- 문서·서류/b829280affc7.jpg — "The Jurassic Era, Concurrent With the Fifth Dynasty of Ancient Egypt" by John Scalzi (flickr), BY 2.0 — https://www.flickr.com/photos/11144983@N00/1970030098
+- 문서·서류/8ec12e04ced7.jpg — "Maths homework" by wonderferret (flickr), BY 2.0 — https://www.flickr.com/photos/65555826@N00/2316621808
+- 문서·서류/5fd2552dfca7.jpg — "Math Works" by Cody McComas (flickr), BY 2.0 — https://www.flickr.com/photos/73751322@N00/372275375
+- 문서·서류/688345db265c.jpg — "Math Class" by attercop311 (flickr), BY 2.0 — https://www.flickr.com/photos/10723854@N00/3088780713
+- 문서·서류/1b58958570f8.jpg — "paper" by Sean MacEntee (flickr), BY 2.0 — https://www.flickr.com/photos/18090920@N07/4459774529
+- 문서·서류/80bb07c7b303.jpg — "Calendar" by -Ebelien- (flickr), BY 2.0 — https://www.flickr.com/photos/41645374@N04/8005453726
+- 문서·서류/9031351cc9e4.jpg — "Grocery shopping list" by the Italian voice (flickr), BY 2.0 — https://www.flickr.com/photos/77476789@N00/2105224119
+- 문서·서류/fed619d21ac5.jpg — "a garden full of books" by janafalk (flickr), BY 2.0 — https://www.flickr.com/photos/69154620@N05/8659436706
+- 문서·서류/db370f17fdb0.jpg — "breaking down a story" by justin (flickr), BY 2.0 — https://www.flickr.com/photos/35034345586@N01/15324829061
+- 문서·서류/3845469ae938.jpg — "The grindstone" by Waponi (flickr), BY 2.0 — https://www.flickr.com/photos/69416124@N00/5621810815
+- 문서·서류/46e85a10be10.jpg — "voting instructions" by Muffet (flickr), BY 2.0 — https://www.flickr.com/photos/53133240@N00/291772635
+- 문서·서류/ebe7441a2aad.jpg — "Glasses" by 0xMatheus (flickr), BY 2.0 — https://www.flickr.com/photos/45888005@N03/4609827016
+- 문서·서류/a9bda954144f.jpg — "Weathered Paper IV" by petercat.harris (flickr), BY 2.0 — https://www.flickr.com/photos/21925654@N06/3730399705
+- 문서·서류/8a4d7c958c13.jpg — "Old document with nice stamp" by storebukkebruse (flickr), BY 2.0 — https://www.flickr.com/photos/8536261@N07/6140792529
+- 문서·서류/3e4b02ef07bc.jpg — "Coupons for goods" by vladislav.bezrukov (flickr), BY 2.0 — https://www.flickr.com/photos/61747385@N00/4319293768
+- 문서·서류/fe2fc51b0354.jpg — "3 times is a charm" by bullittbourbon (flickr), BY 2.0 — https://www.flickr.com/photos/43785033@N00/4825395534
+- 문서·서류/765cae31a97e.jpg — "Old document" by storebukkebruse (flickr), BY 2.0 — https://www.flickr.com/photos/8536261@N07/6141350136
+- 메일·편지/a37c94c3f153.jpg — "084 00 E. Hoffmann Price Envelope Mailed to William E. Hart 27-Feb-1977" by CthulhuWho1 (Will Hart) (flickr), BY 2.0 — https://www.flickr.com/photos/41340252@N08/6943009237
+- 메일·편지/4e4c1186bda3.jpg — "Gmail!" by FixtheFocus (flickr), BY 2.0 — https://www.flickr.com/photos/52208190@N06/6133587103
+- 메일·편지/d4e4d538ead6.jpg — "New packaging display at the United States Postal Service" by Aranami (flickr), BY 2.0 — https://www.flickr.com/photos/51526368@N03/5116363810
+- 메일·편지/915fece38881.jpg — "lick the envelope" by {studiobeerhorst}-bbmarie (flickr), BY 2.0 — https://www.flickr.com/photos/74782490@N00/8029186137
+- 메일·편지/ae4ed2300821.jpg — "Envelope" by bburky (flickr), BY 2.0 — https://www.flickr.com/photos/29592539@N06/5899259056
+- 메일·편지/54c76b95a5c4.jpg — "Air Mail Sunset Stamp - USA" by Bold Frontiers (flickr), BY 2.0 — https://www.flickr.com/photos/82955120@N05/16064264536
+- 메일·편지/8fe0a5379d9d.jpg — "Express Mail Tyvek Mailing Envelope" by Aranami (flickr), BY 2.0 — https://www.flickr.com/photos/51526368@N03/5115760503
+- 메일·편지/bdfaff9225dc.jpg — "GRAMMAR POLICE!!" by todd* (flickr), BY 2.0 — https://www.flickr.com/photos/7430737@N06/3955285515
+- 메일·편지/accf008638db.jpg — "Important Envelopes 3" by oskay (flickr), BY 2.0 — https://www.flickr.com/photos/17425845@N00/8514425155
 - 메일·편지/08db6e4c3c0b.jpg — "USPS logo on packaging display, APC in background" by Aranami (flickr), BY 2.0 — https://www.flickr.com/photos/51526368@N03/5115761269
+- 메일·편지/6d60a7c187eb.jpg — "Important Envelopes 1" by oskay (flickr), BY 2.0 — https://www.flickr.com/photos/17425845@N00/8515538534
+- 메일·편지/9286d7925550.jpg — "Love Note 2" by lifelikeapps (flickr), BY 2.0 — https://www.flickr.com/photos/56532794@N02/5352646071
+- 메일·편지/7f4398a72bed.jpg — "Important Envelopes 10" by oskay (flickr), BY 2.0 — https://www.flickr.com/photos/17425845@N00/8515537744
+- 메일·편지/ab3157c05c40.jpg — "Day 127 | Prints, Prints, Prints" by ir0cko (flickr), BY 2.0 — https://www.flickr.com/photos/68525400@N00/1604438445
+- 메일·편지/864c34d6f45f.jpg — "Eco envelopes" by Mary Hutchison (flickr), BY 2.0 — https://www.flickr.com/photos/25828087@N05/5249023119
+- 메일·편지/76c07fba00ba.jpg — "Hand decorated envelope" by vidalia_11 (flickr), BY 2.0 — https://www.flickr.com/photos/56832361@N00/2611413692
+- 메일·편지/5cbb00d5c206.jpg — "this time of year ... again" by loufi (flickr), BY 2.0 — https://www.flickr.com/photos/35468134730@N01/16299152
+- 메일·편지/aa1e1fe8f227.jpg — "Important Envelopes 4" by oskay (flickr), BY 2.0 — https://www.flickr.com/photos/17425845@N00/8515539224
+- 메일·편지/cf5132631cbe.jpg — "056 02a Back of E. Hoffmann Price Letter to William and Jean Hart 19-May-1981 with Robert H. Barlow (while being visited" by CthulhuWho1 (Will Hart) (flickr), BY 2.0 — https://www.flickr.com/photos/41340252@N08/6943898917
+- 메일·편지/737844aa58fb.jpg — "058 D_01a Page Two from H. P. Lovecraft 20-Oct-1932 Letter to E. Hoffmann Price 4.5 X 7.2 From the 10-May-1981 Envelope " by CthulhuWho1 (Will Hart) (flickr), BY 2.0 — https://www.flickr.com/photos/41340252@N08/6797786448
 - 메일·편지/29ac8fa88971.jpg — "Both Priority and Express Mail envelopes are here" by Aranami (flickr), BY 2.0 — https://www.flickr.com/photos/51526368@N03/5115760281
+- 메일·편지/f60f0db84b60.jpg — "057 02b Detail of Robert H. Barlow (while being visited by H. P. Lovecraft) Postcards to E. Hoffmann Price 16-June-1935 " by CthulhuWho1 (Will Hart) (flickr), BY 2.0 — https://www.flickr.com/photos/41340252@N08/6943899327
+- 메일·편지/fac3651acdf3.jpg — "Medium Flat Rate Boxes and Flat Rate Envelopes" by Aranami (flickr), BY 2.0 — https://www.flickr.com/photos/51526368@N03/5116362844
+- 메일·편지/4995856c48fa.jpg — "Important Envelopes 8" by oskay (flickr), BY 2.0 — https://www.flickr.com/photos/17425845@N00/8515543214
+- 메일·편지/9dda66efc5d9.jpg — "Important Envelopes 18" by oskay (flickr), BY 2.0 — https://www.flickr.com/photos/17425845@N00/8515535018
+- 메일·편지/c0ea527ddd8f.jpg — "059 D_01b Page Two Detail from H. P. Lovecraft 20-Oct-1932 Letter to E. Hoffmann Price 3.5 X 5.6 From the 10-May-1981 En" by CthulhuWho1 (Will Hart) (flickr), BY 2.0 — https://www.flickr.com/photos/41340252@N08/6797786702
+- 메일·편지/ead4ee4afabc.jpg — "Important Envelopes 9" by oskay (flickr), BY 2.0 — https://www.flickr.com/photos/17425845@N00/8514430317
+- 메일·편지/4b11fc0b783c.jpg — "Important Envelopes 2" by oskay (flickr), BY 2.0 — https://www.flickr.com/photos/17425845@N00/8514418063
 - 메일·편지/39311bf55481.jpg — "Important Envelopes 15" by oskay (flickr), BY 2.0 — https://www.flickr.com/photos/17425845@N00/8514420577
 - 메일·편지/0e41330e47c1.jpg — "Important Envelopes 14" by oskay (flickr), BY 2.0 — https://www.flickr.com/photos/17425845@N00/8515541118
+- 메일·편지/d3e81d668ff9.jpg — "The kits go marching..." by oskay (flickr), BY 2.0 — https://www.flickr.com/photos/17425845@N00/327296652
+- 메일·편지/d94dfdb31722.jpg — "letter" by drcw (flickr), BY 2.0 — https://www.flickr.com/photos/38151510@N00/1177565073
 - 메일·편지/19e390c3cfb3.jpg — "SILVER BALLS SET" by InExtremiss (flickr), BY 2.0 — https://www.flickr.com/photos/47896503@N06/4387663002
+- 메일·편지/b0e0b2ef943b.jpg — "SWEET GARDEN SET" by InExtremiss (flickr), BY 2.0 — https://www.flickr.com/photos/47896503@N06/4386894185
 - 메일·편지/25fcdd9d1698.jpg — "First sleepaway class trip" by Tim Pierce (flickr), BY 2.0 — https://www.flickr.com/photos/48439369@N00/3941304064
+- 메일·편지/b5168d32a34d.jpg — "Important Envelopes 19" by oskay (flickr), BY 2.0 — https://www.flickr.com/photos/17425845@N00/8514418941
+- 메일·편지/3bc63fbf2030.jpg — "LETTERS FROM FRIENDS--1960S" by roberthuffstutter (flickr), BY 2.0 — https://www.flickr.com/photos/29528454@N04/6738593907
+- 메일·편지/a3cd4ce937dd.jpg — "Important Envelopes 17" by oskay (flickr), BY 2.0 — https://www.flickr.com/photos/17425845@N00/8514434635
+- 메일·편지/7ec62a1ddc48.jpg — "Important Envelopes 11" by oskay (flickr), BY 2.0 — https://www.flickr.com/photos/17425845@N00/8514421739
+- 메일·편지/e81a7d817581.jpg — "Important Envelopes 12" by oskay (flickr), BY 2.0 — https://www.flickr.com/photos/17425845@N00/8515546852
+- 일정·캘린더/dfd5eff8a976.jpg — "August (anime calendar)" by aol_1979 (flickr), BY 2.0 — https://www.flickr.com/photos/16939576@N07/1807172034
 - 일정·캘린더/17039cd6e7af.jpg — "Valentine's Day 2012 Calendar" by danielmoyle (flickr), BY 2.0 — https://www.flickr.com/photos/56844027@N05/6796366063
+- 일정·캘린더/46c9991c45ad.jpg — "2012 Calendar" by danielmoyle (flickr), BY 2.0 — https://www.flickr.com/photos/56844027@N05/6601589893
+- 일정·캘린더/675b65730351.jpg — "Calendar" by SteelCityHobbies (flickr), BY 2.0 — https://www.flickr.com/photos/94767754@N00/1593139486
+- 일정·캘린더/90f41df19c4c.jpg — "calendar" by rhosoi (flickr), BY 2.0 — https://www.flickr.com/photos/94637630@N00/59833631
+- 일정·캘린더/ba50ac88b83f.jpg — "Calendar" by burge5k (flickr), BY 2.0 — https://www.flickr.com/photos/56579997@N00/28856399
+- 일정·캘린더/fe1b132e50aa.jpg — "Calendar Card - February" by Joe Lanman (flickr), BY 2.0 — https://www.flickr.com/photos/33843597@N00/366192378
 - 일정·캘린더/16db9d3a2dd7.jpg — "Calendar Card - January" by Joe Lanman (flickr), BY 2.0 — https://www.flickr.com/photos/33843597@N00/366190064
+- 일정·캘린더/7e3942b1e186.jpg — "Calendar" by Droid Gingerbread (flickr), BY 2.0 — https://www.flickr.com/photos/63259711@N04/5831582009
+- 일정·캘린더/739b52793da7.jpg — "Calendar card - Design 2" by Joe Lanman (flickr), BY 2.0 — https://www.flickr.com/photos/33843597@N00/366972076
+- 일정·캘린더/38780f028d6d.jpg — "Desktop Calendar 04/2008" by +Angst (flickr), BY 2.0 — https://www.flickr.com/photos/72515072@N00/2370203229
 - 일정·캘린더/0965cae56bb7.jpg — "Advent Calendar" by Pedronet (flickr), BY 2.0 — https://www.flickr.com/photos/40271931@N00/331699037
+- 일정·캘린더/2f79fbe4d943.jpg — "Fancy Calendar" by oskay (flickr), BY 2.0 — https://www.flickr.com/photos/17425845@N00/3153515590
+- 일정·캘린더/53bb09b91ef3.jpg — "Calendar" by Andreanna Moya Photography (flickr), BY 2.0 — https://www.flickr.com/photos/13897165@N00/2837855969
 - 일정·캘린더/09af88496d2a.jpg — "February (anime calendar)" by aol_1979 (flickr), BY 2.0 — https://www.flickr.com/photos/16939576@N07/1806322521
+- 일정·캘린더/52f4a00bd51a.jpg — "Insurance Company Calendar" by C. K. Hartman (flickr), BY 2.0 — https://www.flickr.com/photos/15987368@N06/4329248483
+- 일정·캘린더/c57c9a410fe4.jpg — "My Fenway perpetual calendar" by joyosity (flickr), BY 2.0 — https://www.flickr.com/photos/33993074@N00/3272033083
+- 일정·캘린더/ae2afe01f75a.jpg — "Calendar" by tanakawho (flickr), BY 2.0 — https://www.flickr.com/photos/28481088@N00/315671189
+- 일정·캘린더/c273e508ec47.jpg — "Calendar Card" by Joe Lanman (flickr), BY 2.0 — https://www.flickr.com/photos/33843597@N00/366165987
+- 일정·캘린더/5c1a769b0fc0.jpg — "calendar (0201)" by The D34n (flickr), BY 2.0 — https://www.flickr.com/photos/38000408@N05/4329925621
+- 일정·캘린더/44ce7cd45a36.jpg — "Calendar" by SteelCityHobbies (flickr), BY 2.0 — https://www.flickr.com/photos/94767754@N00/1593139830
+- 일정·캘린더/4b9a807840fe.jpg — "Calendar" by peagreengirl (flickr), BY 2.0 — https://www.flickr.com/photos/95652992@N00/293168199
 - 일정·캘린더/164f7130c611.jpg — "Calendar Card" by Joe Lanman (flickr), BY 2.0 — https://www.flickr.com/photos/33843597@N00/366168841
+- 일정·캘린더/54f79eba1def.jpg — "Office calendar" by Dale Gillard (flickr), BY 2.0 — https://www.flickr.com/photos/65032901@N00/261337977
+- 일정·캘린더/3788188472ae.jpg — "Calendar Spread 3" by andymangold (flickr), BY 2.0 — https://www.flickr.com/photos/30116130@N03/2940186961
+- 일정·캘린더/a54ff77605be.jpg — "Calculator, Pen and Calendar" by photosteve101 (flickr), BY 2.0 — https://www.flickr.com/photos/42931449@N07/6812484625
+- 일정·캘린더/8404e375a8dc.jpg — "Events Calendar" by Yandle (flickr), BY 2.0 — https://www.flickr.com/photos/13316988@N00/844341197
+- 일정·캘린더/e0cf23d01990.jpg — "Business Calendar & Schedule" by photosteve101 (flickr), BY 2.0 — https://www.flickr.com/photos/42931449@N07/6812481635
+- 일정·캘린더/b4a1448343bf.jpg — "Improved LEGO Calendar Front" by Bill Ward's Brickpile (flickr), BY 2.0 — https://www.flickr.com/photos/23501684@N00/16294164331
+- 일정·캘린더/a7e800c7f96f.jpg — "March (anime calendar)" by aol_1979 (flickr), BY 2.0 — https://www.flickr.com/photos/16939576@N07/1806322567
+- 일정·캘린더/7478c540e5de.jpg — "Ladies Calendar 1889 perfumed with Hoyt's German Cologne [front]" by Boston Public Library (flickr), BY 2.0 — https://www.flickr.com/photos/24029425@N06/9508285999
+- 일정·캘린더/75b3d293b669.jpg — "Compact Calendar Card - Design 3" by Joe Lanman (flickr), BY 2.0 — https://www.flickr.com/photos/33843597@N00/367425390
+- 일정·캘린더/f77991db6654.jpg — "2014 Calendar" by danielmoyle (flickr), BY 2.0 — https://www.flickr.com/photos/56844027@N05/11178388835
+- 일정·캘린더/a6589ea4f8ab.jpg — "Abandoned cats - calendar" by Stefan Tell (flickr), BY 2.0 — https://www.flickr.com/photos/77578264@N00/354864232
+- 일정·캘린더/61f023999066.jpg — "Google Calendar" by yezi9713 (flickr), BY 2.0 — https://www.flickr.com/photos/48282847@N00/380324807
+- 일정·캘린더/3d009234d837.jpg — "October Calendar" by emdot (flickr), BY 2.0 — https://www.flickr.com/photos/35237093637@N01/50537499
+- 일정·캘린더/61fdb4d1b626.jpg — "calendar cover" by Muffet (flickr), BY 2.0 — https://www.flickr.com/photos/53133240@N00/9932980965
+- 일정·캘린더/3cae990dae11.jpg — "Cheap Calendar 3" by oskay (flickr), BY 2.0 — https://www.flickr.com/photos/17425845@N00/3152681427
+- 일정·캘린더/1978c317dcdd.jpg — "Fancy calendar 2" by oskay (flickr), BY 2.0 — https://www.flickr.com/photos/17425845@N00/3152682041
+- 일정·캘린더/eaac620a222d.jpg — "Mathrubhumi Kerala India Calendar" by Jennifer Kumar (flickr), BY 2.0 — https://www.flickr.com/photos/93924260@N00/3694205702
 - 시계·시간/dd8067703220.jpg — "Clocks for Den" by robstephaustralia (flickr), BY 2.0 — https://www.flickr.com/photos/59773274@N00/3339467182
+- 시계·시간/21de51d881ae.jpg — "Clock" by bigpresh (flickr), BY 2.0 — https://www.flickr.com/photos/62806367@N00/7169630025
+- 시계·시간/76cf22b6c114.jpg — "clock face snip" by sammydavisdog (flickr), BY 2.0 — https://www.flickr.com/photos/25559122@N06/4244796152
+- 시계·시간/22ef9d9d2251.jpg — "Eleven Seven Clock" by Mark Morgan Trinidad B (flickr), BY 2.0 — https://www.flickr.com/photos/46102325@N06/8579287492
+- 시계·시간/08ff97c764b9.jpg — "A Public Clock" by oatsy40 (flickr), BY 2.0 — https://www.flickr.com/photos/68089229@N06/7434862746
+- 시계·시간/5074fd0eb9e7.jpg — "Clock" by Simon Shek (flickr), BY 2.0 — https://www.flickr.com/photos/41202510@N00/63217989
+- 시계·시간/19d1defe4702.jpg — "clock" by klynslis (flickr), BY 2.0 — https://www.flickr.com/photos/87724873@N00/2331635722
+- 시계·시간/839544bb239f.jpg — "Hexadecimal clock" by adactio (flickr), BY 2.0 — https://www.flickr.com/photos/74105777@N00/30957385
+- 시계·시간/83a7d882ac5f.jpg — "Clocks for Den" by robstephaustralia (flickr), BY 2.0 — https://www.flickr.com/photos/59773274@N00/3339456730
+- 시계·시간/7437b7375f42.jpg — "Lefty Clock" by RBerteig (flickr), BY 2.0 — https://www.flickr.com/photos/51035786238@N01/177100826
+- 시계·시간/39c456484a34.jpg — "Meet me under the clock" by garryknight (flickr), BY 2.0 — https://www.flickr.com/photos/8176740@N05/496286120
+- 시계·시간/71a0150a3a8d.jpg — "Squared Circle - old clock" by basykes (flickr), BY 2.0 — https://www.flickr.com/photos/11399912@N00/7148982
+- 시계·시간/656887dde8dc.jpg — "Old Clock" by Davmi Pics (flickr), BY 2.0 — https://www.flickr.com/photos/31954002@N08/14811288593
+- 시계·시간/78cd8de5c390.jpg — "Colgate Clock Jersey City (1 of 2)" by Tony Fischer Photography (flickr), BY 2.0 — https://www.flickr.com/photos/22714323@N06/3157735699
+- 시계·시간/b063b1e413b9.jpg — "Clock" by deux-chi (flickr), BY 2.0 — https://www.flickr.com/photos/11956371@N07/4146284063
+- 시계·시간/b43695df7fe9.jpg — "Clock" by wwarby (flickr), BY 2.0 — https://www.flickr.com/photos/26782864@N00/11271815226
+- 시계·시간/bca94ba50b8a.jpg — "clock/時計" by amo_designare (flickr), BY 2.0 — https://www.flickr.com/photos/58488701@N06/5377003517
+- 시계·시간/5518ec77045a.jpg — "Clock Squircle" by Xurble (flickr), BY 2.0 — https://www.flickr.com/photos/60456299@N00/2580072345
+- 시계·시간/d97f26496e4c.jpg — "Clock" by Dave Stokes (flickr), BY 2.0 — https://www.flickr.com/photos/33909700@N02/3159761620
+- 시계·시간/8f5794ee9f21.jpg — "Seth Thomas Alarm Clock" by alexkerhead (flickr), BY 2.0 — https://www.flickr.com/photos/26354629@N02/4054321515
+- 시계·시간/32dde7f00feb.jpg — "Solar Powered STAR CLOCK of the Sapporo Station 札幌駅 in Sapporo Hokkaido Japan" by Arjan Richter (flickr), BY 2.0 — https://www.flickr.com/photos/42102924@N02/5470158073
+- 시계·시간/ab926533df42.jpg — "Old Clock" by Sasha Bolotnov (flickr), BY 2.0 — https://www.flickr.com/photos/34025016@N06/3326851612
+- 시계·시간/c28ba6139dcb.jpg — "timepiece prime time clock closeup watch" by zoutedrop (flickr), BY 2.0 — https://www.flickr.com/photos/24028533@N03/2317065892
+- 시계·시간/f50dc8f0144a.jpg — "Alarm Clock 1" by Alan Cleaver (flickr), BY 2.0 — https://www.flickr.com/photos/11121568@N06/4293345631
+- 시계·시간/9b6974fb6df7.jpg — "Clocks for Den" by robstephaustralia (flickr), BY 2.0 — https://www.flickr.com/photos/59773274@N00/3339459110
+- 시계·시간/a6218f290a25.jpg — "Clocks for Den" by robstephaustralia (flickr), BY 2.0 — https://www.flickr.com/photos/59773274@N00/3339463980
+- 시계·시간/e7db1383e17a.jpg — "Clocks for Den" by robstephaustralia (flickr), BY 2.0 — https://www.flickr.com/photos/59773274@N00/3338666453
+- 시계·시간/39cf6708fdd0.jpg — "Clocks for Den" by robstephaustralia (flickr), BY 2.0 — https://www.flickr.com/photos/59773274@N00/3338649743
+- 시계·시간/169e8edcbfa0.jpg — "Clocks for Den" by robstephaustralia (flickr), BY 2.0 — https://www.flickr.com/photos/59773274@N00/3339483160
+- 시계·시간/d539fd039654.jpg — "Alarm Clock 3" by Alan Cleaver (flickr), BY 2.0 — https://www.flickr.com/photos/11121568@N06/4293345633
+- 시계·시간/cad638cea2eb.jpg — "Clock Work Man" by Sean MacEntee (flickr), BY 2.0 — https://www.flickr.com/photos/18090920@N07/4360987794
+- 시계·시간/09a22fb934fe.jpg — "clock front" by Eddi 07- Free Stock (flickr), BY 2.0 — https://www.flickr.com/photos/47231550@N07/4677592277
+- 시계·시간/a6dc03df224e.jpg — "Clock" by kojotomoto (flickr), BY 2.0 — https://www.flickr.com/photos/96721196@N00/2598342665
+- 시계·시간/611b5e89bd93.jpg — "A Clock - and a Remembrance of Love" by Tony Fischer Photography (flickr), BY 2.0 — https://www.flickr.com/photos/22714323@N06/2640668741
+- 시계·시간/274d7f919e00.jpg — "'Timeless' vintage Zenith Clock Sign in the Carrer de l'Espaseria, Barcelona Spain" by Arjan Richter (flickr), BY 2.0 — https://www.flickr.com/photos/42102924@N02/4387559077
+- 시계·시간/bbd95067b038.jpg — "The Original Soviet Space Clock" by jurvetson (flickr), BY 2.0 — https://www.flickr.com/photos/44124348109@N01/8328690534
+- 시계·시간/984917a73df7.jpg — "clock" by dlofink (flickr), BY 2.0 — https://www.flickr.com/photos/7259030@N07/415268111
+- 시계·시간/2fc35dd536e0.jpg — "clock" by ~Pawsitive~Candie_N (flickr), BY 2.0 — https://www.flickr.com/photos/66301564@N00/2910383555
+- 시계·시간/ea376b0c261a.jpg — "Clock" by oatsy40 (flickr), BY 2.0 — https://www.flickr.com/photos/68089229@N06/46920425501
+- 시계·시간/05aa6ee6ed8b.jpg — "White Rabbit Clock" by garryknight (flickr), BY 2.0 — https://www.flickr.com/photos/8176740@N05/10534454676
 - 차트·데이터/3a7ac8efd81a.jpg — "Charts Graphs" by Raymond Sam (stocksnap), CC0 1.0 — https://stocksnap.io/photo/charts-graphs-OOOQUFW69J
+- 차트·데이터/d0945a8ff89b.jpg — "Charts Graphs" by Raymond Sam (stocksnap), CC0 1.0 — https://stocksnap.io/photo/charts-graphs-RPUX05EF6J
+- 차트·데이터/bbb2a76cbb51.jpg — "We Have Charts & Graphs" by Shawn Allen (flickr), BY 2.0 — https://www.flickr.com/photos/59743169@N00/2700014348
+- 차트·데이터/3b1ce9135043.jpg — "Audit, Chart, Graph, Hand - Credit to https://myfriendscoffee.com/" by John Beans (flickr), BY 2.0 — https://www.flickr.com/photos/147592390@N06/33913216638
+- 차트·데이터/cc2648182ca9.jpg — "Charts, Graphs, Data - Credit to https://myfriendscoffee.com/" by John Beans (flickr), BY 2.0 — https://www.flickr.com/photos/147592390@N06/47737970642
+- 차트·데이터/57f47d60d83b.jpg — "White and Blue Modern Line Chart Graph - 2" by ben_hoffman2003 (flickr), BY 2.0 — https://www.flickr.com/photos/14324746@N00/53398641171
+- 차트·데이터/0d579f9c9bcd.jpg — "White and Blue Modern Line Chart Graph - 2" by ben_hoffman2003 (wikimedia), BY 2.0 — https://commons.wikimedia.org/w/index.php?curid=142178730
+- 차트·데이터/c1d3c977532d.jpg — "20120129-NodeXL-Twitter-educon network graph" by Marc_Smith (flickr), BY 2.0 — https://www.flickr.com/photos/49503165485@N01/6785112263
+- 차트·데이터/1ca2467eab32.jpg — "20111230-NodeXL-Twitter-pfizer network graph" by Marc_Smith (flickr), BY 2.0 — https://www.flickr.com/photos/49503165485@N01/6793088143
+- 차트·데이터/43f64c0afce7.jpg — "Weight Loss" by DoNotLick (flickr), BY 2.0 — https://www.flickr.com/photos/45972156@N04/5895100442
+- 차트·데이터/7525bdd21bec.jpg — "20120226-NodeXL-Twitter-strataconf network graph large" by Marc_Smith (flickr), BY 2.0 — https://www.flickr.com/photos/49503165485@N01/6934127903
+- 차트·데이터/729e1d651cbc.jpg — "Phone/Internet Charges" by Editor B (flickr), BY 2.0 — https://www.flickr.com/photos/11018968@N00/102135887
+- 차트·데이터/e1a847fea2ab.jpg — "20120212-NodeXL-Twitter-socbiz network graph" by Marc_Smith (flickr), BY 2.0 — https://www.flickr.com/photos/49503165485@N01/6871711979
+- 차트·데이터/7de45b6638ec.jpg — "20120305-NodeXL-Twitter-pawcon network graph" by Marc_Smith (flickr), BY 2.0 — https://www.flickr.com/photos/49503165485@N01/6956981781
+- 차트·데이터/63e9f646244a.jpg — "Twittergrams: Morning Tweet Graph" by blprnt_van (flickr), BY 2.0 — https://www.flickr.com/photos/55772089@N00/3818265053
+- 차트·데이터/ebc26f02017d.jpg — "Keyword Strategy earnings per month per page" by Howard O. Young (flickr), BY 2.0 — https://www.flickr.com/photos/16947083@N06/6797182151
+- 차트·데이터/2ffbc1648252.jpg — "20120227-NodeXL-Twitter-bigdata network graph" by Marc_Smith (flickr), BY 2.0 — https://www.flickr.com/photos/49503165485@N01/6792756018
+- 차트·데이터/766355b9d692.jpg — "20120109-NodeXL-Twitter-waze network graph" by Marc_Smith (flickr), BY 2.0 — https://www.flickr.com/photos/49503165485@N01/6670326297
+- 차트·데이터/3e773c70f313.jpg — "September Jobs Report - Private Sector Jobs" by Speaker Nancy Pelosi (flickr), BY 2.0 — https://www.flickr.com/photos/11461909@N06/6220560872
+- 차트·데이터/9af5e19ddd5c.jpg — "20120131-NodeXL-Twitter- gatesfoundation network graph" by Marc_Smith (flickr), BY 2.0 — https://www.flickr.com/photos/49503165485@N01/6798899801
+- 차트·데이터/cde3a59d16fe.jpg — "20120106-NodeXL-Twitter-gatesfoundation network graph" by Marc_Smith (flickr), BY 2.0 — https://www.flickr.com/photos/49503165485@N01/6670714687
+- 차트·데이터/24a55ef6f773.jpg — "20120302-NodeXL-Twitter-designindaba network graph" by Marc_Smith (flickr), BY 2.0 — https://www.flickr.com/photos/49503165485@N01/6812027108
+- 차트·데이터/b1fa9e40e1a1.jpg — "20120212-NodeXL-Twitter-virgin america network graph" by Marc_Smith (flickr), BY 2.0 — https://www.flickr.com/photos/49503165485@N01/6893992857
+- 차트·데이터/8fa5ef205569.jpg — "20120106-NodeXL-Twitter-edreform network graph" by Marc_Smith (flickr), BY 2.0 — https://www.flickr.com/photos/49503165485@N01/6671203877
+- 차트·데이터/5bc84b0acc81.jpg — "20120226-NodeXL-Twitter-nicar network graph" by Marc_Smith (flickr), BY 2.0 — https://www.flickr.com/photos/49503165485@N01/6933473987
+- 차트·데이터/bd2c41196a56.jpg — "Blog posting flow chart" by MastaBaba (flickr), BY 2.0 — https://www.flickr.com/photos/78303790@N00/3176774028
+- 차트·데이터/847e7b32bebb.jpg — "September Jobs Report - All Jobs" by Speaker Nancy Pelosi (flickr), BY 2.0 — https://www.flickr.com/photos/11461909@N06/6220560854
+- 차트·데이터/ace5c379c44c.jpg — "American Manufacturing Jobs Rebounding" by Speaker Nancy Pelosi (flickr), BY 2.0 — https://www.flickr.com/photos/11461909@N06/4816240247
+- 차트·데이터/fa3561ac8c2c.jpg — "20110503-NodeXL-Twitter-wiredbiz graph" by Marc_Smith (flickr), BY 2.0 — https://www.flickr.com/photos/49503165485@N01/5685714162
+- 차트·데이터/55cd170829a1.jpg — "20120103-NodeXL-Twitter-innovation network graph" by Marc_Smith (flickr), BY 2.0 — https://www.flickr.com/photos/49503165485@N01/6638862955
+- 차트·데이터/b13f2df805b9.jpg — "Analysis of Hound Dog Behavior" by MShades (flickr), BY 2.0 — https://www.flickr.com/photos/23054755@N00/2295462639
+- 차트·데이터/2cf2a03ca1bf.jpg — "Visualization Matrix" by Lauren Manning (flickr), BY 2.0 — https://www.flickr.com/photos/28541331@N00/5674438518
+- 차트·데이터/1797823a73c5.jpg — "20120201-NodeXL-Twitter-knight foundation OR @knightfdn network graph" by Marc_Smith (flickr), BY 2.0 — https://www.flickr.com/photos/49503165485@N01/6802864183
+- 차트·데이터/acc84866a5a2.jpg — "20120314-NodeXL-Twitter-Pinkslime-network large with group labels" by Marc_Smith (flickr), BY 2.0 — https://www.flickr.com/photos/49503165485@N01/6902372298
+- 차트·데이터/b253602ee4a3.jpg — "Brand Story Depth" by Travel 2.0 (flickr), BY 2.0 — https://www.flickr.com/photos/57965084@N02/5408704659
+- 차트·데이터/e0618c62ed69.jpg — "20120116-NodeXL-Twitter- #tweetyourthesis network graph" by Marc_Smith (flickr), BY 2.0 — https://www.flickr.com/photos/49503165485@N01/6716429175
+- 차트·데이터/f325b68c7d2f.jpg — "20120213-NodeXL-Twitter-knightfdn network graph" by Marc_Smith (flickr), BY 2.0 — https://www.flickr.com/photos/49503165485@N01/6878818931
+- 차트·데이터/586a8db56c6e.jpg — "STACKED LINE GRAPH" by Lauren Manning (flickr), BY 2.0 — https://www.flickr.com/photos/28541331@N00/5659021847
+- 차트·데이터/cff8d394e4e7.jpg — "STACKED BAR CHART" by Lauren Manning (flickr), BY 2.0 — https://www.flickr.com/photos/28541331@N00/5659583878
+- 차트·데이터/fe3cd1edea41.jpg — "20120214-NodeXL-Twitter-CSCW-network graph" by Marc_Smith (flickr), BY 2.0 — https://www.flickr.com/photos/49503165485@N01/6879419143
 - 돈·비용/f71b10792843.jpg — "한국 동전 돈 잔돈 Korea penny coin money" by CC0photo (flickr), CC0 1.0 — https://www.flickr.com/photos/137346712@N07/28534274240
 - 돈·비용/e32292ef0a19.jpg — "Coins Money" by Negative Space (stocksnap), CC0 1.0 — https://stocksnap.io/photo/coins-money-K21A2RMCI8
+- 돈·비용/714c1238f192.jpg — "Um Real #real #one #um #coin #money #dinheiro #minhocao #saopaulo #brasil" by markhillary (flickr), BY 2.0 — https://www.flickr.com/photos/56087830@N00/8420698414
+- 돈·비용/8582b61c0995.jpg — "Coins Money" by Karol Dach (stocksnap), CC0 1.0 — https://stocksnap.io/photo/coins-money-VPSD8JT149
+- 돈·비용/6b250357f67d.jpg — "#apps that are #addictive and #abdicating #fun #passthetime #coins #money #videogame #fallingcoingame #fallingcoins #coi" by ikeepemclean (flickr), BY 2.0 — https://www.flickr.com/photos/65445585@N05/8498592486
+- 돈·비용/817720f13f4c.jpg — "India - Coining Money at Goa" by History Maps (flickr), BY 2.0 — https://www.flickr.com/photos/136041510@N05/22311209559
+- 돈·비용/d2b48da3726b.jpg — "Euro coins, money & banking" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/6034996/photo-image-background-public-domain-golden
+- 돈·비용/da873ea1a207.jpg — "Euro coins, money & banking" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/6038197/photo-image-background-public-domain-golden
+- 돈·비용/cab5b45b7b99.jpg — "British pound coins, money &" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/6027099/photo-image-public-domain-golden-business
+- 돈·비용/4b9eeb65fdca.jpg — "Euro coins, money & banking" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/6034870/photo-image-background-public-domain-golden
+- 돈·비용/81c9fe9122a7.jpg — "Euro coins, money & banking" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/6034997/photo-image-background-public-domain-golden
+- 돈·비용/acf8951c8907.jpg — "Polish złoty coin, money &" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/6021226/photo-image-public-domain-golden-business
+- 돈·비용/5e90d0819859.jpg — "Euro coins, money & banking" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/6026404/photo-image-background-public-domain-gold
+- 돈·비용/993efa6d62e4.jpg — "Euro coins, money & banking" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/6021188/photo-image-background-public-domain-golden
+- 돈·비용/1ef259fe720c.jpg — "Euro coins, money & banking" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/6034991/photo-image-background-public-domain-golden
+- 돈·비용/d6046aebdd04.jpg — "Euro coins, money & banking" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/6034805/photo-image-background-public-domain-money
+- 돈·비용/fc642ebd70b0.jpg — "Coins, money & banking" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/6034806/photo-image-public-domain-money-free
+- 돈·비용/9165d850271a.jpg — "Gold coins, money & banking" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/6023773/photo-image-public-domain-golden-money
+- 돈·비용/cb04238f4a9b.jpg — "Coins, money & banking" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/6021326/photo-image-public-domain-money-free
+- 돈·비용/14c88aaa1cb5.jpg — "Gold coins, money & banking" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/6021311/photo-image-public-domain-golden-cute
+- 돈·비용/0fbe08e0cfcf.jpg — "Thai baht coin, money &" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/6039561/photo-image-public-domain-money-free
+- 돈·비용/0a72ddf742b2.jpg — "Thai baht coin, money &" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/6039567/photo-image-public-domain-money-free
+- 돈·비용/46c392963f78.jpg — "Old coins, money & banking" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/6026417/photo-image-background-public-domain-money
+- 돈·비용/fc4c34c6d228.jpg — "Euro coins, money & banking" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/6034642/photo-image-background-public-domain-golden
+- 돈·비용/3d4e5c8b9a52.jpg — "Coins, money & banking" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/6027658/photo-image-public-domain-money-free
+- 돈·비용/05bcf3d24e77.jpg — "Euro coins, money & banking" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/6034646/photo-image-background-public-domain-golden
+- 돈·비용/f1f47a8ca764.jpg — "Old coins, money & banking" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/6039128/photo-image-public-domain-business-money
+- 돈·비용/d4d6d97cd7a0.jpg — "Euro coins, money & banking" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/6025348/photo-image-background-public-domain-golden
+- 돈·비용/ad88d3fb2b02.jpg — "Silver coins, money & banking" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/6021332/photo-image-public-domain-money-free
+- 돈·비용/806ff40d3d8c.jpg — "Euro coins, money & banking" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/6021234/photo-image-background-public-domain-golden
+- 돈·비용/73ebf8327567.jpg — "Gold coins, money & banking" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/6026099/photo-image-public-domain-golden-business
+- 돈·비용/9b04794f0f19.jpg — "Euro coins, money & banking" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/6034993/photo-image-background-public-domain-golden
+- 돈·비용/05e87b472be2.jpg — "money" by alexandernguyen (flickr), BY 2.0 — https://www.flickr.com/photos/10222766@N05/3076119264
+- 돈·비용/e7f9642def2d.jpg — "Piggy Bank" by Images_of_Money (flickr), BY 2.0 — https://www.flickr.com/photos/59937401@N07/5930033784
+- 돈·비용/fb093eb9d311.jpg — "Pound Coins" by Images_of_Money (flickr), BY 2.0 — https://www.flickr.com/photos/59937401@N07/5929558175
+- 돈·비용/761c232b8ab0.jpg — "Coins" by Mary-Lynn (flickr), BY 2.0 — https://www.flickr.com/photos/96312439@N00/427078593
+- 돈·비용/5f114eab7e4e.jpg — "Euro" by wfabry (flickr), BY 2.0 — https://www.flickr.com/photos/22388938@N06/2157854271
+- 돈·비용/a875b94f7b1c.jpg — "Piggy Bank" by Images_of_Money (flickr), BY 2.0 — https://www.flickr.com/photos/59937401@N07/5929478505
+- 돈·비용/7d79e2e494b3.jpg — "Money" by fdecomite (flickr), BY 2.0 — https://www.flickr.com/photos/21649179@N00/514737882
+- 돈·비용/6f4fbeab86b9.jpg — "Smashed Piggy Bank" by Images_of_Money (flickr), BY 2.0 — https://www.flickr.com/photos/59937401@N07/5929488411
 - 쇼핑·상품/b70f67eab4dc.jpg — "Milk bottles" by markhillary (flickr), BY 2.0 — https://www.flickr.com/photos/56087830@N00/829573216
+- 쇼핑·상품/29d7c0a0412e.jpg — "Comic Books Baskets" by Enokson (flickr), BY 2.0 — https://www.flickr.com/photos/47823583@N03/4385119699
+- 쇼핑·상품/1a253ceba352.jpg — "SHOES" by RubyGoes (flickr), BY 2.0 — https://www.flickr.com/photos/61997808@N00/7806892334
+- 쇼핑·상품/bb3eedfa7cc9.jpg — "Panic buying sign" by dankeck (flickr), CC0 1.0 — https://www.flickr.com/photos/140641142@N05/49665331963
+- 쇼핑·상품/7b5a43f3ed56.jpg — "Empty Shelves at Walmart" by Random Retail (flickr), BY 2.0 — https://www.flickr.com/photos/67408512@N03/15224927468
+- 쇼핑·상품/27f0a775bc73.jpg — "Public health sign" by dankeck (flickr), CC0 1.0 — https://www.flickr.com/photos/140641142@N05/49666177282
+- 쇼핑·상품/2d825845a406.jpg — "Kmart - Fairfax, VA" by Robert Stinnett (flickr), BY 2.0 — https://www.flickr.com/photos/93732749@N00/3835562004
+- 쇼핑·상품/f5c2dd98564d.jpg — "Out of SPAM" by dankeck (flickr), CC0 1.0 — https://www.flickr.com/photos/140641142@N05/49665341403
+- 쇼핑·상품/30b823dac3e8.jpg — "Clothing Aisle" by Random Retail (flickr), BY 2.0 — https://www.flickr.com/photos/67408512@N03/15060727177
+- 쇼핑·상품/98707c826b3c.jpg — "New Item on the Floor" by Random Retail (flickr), BY 2.0 — https://www.flickr.com/photos/67408512@N03/14971399594
+- 쇼핑·상품/48325d2db1b3.jpg — "Empty toilet paper shelves" by dankeck (flickr), CC0 1.0 — https://www.flickr.com/photos/140641142@N05/49665873706
+- 쇼핑·상품/61325ee60a1b.jpg — "Empty Shelves" by Random Retail (flickr), BY 2.0 — https://www.flickr.com/photos/67408512@N03/15248748653
+- 쇼핑·상품/84f743ab8d7d.jpg — "Kinder Joy packaging" by Monik Markus from Gainesville, Florida, United States (wikimedia), BY 2.0 — https://commons.wikimedia.org/w/index.php?curid=45653054
+- 쇼핑·상품/2fdcfd034551.jpg — "Empty bottled water shelves" by dankeck (flickr), CC0 1.0 — https://www.flickr.com/photos/140641142@N05/49666158142
+- 쇼핑·상품/be56330d5af5.jpg — "Empty popcorn shelves" by dankeck (flickr), CC0 1.0 — https://www.flickr.com/photos/140641142@N05/49665879396
+- 쇼핑·상품/8233d9d6b7f0.jpg — "Empty spaghetti shelves" by dankeck (flickr), CC0 1.0 — https://www.flickr.com/photos/140641142@N05/49665339558
+- 쇼핑·상품/024bfc8350b9.jpg — "Empty tortilla shelves" by dankeck (flickr), CC0 1.0 — https://www.flickr.com/photos/140641142@N05/49666162742
+- 쇼핑·상품/f2488a0f5eeb.jpg — "Empty canned fruit shelves" by dankeck (flickr), CC0 1.0 — https://www.flickr.com/photos/140641142@N05/49665342823
+- 쇼핑·상품/5d417df47afe.jpg — "Empty pot pie shelves" by dankeck (flickr), CC0 1.0 — https://www.flickr.com/photos/140641142@N05/49666150172
+- 쇼핑·상품/6c93d9d18c33.jpg — "Empty bread shelves" by dankeck (flickr), CC0 1.0 — https://www.flickr.com/photos/140641142@N05/49665889091
+- 쇼핑·상품/e04bf848f34c.jpg — "GOP Shop Products" by DonkeyHotey (flickr), BY 2.0 — https://www.flickr.com/photos/47422005@N04/6842173542
+- 쇼핑·상품/020522a27ffc.jpg — "WOW #love #beauty #cosmetics #shopping #products #blogging #summer #refresh #mint #green #splash #bath #shower #photooft" by Macnetize.com (flickr), BY 2.0 — https://www.flickr.com/photos/23013889@N05/9511672932
+- 쇼핑·상품/70f23306e82f.jpg — "WOW Best I've ever used #love #beauty #cosmetics #shopping #products #blogging #summer #refresh #mint #green #splash #ba" by Macnetize.com (flickr), BY 2.0 — https://www.flickr.com/photos/23013889@N05/9511681632
+- 쇼핑·상품/88c405b3261d.jpg — "2013 Little Shop production" by The Central New York Playhouse (flickr), BY 2.0 — https://www.flickr.com/photos/64749992@N04/22010963498
+- 쇼핑·상품/028ffd82d4bc.jpg — "CBD Shop Products Display" by elsaolofsson (flickr), BY 2.0 — https://www.flickr.com/photos/189516854@N06/52443206660
+- 쇼핑·상품/ff3581d51730.jpg — "Yammy yammy http://spicymalagueta.com/shop/product/brazilian-rustic-meat-dijon-mustard-gherkin-special-edition/" by Rogerio da Silva (flickr), BY 2.0 — https://www.flickr.com/photos/44738651@N04/15453969273
+- 쇼핑·상품/ce544c52d023.jpg — "Ants like Body Shop products" by Kai Hendry (flickr), BY 2.0 — https://www.flickr.com/photos/16105436@N00/6779786463
+- 쇼핑·상품/e3c473549e12.jpg — "Abstract Photo shop product" by Pinkiejoe (flickr), BY 2.0 — https://www.flickr.com/photos/64459666@N07/6120524722
+- 쇼핑·상품/d1f12519bf2b.jpg — "'... And that's how the BLT-CO is formed.' #blt #sandwich #spicymalagueta @spicymalagueta http://spicymalagueta.com/shop" by Rogerio da Silva (flickr), BY 2.0 — https://www.flickr.com/photos/44738651@N04/15395648343
+- 쇼핑·상품/3ed3c5a5d4cb.jpg — "Employee" by Clean Wal-Mart (flickr), BY 2.0 — https://www.flickr.com/photos/33677599@N00/381448196
+- 쇼핑·상품/d8cfca316fa4.jpg — "shopping list" by BruceTurner (flickr), BY 2.0 — https://www.flickr.com/photos/66994844@N00/2098182380
+- 쇼핑·상품/de284b1bee53.jpg — "080402 shopping cart cupholders" by Dan4th (flickr), BY 2.0 — https://www.flickr.com/photos/43264265@N00/2383438071
+- 쇼핑·상품/fa343a31d807.jpg — "Shopping in Esfahan" by indigoprime (flickr), BY 2.0 — https://www.flickr.com/photos/44124412397@N01/2456073923
+- 쇼핑·상품/de0f5e55abb6.jpg — "Walgreens has Outstanding Disney Princess dolls with BEAUTIFUL Sculpting! These are only at Walgreens for 19.99 and the " by JeepersMedia (flickr), BY 2.0 — https://www.flickr.com/photos/39160147@N03/11244987793
+- 쇼핑·상품/eb3b93e94cfd.jpg — "CONFUSED" by whologwhy (flickr), BY 2.0 — https://www.flickr.com/photos/60417477@N00/4257537239
+- 쇼핑·상품/561b365b9861.jpg — "me want beer" by D.C.Atty (flickr), BY 2.0 — https://www.flickr.com/photos/22939124@N08/2598616119
+- 쇼핑·상품/9187a2f50742.jpg — "shopping" by ebruli (flickr), BY 2.0 — https://www.flickr.com/photos/73189667@N00/37727227
+- 쇼핑·상품/b527b8056462.jpg — "BayLUG meeting 1/18/2009" by Bill Ward's Brickpile (flickr), BY 2.0 — https://www.flickr.com/photos/23501684@N00/3214269332
+- 쇼핑·상품/e8bfdddc4ff1.jpg — "Home Sales" by MBC Foods (flickr), BY 2.0 — https://www.flickr.com/photos/87692493@N08/11057902765
+- 쇼핑·상품/6d5ea06512e4.jpg — "Bananas" by Consumerist Dot Com (flickr), BY 2.0 — https://www.flickr.com/photos/21241181@N00/791705090
 - 창고·물류/950f57237263.jpg — "Midjourney: 25 variations of an industrial warehouse" by kevin dooley (flickr), BY 2.0 — https://www.flickr.com/photos/12836528@N00/52293581557
+- 창고·물류/44b0d6cf4fef.jpg — "Midjourney: 25 variations of an industrial warehouse" by kevin dooley (flickr), BY 2.0 — https://www.flickr.com/photos/12836528@N00/52297344565
+- 창고·물류/21a9576af076.jpg — "Sealey Power Products Warehouse" by toolstop (flickr), BY 2.0 — https://www.flickr.com/photos/42408834@N06/4325151224
+- 창고·물류/bfdf2f1b34c1.jpg — "Utility Warehouse Banner" by Wiltsplus (flickr), BY 2.0 — https://www.flickr.com/photos/51201741@N07/7735918510
+- 창고·물류/8cd6729d585d.jpg — "Warehouse" by darkday. (flickr), BY 2.0 — https://www.flickr.com/photos/99649389@N02/11748822364
+- 창고·물류/1724ba5e9b49.jpg — "Old Wool Warehouse, Deal Street, Halifax" by Tim Green aka atoach (flickr), BY 2.0 — https://www.flickr.com/photos/93416311@N00/3727557494
+- 창고·물류/ee7632160c12.jpg — "Jack Sealey Warehouse" by toolstop (flickr), BY 2.0 — https://www.flickr.com/photos/42408834@N06/4325152066
+- 창고·물류/bad04c284762.jpg — "Afghan Special Mission Wing Warehouse" by Special IG for Afghanistan Reconstruction (flickr), BY 2.0 — https://www.flickr.com/photos/86567949@N04/9159176006
+- 창고·물류/3843a289cc10.jpg — "Warehouse #HDR #photog" by mescon (flickr), BY 2.0 — https://www.flickr.com/photos/23666014@N08/4141428555
+- 창고·물류/65b29949eaad.jpg — "ASN Co Building and Warehouse c.1885" by Sydney Heritage (flickr), BY 2.0 — https://www.flickr.com/photos/72079496@N04/6858599817
+- 창고·물류/9243e02cf96f.jpg — "Sealey Warehouse" by toolstop (flickr), BY 2.0 — https://www.flickr.com/photos/42408834@N06/4324416999
+- 창고·물류/50b6ef1f5655.jpg — "Sealey Warehouse" by toolstop (flickr), BY 2.0 — https://www.flickr.com/photos/42408834@N06/4325154436
+- 창고·물류/bb100105f376.jpg — "Midjourney: 25 variations of an industrial warehouse" by kevin dooley (flickr), BY 2.0 — https://www.flickr.com/photos/12836528@N00/52297411261
+- 창고·물류/5e256b0f3c68.jpg — "Diana visits Chandler warehouse district" by kevin dooley (flickr), BY 2.0 — https://www.flickr.com/photos/12836528@N00/2895718725
+- 창고·물류/d7fe7e5c55eb.jpg — "Small traditional warehouses in Finland" by A.Cahlenstein Photography (flickr), BY 2.0 — https://www.flickr.com/photos/65296735@N08/7694454964
+- 창고·물류/b949c7df7195.jpg — "warehouse wall" by siaronj (flickr), BY 2.0 — https://www.flickr.com/photos/59489479@N08/9050014495
+- 창고·물류/2f4733000a48.jpg — "Jamestown Warehouses" by D-Stanley (flickr), BY 2.0 — https://www.flickr.com/photos/79721788@N00/16368921775
+- 창고·물류/2444721fc55c.jpg — "Workers in warehouse, 1915" by Seattle Municipal Archives (flickr), BY 2.0 — https://www.flickr.com/photos/24256351@N04/4167079120
+- 창고·물류/2f245c6fd9e8.jpg — "2012-12 Grand Canyon National Park: Science & RM Warehouse 0371" by Grand Canyon NPS (flickr), BY 2.0 — https://www.flickr.com/photos/50693818@N08/8315884475
+- 창고·물류/164fda8e5419.jpg — "warehouse" by Jenn Durfey (flickr), BY 2.0 — https://www.flickr.com/photos/52498245@N03/5562473524
+- 창고·물류/6d9db955f3a3.jpg — "Milf Warehouse" by darkday. (flickr), BY 2.0 — https://www.flickr.com/photos/99649389@N02/15221760295
+- 창고·물류/bcb0260d33af.jpg — "Utility Warehouse Distributors at the ESS Show 2013" by Wiltsplus (flickr), BY 2.0 — https://www.flickr.com/photos/51201741@N07/9701793263
+- 창고·물류/a2d317eee5c7.jpg — "Utility Warehouse Stand at UWE" by Wiltsplus (flickr), BY 2.0 — https://www.flickr.com/photos/51201741@N07/6296029334
+- 창고·물류/38ef4bb121c3.jpg — "Utility Warehouse Win A Mini Stand" by Wiltsplus (flickr), BY 2.0 — https://www.flickr.com/photos/51201741@N07/5693263074
+- 창고·물류/0a1217d91ca1.jpg — "Utility Warehouse Stand at Bristol Home Show" by Wiltsplus (flickr), BY 2.0 — https://www.flickr.com/photos/51201741@N07/6295476813
+- 창고·물류/5fd0ab592db4.jpg — "Utility Warehouse Distributors" by Wiltsplus (flickr), BY 2.0 — https://www.flickr.com/photos/51201741@N07/7156423441
+- 창고·물류/91cc9ac7f6e3.jpg — "Utility Warehouse Win A Mini Stand" by Wiltsplus (flickr), BY 2.0 — https://www.flickr.com/photos/51201741@N07/6228154714
+- 창고·물류/246eb05ee729.jpg — "Utility Warehouse Mini at Express Day" by Wiltsplus (flickr), BY 2.0 — https://www.flickr.com/photos/51201741@N07/5586090357
+- 창고·물류/4e9a31b202a8.jpg — "Utility Warehouse Minis" by Wiltsplus (flickr), BY 2.0 — https://www.flickr.com/photos/51201741@N07/5586073235
+- 창고·물류/21517d307ba8.jpg — "Wilmington Warehouse Tour 09 025" by FoodBankCENC.org (flickr), BY 2.0 — https://www.flickr.com/photos/36654051@N07/6280794602
+- 창고·물류/65e5af82e271.jpg — "Kakaako Warehouse Meetup" by madmarv00 (flickr), BY 2.0 — https://www.flickr.com/photos/55254782@N00/9182916832
+- 창고·물류/a8f413b96bed.jpg — "Former New York & New Jersey Telephone Building - Brooklyn NewYork - Alberts Warehouse - Old American Department Store (" by Onasill - Bill Badzo - 149 Million Views - Thank Y (flickr), PDM 1.0 — https://www.flickr.com/photos/7156765@N05/51487267578
+- 창고·물류/b9c8dce4fd9c.jpg — "Kakaako Warehouse Meetup" by madmarv00 (flickr), BY 2.0 — https://www.flickr.com/photos/55254782@N00/9158540816
+- 창고·물류/2f18aae897f2.jpg — "Kakaako Warehouse Meetup" by madmarv00 (flickr), BY 2.0 — https://www.flickr.com/photos/55254782@N00/9182917340
+- 창고·물류/097e4dbe9512.jpg — "Kakaako Warehouse Meetup" by madmarv00 (flickr), BY 2.0 — https://www.flickr.com/photos/55254782@N00/9180701447
+- 창고·물류/fabd24c7fe0c.jpg — "New warehouse chaos" by Mesa Tactical Photos (flickr), BY 2.0 — https://www.flickr.com/photos/95605425@N02/8981681708
+- 창고·물류/e79c86d997dd.jpg — "Sofles Warehouse Milf" by darkday. (flickr), BY 2.0 — https://www.flickr.com/photos/99649389@N02/11699836425
+- 창고·물류/8e70efcda1dc.jpg — "Warehouse" by wwarby (flickr), BY 2.0 — https://www.flickr.com/photos/26782864@N00/5907604703
+- 창고·물류/c654352d2af2.jpg — "Milf Warehouse" by darkday. (flickr), BY 2.0 — https://www.flickr.com/photos/99649389@N02/15057735027
+- 창고·물류/857a9ba352f2.jpg — "Luanda Warehouses" by D-Stanley (flickr), BY 2.0 — https://www.flickr.com/photos/79721788@N00/19286745793
 - 공장·제조/28837898a583.jpg — "Factory" by kevin dooley (flickr), BY 2.0 — https://www.flickr.com/photos/12836528@N00/25235522522
 - 공장·제조/ca0f76cd0b4f.jpg — "Google Street View - Pan-American Trek - Sugar factory" by kevin dooley (flickr), BY 2.0 — https://www.flickr.com/photos/12836528@N00/14322627830
+- 공장·제조/1966e19828e9.jpg — "Factory Theatre" by kaykaybarrie (flickr), BY 2.0 — https://www.flickr.com/photos/58121606@N03/8597567077
+- 공장·제조/d5a250ff0a1b.jpg — "Factory" by Robin Iversen (flickr), BY 2.0 — https://www.flickr.com/photos/62252536@N00/361463698
+- 공장·제조/664c315b59e2.jpg — "Milk factory" by RaeAllen (flickr), BY 2.0 — https://www.flickr.com/photos/30628871@N00/8858419473
+- 공장·제조/c1173079ace3.jpg — "Candy factory" by kevin dooley (flickr), BY 2.0 — https://www.flickr.com/photos/12836528@N00/19800255380
+- 공장·제조/8d7c61c373fa.jpg — "Factory" by Statianzo (flickr), BY 2.0 — https://www.flickr.com/photos/33716748@N06/3205094123
+- 공장·제조/27683e622cb2.jpg — "Factory" by dinesh.wijekoon (flickr), BY 2.0 — https://www.flickr.com/photos/52189607@N04/5052338568
+- 공장·제조/8f6daac2ac3b.jpg — "factory" by ONaniena (flickr), BY 2.0 — https://www.flickr.com/photos/39262366@N03/8720911950
+- 공장·제조/92141c9587ca.jpg — "Factory" by fdecomite (flickr), BY 2.0 — https://www.flickr.com/photos/21649179@N00/5393606649
+- 공장·제조/73fe16478719.jpg — "factory" by Dean Hochman (flickr), BY 2.0 — https://www.flickr.com/photos/17997843@N02/14023322727
+- 공장·제조/9cf6ba1b9064.jpg — "Factory Theatre" by kaykaybarrie (flickr), BY 2.0 — https://www.flickr.com/photos/58121606@N03/8598669492
+- 공장·제조/d7a0aef7e190.jpg — "Factory Theatre" by kaykaybarrie (flickr), BY 2.0 — https://www.flickr.com/photos/58121606@N03/8597566033
+- 공장·제조/c057a8ddbcf8.jpg — "Factory Theatre" by kaykaybarrie (flickr), BY 2.0 — https://www.flickr.com/photos/58121606@N03/8597569121
+- 공장·제조/7b3fe06364c1.jpg — "Factory Theatre" by kaykaybarrie (flickr), BY 2.0 — https://www.flickr.com/photos/58121606@N03/8598670244
+- 공장·제조/c85ecfd65518.jpg — "Factory Theatre" by kaykaybarrie (flickr), BY 2.0 — https://www.flickr.com/photos/58121606@N03/8597569585
+- 공장·제조/bde075839373.jpg — "Factory Theatre" by kaykaybarrie (flickr), BY 2.0 — https://www.flickr.com/photos/58121606@N03/8598670014
+- 공장·제조/b28fb1cb1398.jpg — "Factory Theatre" by kaykaybarrie (flickr), BY 2.0 — https://www.flickr.com/photos/58121606@N03/8597569297
+- 공장·제조/40f07cc5d5c5.jpg — "Factory Theatre" by kaykaybarrie (flickr), BY 2.0 — https://www.flickr.com/photos/58121606@N03/8597566395
+- 공장·제조/5890c0dab1f9.jpg — "Factory Theatre" by kaykaybarrie (flickr), BY 2.0 — https://www.flickr.com/photos/58121606@N03/8598667628
+- 공장·제조/ebf9c15fd35e.jpg — "Factory Theatre" by kaykaybarrie (flickr), BY 2.0 — https://www.flickr.com/photos/58121606@N03/8597566695
+- 공장·제조/3e7c75a44211.jpg — "Factory Theatre" by kaykaybarrie (flickr), BY 2.0 — https://www.flickr.com/photos/58121606@N03/8597568275
+- 공장·제조/2b95c3b4575a.jpg — "Factory Theatre" by kaykaybarrie (flickr), BY 2.0 — https://www.flickr.com/photos/58121606@N03/8597567479
+- 공장·제조/04deb56af8d9.jpg — "Factory" by Blude (flickr), BY 2.0 — https://www.flickr.com/photos/46799878@N00/227817269
+- 공장·제조/3e8d4981126b.jpg — "Factory" by TimothyJ (flickr), BY 2.0 — https://www.flickr.com/photos/15572047@N00/2435279
+- 공장·제조/a23da90ad650.jpg — "Worker in bottle factory, 2000" by Seattle Municipal Archives (flickr), BY 2.0 — https://www.flickr.com/photos/24256351@N04/2710933334
+- 공장·제조/b6d8fa495ed1.jpg — "Greenhouse Gases from Factory" by CECAR - Climate and Ecosystems Change Adaptation R (flickr), BY 2.0 — https://www.flickr.com/photos/66770481@N02/6741179149
+- 공장·제조/8c48bce3c0b1.jpg — "Sky Factory" by Taras Kalapun (flickr), BY 2.0 — https://www.flickr.com/photos/53762602@N00/308450382
+- 공장·제조/01e779e6967a.jpg — "The Brolly Works, 78 Allison Street - corner of Well Lane and Allison Street - former factory" by ell brown (flickr), BY 2.0 — https://www.flickr.com/photos/39415781@N06/4012785788
+- 공장·제조/3e708e11f47b.jpg — "factory" by Sean Riley (flickr), BY 2.0 — https://www.flickr.com/photos/38296849@N00/228141116
+- 공장·제조/cd28b0410da1.jpg — "factory" by Dean Hochman (flickr), BY 2.0 — https://www.flickr.com/photos/17997843@N02/16685305845
+- 공장·제조/5095d4fba5a2.jpg — "Seagate Wuxi China Factory Tour" by Robert Scoble (flickr), BY 2.0 — https://www.flickr.com/photos/35034363287@N01/3009516045
+- 공장·제조/ea08743aada0.jpg — "Milk Factory Sunset" by darkday. (flickr), BY 2.0 — https://www.flickr.com/photos/99649389@N02/14224418231
+- 공장·제조/6e3d2084cc63.jpg — "Factory" by kudumomo (flickr), BY 2.0 — https://www.flickr.com/photos/9751325@N02/5028814143
+- 공장·제조/ad45a099ae36.jpg — "Milk Factory Fire" by darkday. (flickr), BY 2.0 — https://www.flickr.com/photos/99649389@N02/14227479984
+- 공장·제조/3df36c4ca0a9.jpg — "The paper factory" by Michael Cavén (flickr), BY 2.0 — https://www.flickr.com/photos/29241649@N02/3131621474
+- 공장·제조/310cb3056cb5.jpg — "Holly Sugar Factory, Santa Ana, circa 1965" by Orange County Archives (flickr), BY 2.0 — https://www.flickr.com/photos/30346812@N07/6831067503
+- 공장·제조/456073b00a86.jpg — "Risk Factory" by kyz (flickr), BY 2.0 — https://www.flickr.com/photos/77047514@N00/2894740018
+- 공장·제조/2c02b2124e7b.jpg — "Foundry House, Old Station Way, Yeovil - site of former Glove Factory" by ell brown (flickr), BY 2.0 — https://www.flickr.com/photos/39415781@N06/7166833984
+- 공장·제조/5397ec79b8c3.jpg — "factory harbor" by edwin van buuringen (flickr), BY 2.0 — https://www.flickr.com/photos/60452595@N02/6303827742
 - 반도체·칩/f43d2c017013.jpg — "FROM PLANET EARTH" by jurvetson (flickr), BY 2.0 — https://www.flickr.com/photos/44124348109@N01/7587516790
 - 반도체·칩/833497355c66.jpg — "wafer - 1" by oskay (flickr), BY 2.0 — https://www.flickr.com/photos/17425845@N00/3983024833
+- 반도체·칩/28d8235a590a.jpg — "wafer - 3" by oskay (flickr), BY 2.0 — https://www.flickr.com/photos/17425845@N00/3983025303
+- 반도체·칩/e49dd8bd568c.jpg — "wafer - 2" by oskay (flickr), BY 2.0 — https://www.flickr.com/photos/17425845@N00/3983025093
+- 반도체·칩/c1cb3dd5da90.jpg — "wafer - 5" by oskay (flickr), BY 2.0 — https://www.flickr.com/photos/17425845@N00/3983788158
+- 반도체·칩/20c09108a3ed.jpg — "wafer - 4" by oskay (flickr), BY 2.0 — https://www.flickr.com/photos/17425845@N00/3983025575
+- 반도체·칩/ee1c34713a98.jpg — "Record Setting Solar Cell" by jurvetson (flickr), BY 2.0 — https://www.flickr.com/photos/44124348109@N01/6149325136
+- 반도체·칩/fe390941e62a.jpg — "Diamond Age" by jurvetson (flickr), BY 2.0 — https://www.flickr.com/photos/44124348109@N01/156830367
+- 반도체·칩/4dcbffeda693.jpg — "Déjà vu" by jurvetson (flickr), BY 2.0 — https://www.flickr.com/photos/44124348109@N01/2907588729
+- 반도체·칩/c0d2ff23f9df.jpg — "Programmer for Motorola MC68705" by yellowcloud (flickr), BY 2.0 — https://www.flickr.com/photos/63794141@N00/4524691089
+- 반도체·칩/3f95d18db90d.jpg — "AMD-K5-PR133_parallel_2015-03-20-22.04.28_-_ZS-DMap_-_Stack-DSC03801-DSC03812_a" by FritzchensFritz (flickr), CC0 1.0 — https://www.flickr.com/photos/130561288@N04/16257507123
+- 반도체·칩/fb87e82258c9.jpg — "256kbit/16kbit EPROM/SRAM Wafer Scale Integration PSD311" by yellowcloud (flickr), BY 2.0 — https://www.flickr.com/photos/63794141@N00/4536470702
+- 반도체·칩/35514ae0bee9.jpg — "img_7814" by Mulad (flickr), BY 2.0 — https://www.flickr.com/photos/28496375@N00/11362549133
+- 반도체·칩/08c96d04a1d2.jpg — "VEECO Wyko HD-3300 Head Measurement Optical Profiler 3D Wafer Metrology System" by Kitmondo.com (flickr), BY 2.0 — https://www.flickr.com/photos/129143611@N03/15982086202
+- 반도체·칩/820b911ecd25.jpg — "Despatch Magnetic Wafer Vacuum Annealing Oven Tool" by Kitmondo.com (flickr), BY 2.0 — https://www.flickr.com/photos/129143611@N03/15797030097
+- 반도체·칩/f3e6f02d6c1e.jpg — "Emitech Quorum Model K675 K675X Large Sample-Capacity Wafer Turbo Sputter Coater Sputtering System" by Kitmondo.com (flickr), BY 2.0 — https://www.flickr.com/photos/129143611@N03/15363128703
+- 반도체·칩/2d7b9781579d.jpg — "Emitech-Quorum Model K675 K675X Large Sample-Capacity Wafer Turbo Sputter Coater Sputtering System2" by Kitmondo.com (flickr), BY 2.0 — https://www.flickr.com/photos/129143611@N03/15982088792
+- 반도체·칩/0d93d21b4ee8.jpg — "freescale" by Mark Bonica (flickr), BY 2.0 — https://www.flickr.com/photos/23119666@N03/6852995039
+- 반도체·칩/d5a5ac38525a.jpg — "CHIP WAR — Book Review & Summary" by jurvetson (flickr), BY 2.0 — https://www.flickr.com/photos/44124348109@N01/53746662823
+- 반도체·칩/de8c777b201b.jpg — "green circuit board II" by BotheredByBees (flickr), BY 2.0 — https://www.flickr.com/photos/87273935@N00/2389301870
+- 반도체·칩/5cd4573bd071.jpg — "green circuit board III" by BotheredByBees (flickr), BY 2.0 — https://www.flickr.com/photos/87273935@N00/2389301872
+- 반도체·칩/ba693a2ef81a.jpg — "Green Ram Card Collection - Credit to http://homedust.com/" by Homedust (flickr), BY 2.0 — https://www.flickr.com/photos/159630537@N08/42156235794
+- 반도체·칩/77044465ab16.jpg — "USS NEW ORLEANS (LPD 18)_131205-N-YR391-018" by U.S. Naval Forces Central Command/U.S. Fifth Fleet (flickr), BY 2.0 — https://www.flickr.com/photos/48776503@N05/11286132213
+- 반도체·칩/e816e13e7f64.jpg — "USS NEW ORLEANS (LPD 18)_131205-N-YR391-007" by U.S. Naval Forces Central Command/U.S. Fifth Fleet (flickr), BY 2.0 — https://www.flickr.com/photos/48776503@N05/11286005635
+- 반도체·칩/ce7f2e2e702f.jpg — "MicroChip WiFi Comm Demo Board" by MarkoMcK (flickr), BY 2.0 — https://www.flickr.com/photos/62027275@N00/8188419307
+- 반도체·칩/6a76c7d0970b.jpg — "MicroChip WiFi Comm Demo Board" by MarkoMcK (flickr), BY 2.0 — https://www.flickr.com/photos/62027275@N00/8189499088
+- 반도체·칩/d41451c38497.jpg — "Personal computer motherboard - Credit to http://homedust.com/" by Homedust (flickr), BY 2.0 — https://www.flickr.com/photos/159630537@N08/28005399237
+- 반도체·칩/dd1929ed7fb7.jpg — "Technology Motherboard" by Lenharth Systems (stocksnap), CC0 1.0 — https://stocksnap.io/photo/technology-motherboard-PUWNNLCU1C
+- 반도체·칩/d2cc6e4fe150.jpg — "Computer Board" by Lenharth Systems (stocksnap), CC0 1.0 — https://stocksnap.io/photo/computer-board-FVH1SDZJGI
+- 반도체·칩/b53e1b1676ae.jpg — "Technology Motherboard" by Lenharth Systems (stocksnap), CC0 1.0 — https://stocksnap.io/photo/technology-motherboard-OHPHM6IETL
+- 반도체·칩/a15da9250ec7.jpg — "Computer Board" by Lenharth Systems (stocksnap), CC0 1.0 — https://stocksnap.io/photo/computer-board-CGZ3XDOZHV
+- 반도체·칩/fc78669231e9.jpg — "Technology Motherboard" by Lenharth Systems (stocksnap), CC0 1.0 — https://stocksnap.io/photo/technology-motherboard-WPVZRVZJTB
+- 반도체·칩/9e915e748654.jpg — "Computer Board" by Lenharth Systems (stocksnap), CC0 1.0 — https://stocksnap.io/photo/computer-board-DWVHX92TAL
+- 반도체·칩/ef8cab8dfca7.jpg — "Computer Board" by Lenharth Systems (stocksnap), CC0 1.0 — https://stocksnap.io/photo/computer-board-5U2FV0UNXF
+- 반도체·칩/bdd0085b28f7.jpg — "Computer Board" by Lenharth Systems (stocksnap), CC0 1.0 — https://stocksnap.io/photo/computer-board-TK6RYMYOFD
+- 반도체·칩/73dfda52a396.jpg — "Computer Board" by Lenharth Systems (stocksnap), CC0 1.0 — https://stocksnap.io/photo/computer-board-BQJLBU4C0A
+- 반도체·칩/c87fae37bb43.jpg — "Computer Board" by Lenharth Systems (stocksnap), CC0 1.0 — https://stocksnap.io/photo/computer-board-VEZBQZBINB
+- 반도체·칩/0ebdc5338f99.jpg — "Technology Motherboard" by Lenharth Systems (stocksnap), CC0 1.0 — https://stocksnap.io/photo/technology-motherboard-S1CE3IDD7Z
+- 반도체·칩/f9e4751ba239.jpg — "Technology Motherboard" by Lenharth Systems (stocksnap), CC0 1.0 — https://stocksnap.io/photo/technology-motherboard-P5KFLBAYR2
 - 네트워크·케이블/dabd8775398e.jpg — "CAT5 networking cables now come in Baskin-Robbins colours" by tawalker (flickr), BY 2.0 — https://www.flickr.com/photos/30139045@N00/3720846794
 - 네트워크·케이블/bce2673a3f4a.jpg — "Sky box attached by network cable" by Kai Hendry (flickr), BY 2.0 — https://www.flickr.com/photos/16105436@N00/7944479362
+- 네트워크·케이블/da5875c54b04.jpg — "Spaghetti circuit: Strewn guts of networking cable" by oskay (flickr), BY 2.0 — https://www.flickr.com/photos/17425845@N00/122970289
+- 네트워크·케이블/d60070481e94.jpg — "Enhanced-Network-Cable-Tester_RJ45-LAN__IMG_3152" by Public Domain Photos (flickr), BY 2.0 — https://www.flickr.com/photos/28958738@N06/8425198097
+- 네트워크·케이블/c59b4dd0cb11.jpg — "Networking cable, ceiling, technology firm, Seattle, Washington, USA" by Wonderlane (flickr), BY 2.0 — https://www.flickr.com/photos/71401718@N00/5055516428
+- 네트워크·케이블/621e6e416fb3.jpg — "White blue orange yellow, networking cable, ceiling, sprinklers, technology firm, Seattle, Washington, USA" by Wonderlane (flickr), BY 2.0 — https://www.flickr.com/photos/71401718@N00/5055521662
+- 네트워크·케이블/e5ce55f5449e.jpg — "G109 removing network cables" by vaxomatic (flickr), BY 2.0 — https://www.flickr.com/photos/21881956@N05/2465362229
+- 네트워크·케이블/eae2e2c0cc37.jpg — "Microsoft Tech Link, laptop, pink network cable, Building 122, Redmond, Washington, USA" by Wonderlane (flickr), BY 2.0 — https://www.flickr.com/photos/71401718@N00/8265238824
+- 네트워크·케이블/4033d34f912e.jpg — "Cat5 Network Cable" by noor.azriena (flickr), BY 2.0 — https://www.flickr.com/photos/124242273@N07/14203357046
+- 네트워크·케이블/c952bd3fc32e.jpg — "Occasionally losing network connection depending how the network cable is inserted" by Kai Hendry (flickr), BY 2.0 — https://www.flickr.com/photos/16105436@N00/16238438597
+- 네트워크·케이블/5807779f50f3.jpg — "Sonos Play:5 (Gen 2) Network Cable" by nan palmero (flickr), BY 2.0 — https://www.flickr.com/photos/97402086@N00/23507449145
+- 네트워크·케이블/46dbb86b25a2.jpg — "network cable in Vila Canoas" by plataforma (flickr), BY 2.0 — https://www.flickr.com/photos/84284964@N00/180128250
+- 네트워크·케이블/6de85c5855fd.jpg — "Console and Network Cables" by mrbill (flickr), BY 2.0 — https://www.flickr.com/photos/41894183508@N01/139850040
+- 네트워크·케이블/ae53819d42f4.jpg — "MVC-287S.yossman.2000-08-02.quakecon2000.network-cable-and-switching-start-coming-together" by QuakeCon (flickr), BY 2.0 — https://www.flickr.com/photos/55146159@N00/9435336878
+- 네트워크·케이블/ccb93ab7fb31.jpg — "UPS Power Management Module, racks with network cabling in NERSC data center (2)" by D Coetzee (flickr), CC0 1.0 — https://www.flickr.com/photos/29507259@N02/6271210007
+- 네트워크·케이블/faacb448d7a5.jpg — "UPS Power Management Module, racks with network cabling in NERSC data center (1)" by D Coetzee (flickr), CC0 1.0 — https://www.flickr.com/photos/29507259@N02/6271734276
+- 네트워크·케이블/2b6664e36d29.jpg — "G109 removing more network cables" by vaxomatic (flickr), BY 2.0 — https://www.flickr.com/photos/21881956@N05/2466187270
+- 네트워크·케이블/973da0f9aaae.jpg — "qc2k2.ym.2002-08-15.081.network-cable-organizer-at-edge-of-NOC" by QuakeCon (flickr), BY 2.0 — https://www.flickr.com/photos/55146159@N00/9435493626
+- 네트워크·케이블/2a904c31788c.jpg — "MVC-247S.yossman.2000-08-02.quakecon2000.bonesbro-hotfat-shogun-and-biggles-organize-network-cabling" by QuakeCon (flickr), BY 2.0 — https://www.flickr.com/photos/55146159@N00/9432563767
+- 네트워크·케이블/682217378771.jpg — "Network Cable" by Gunn Shots ! (flickr), BY 2.0 — https://www.flickr.com/photos/22592971@N04/48319570697
+- 네트워크·케이블/42b1f0046dec.jpg — "a magazine in #iran using tin tin to advertise network cables :)" by jadijadi (flickr), BY 2.0 — https://www.flickr.com/photos/42899700@N05/8022392346
+- 네트워크·케이블/07f3f9e61c8e.jpg — "MVC-293S.yossman.2000-08-02.quakecon2000.bonesbro-and-shogun-help-organize-tons-of-network-cable-from-BYOC" by QuakeCon (flickr), BY 2.0 — https://www.flickr.com/photos/55146159@N00/9435336660
+- 네트워크·케이블/d810d8f78644.jpg — "Mvc-382s.yossman-at-quakecon99.05aug1999.greg-from-linksys-helps-crimp-a-lot-of-network-cable" by QuakeCon (flickr), BY 2.0 — https://www.flickr.com/photos/55146159@N00/9434924492
+- 네트워크·케이블/7f7e39bbd259.jpg — "It's raining network cables" by diaper (flickr), BY 2.0 — https://www.flickr.com/photos/7608165@N06/4932093595
+- 네트워크·케이블/a7ea3899f23a.jpg — "Eye-in-the-Sea Network Cables" by alexismadrigal (flickr), BY 2.0 — https://www.flickr.com/photos/98485129@N00/3215761445
+- 네트워크·케이블/df6c61bebf66.jpg — "There are over 30 unused network cables in dinkytown" by Collin Anderson (flickr), BY 2.0 — https://www.flickr.com/photos/7852439@N07/2201858438
+- 네트워크·케이블/d57d48ce4453.jpg — "Network Cable" by Lenharth Systems (stocksnap), CC0 1.0 — https://stocksnap.io/photo/network-cable-QVKM5X26VN
+- 네트워크·케이블/3e0ef8efa7dc.jpg — "Network Cable" by Lenharth Systems (stocksnap), CC0 1.0 — https://stocksnap.io/photo/network-cable-KNXOKCUSCK
+- 네트워크·케이블/4f2a7270e8c1.jpg — "Switch and network cables" by punQtum (flickr), BY 2.0 — https://www.flickr.com/photos/185369147@N07/49192627637
+- 네트워크·케이블/9f5d5131c73d.jpg — "Network Cable" by Lenharth Systems (stocksnap), CC0 1.0 — https://stocksnap.io/photo/network-cable-PAR7MUQZQP
+- 네트워크·케이블/c0eb53db03fd.jpg — "Free networking cables image" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/5919227/image-background-public-domain-technology
+- 네트워크·케이블/72278db41f6d.jpg — "Free networking cables image" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/5919225/image-background-public-domain-technology
+- 네트워크·케이블/5488cb6f87a3.jpg — "Free networking cables image" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/5927875/photo-image-background-public-domain-technology
+- 네트워크·케이블/81f442666519.jpg — "Free networking cables image" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/5918994/image-background-public-domain-technology
+- 네트워크·케이블/a31bd893164b.jpg — "Free networking cable image" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/5904552/photo-image-public-domain-technology-free
+- 네트워크·케이블/8eea5610f242.jpg — "Free networking cables image" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/5927868/photo-image-background-public-domain-technology
+- 네트워크·케이블/9b379c1574a9.jpg — "Free networking cables image" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/5927889/photo-image-background-public-domain-technology
+- 네트워크·케이블/5378b1cb6189.jpg — "Free networking cables image" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/5924638/photo-image-public-domain-black-technology
+- 네트워크·케이블/2cf832d0cf13.jpg — "Free networking cable image" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/5907007/photo-image-public-domain-blue-technology
+- 네트워크·케이블/b054af8dc7b1.jpg — "Free networking cables image" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/5927852/photo-image-background-public-domain-technology
 - 스마트폰·앱/c1f75801ed1a.jpg — "In Italia 20 milioni di smartphone, grazie alle cabine telefoniche" by paz.ca (flickr), BY 2.0 — https://www.flickr.com/photos/36133580@N03/6258571285
+- 스마트폰·앱/38f615bfbde3.jpg — "Smartphone Screen Resolutions (Display Sizes)" by qubodup (flickr), BY 2.0 — https://www.flickr.com/photos/21051491@N02/5686999794
+- 스마트폰·앱/83d3d0fa3392.jpg — "Soda Hall abacus with laptop and smartphone - closeup" by D Coetzee (flickr), CC0 1.0 — https://www.flickr.com/photos/29507259@N02/6773901135
+- 스마트폰·앱/7ede326622da.jpg — "Soda Hall abacus with laptop and smartphone" by D Coetzee (flickr), CC0 1.0 — https://www.flickr.com/photos/29507259@N02/6773901305
+- 스마트폰·앱/f67813d61982.jpg — "smartphone show08" by jontintinjordan (flickr), BY 2.0 — https://www.flickr.com/photos/25414047@N00/2965871634
+- 스마트폰·앱/b62b8baf2eab.jpg — "smartphone show08" by jontintinjordan (flickr), BY 2.0 — https://www.flickr.com/photos/25414047@N00/2965871882
+- 스마트폰·앱/55a2c9d828e8.jpg — "smartphone show08" by jontintinjordan (flickr), BY 2.0 — https://www.flickr.com/photos/25414047@N00/2965871538
+- 스마트폰·앱/6fb4ea94c38e.jpg — "Smartphone Photos From Orbit" by NASA Goddard Photo and Video (flickr), BY 2.0 — https://www.flickr.com/photos/24662369@N07/8705681122
+- 스마트폰·앱/f68a58771993.jpg — "Sony Xperia Z3 smartphone" by pestoverde (flickr), BY 2.0 — https://www.flickr.com/photos/30364433@N05/15247136522
+- 스마트폰·앱/22f89a9fa383.jpg — "smartphone show08" by jontintinjordan (flickr), BY 2.0 — https://www.flickr.com/photos/25414047@N00/2965026619
+- 스마트폰·앱/5f775ea1ce1e.jpg — "smartphone 354" by phippsannarose (flickr), PDM 1.0 — https://www.flickr.com/photos/125779345@N05/18998496565
+- 스마트폰·앱/d63664040581.jpg — "Smartphone Configuration for Social Media Marketing in Frederick MD" by Frederick Md Publicity (flickr), BY 2.0 — https://www.flickr.com/photos/31036313@N04/6584014189
+- 스마트폰·앱/4f0c460501ac.jpg — "Gæt en smartphone - Del 2" by @boetter (flickr), BY 2.0 — https://www.flickr.com/photos/47854931@N00/419257766
+- 스마트폰·앱/4929ba6e7d42.jpg — "My Dad's smartphone collection" by renaissancechambara (flickr), BY 2.0 — https://www.flickr.com/photos/39435232@N00/4941072109
+- 스마트폰·앱/653d95d7c143.jpg — "My Dad's smartphone collection" by renaissancechambara (flickr), BY 2.0 — https://www.flickr.com/photos/39435232@N00/4941658584
+- 스마트폰·앱/df273598fa91.jpg — "Smartphone Evolution" by Phil Roeder (flickr), BY 2.0 — https://www.flickr.com/photos/88876166@N00/5601654995
+- 스마트폰·앱/8f89861964aa.jpg — "Gæt en smartphone - Del 1" by @boetter (flickr), BY 2.0 — https://www.flickr.com/photos/47854931@N00/419258111
+- 스마트폰·앱/116a166f330e.jpg — "Sony Xperia Z3 Compact smartphone" by pestoverde (flickr), BY 2.0 — https://www.flickr.com/photos/30364433@N05/15247501745
+- 스마트폰·앱/d60756ac484d.jpg — "Smartphone" by UnitedSoybeanBoard (flickr), BY 2.0 — https://www.flickr.com/photos/95352257@N06/9622286165
+- 스마트폰·앱/3c07c3a6efbd.jpg — "smartphone show08" by jontintinjordan (flickr), BY 2.0 — https://www.flickr.com/photos/25414047@N00/2965027643
+- 스마트폰·앱/4de0f400b211.jpg — "Smartphone bar." by MIKI Yoshihito. (#mikiyoshihito) (flickr), BY 2.0 — https://www.flickr.com/photos/7940758@N07/5480721194
+- 스마트폰·앱/f48686836fb1.jpg — "Huawei P8 smartphone" by pestoverde (flickr), BY 2.0 — https://www.flickr.com/photos/30364433@N05/16975241008
+- 스마트폰·앱/d18853361737.jpg — "Patrimoine culturel sur smartphone (Nice)" by dalbera (flickr), BY 2.0 — https://www.flickr.com/photos/72746018@N00/5947159258
+- 스마트폰·앱/9431f347d2f4.jpg — "Huawei P8 smartphone" by pestoverde (flickr), BY 2.0 — https://www.flickr.com/photos/30364433@N05/16975244078
+- 스마트폰·앱/f40a429ea352.jpg — "smartphone teen" by pabak sarkar (flickr), BY 2.0 — https://www.flickr.com/photos/122393034@N04/13677439224
+- 스마트폰·앱/2a4c12c3e7cb.jpg — "Huawei P8 smartphone" by pestoverde (flickr), BY 2.0 — https://www.flickr.com/photos/30364433@N05/16975509930
+- 스마트폰·앱/18f10bed173c.jpg — "Park Visitor Uses Smartphone to Take a Picture of Bighorn Sheep" by Joshua Tree National Park (flickr), PDM 1.0 — https://www.flickr.com/photos/115357548@N08/15893607020
+- 스마트폰·앱/74bd4e0a6e93.jpg — "Smartphone bar." by MIKI Yoshihito. (#mikiyoshihito) (flickr), BY 2.0 — https://www.flickr.com/photos/7940758@N07/5480120811
+- 스마트폰·앱/33e36db324d6.jpg — "Smartphone" by Prophetic_Blogger (flickr), BY 2.0 — https://www.flickr.com/photos/77705023@N04/7935648668
+- 스마트폰·앱/5d01b2992515.jpg — "Walking school bus smartphone app" by University of Salford (flickr), BY 2.0 — https://www.flickr.com/photos/32104790@N02/9068344978
+- 스마트폰·앱/c0f6b10c7e75.jpg — "Smartphone | St. Paul Hill - Malacca" by Johnragai-Moment Catcher (flickr), BY 2.0 — https://www.flickr.com/photos/40642065@N06/15823751904
+- 스마트폰·앱/fe15a9a6cdcb.jpg — "Smartphone Wet Print" by _-0-_ (flickr), BY 2.0 — https://www.flickr.com/photos/85759247@N04/12954435624
+- 스마트폰·앱/1255a543116a.jpg — "smartphones screen sizes & resolutions" by jorge.correa (flickr), BY 2.0 — https://www.flickr.com/photos/24325001@N00/4359779134
+- 스마트폰·앱/e9ac8f268cce.jpg — "Sony Xperia Z3 smartphone" by pestoverde (flickr), BY 2.0 — https://www.flickr.com/photos/30364433@N05/15060961128
+- 스마트폰·앱/4764d3e4cb41.jpg — "Sony Xperia Z3 smartphone" by pestoverde (flickr), BY 2.0 — https://www.flickr.com/photos/30364433@N05/15060946397
+- 스마트폰·앱/b186959986db.jpg — "LG TO PRE-LOAD ANGRY BIRDS RIO ON OPTIMUS SERIES SMARTPHONES" by LGEPR (flickr), BY 2.0 — https://www.flickr.com/photos/32985045@N08/5711804442
+- 스마트폰·앱/35eb455e19cb.jpg — "150309-charging-cellphone-smartphone-blue.jpg" by r.nial.bradshaw (flickr), BY 2.0 — https://www.flickr.com/photos/33227787@N05/16151250493
+- 스마트폰·앱/4a3050e04915.jpg — "Sony Xperia Z1 Compact (Smartphone)" by chrisf608 (flickr), BY 2.0 — https://www.flickr.com/photos/114264438@N03/12082867256
+- 스마트폰·앱/7df764acf094.jpg — "Smartphone with Boots" by UnitedSoybeanBoard (flickr), BY 2.0 — https://www.flickr.com/photos/95352257@N06/9622244215
+- 스마트폰·앱/cfb7838a764e.jpg — "Jolla smartphone" by pestoverde (flickr), BY 2.0 — https://www.flickr.com/photos/30364433@N05/12946455764
 - 카메라·영상/2489d6f0eaea.jpg — "Canon video camera" by AndyRobertsPhotos (flickr), BY 2.0 — https://www.flickr.com/photos/21372046@N00/2234944539
+- 카메라·영상/25b92acadcd6.jpg — "RocketMavericks Video Camera" by jurvetson (flickr), BY 2.0 — https://www.flickr.com/photos/44124348109@N01/2701941243
+- 카메라·영상/ea5502c3d845.jpg — "Canon RC-260 Still Video Camera Teardown" by eevblog (flickr), CC0 1.0 — https://www.flickr.com/photos/58072483@N02/30505293811
+- 카메라·영상/f0d85fa9280a.jpg — "Professional video camera - 37th G8 summit in Deauville 001.jpg" by Guillaume Paumier (flickr), BY 2.0 — https://www.flickr.com/photos/17267678@N00/5847566675
+- 카메라·영상/882d766c7d94.jpg — "RCA Home Video Camera 1982" by Nesster (flickr), BY 2.0 — https://www.flickr.com/photos/80682954@N00/3691764080
+- 카메라·영상/78a71e792fa2.jpg — "Photographer, videographer, Linda Lane taking a break with the video camera, praying using a white mala, at ruins of the" by Wonderlane (flickr), CC0 1.0 — https://www.flickr.com/photos/71401718@N00/3948827046
+- 카메라·영상/044504723435.jpg — "Video camera monitoring" by SmartSignBrooklyn (flickr), BY 2.0 — https://www.flickr.com/photos/102473613@N07/10276854756
+- 카메라·영상/a4ab0b37b5e2.jpg — "Sony Video Camera" by garryknight (flickr), BY 2.0 — https://www.flickr.com/photos/8176740@N05/6667784953
+- 카메라·영상/a2e99b517c36.jpg — "Cartoon video cameras, The Simpsons, American TV, interior decor, art from the 1920's of a circus - female acrobat jumpi" by Wonderlane (flickr), BY 2.0 — https://www.flickr.com/photos/71401718@N00/5367420981
+- 카메라·영상/6ed91295e515.jpg — "Extra surveillance video camera installed at planned site for OccupyMN protest starting October 7" by Fibonacci Blue (flickr), BY 2.0 — https://www.flickr.com/photos/44550450@N04/6211610977
+- 카메라·영상/31c999835b21.jpg — "VIA WiFi video camera" by viagallery.com (flickr), BY 2.0 — https://www.flickr.com/photos/15932083@N05/4116367173
+- 카메라·영상/7a6bf859f088.jpg — "Latest Barbie Doll Has Built In Video Camera" by thedailyenglishshow (flickr), BY 2.0 — https://www.flickr.com/photos/61904084@N00/13421246835
+- 카메라·영상/009244419747.jpg — "AR video camera" by epredator (flickr), BY 2.0 — https://www.flickr.com/photos/53726379@N00/5094054706
+- 카메라·영상/495dbc47b199.jpg — "The reception line for a Long Life Blessing, traditional silk decorations, Tibetan people, (on the far left wearing a br" by Wonderlane (flickr), BY 2.0 — https://www.flickr.com/photos/71401718@N00/8242557597
+- 카메라·영상/7c7af4700343.jpg — "Freelance videographer, on the Tharlam Monastery stage, long life empowerment, monk in background, keys on belt, video c" by Wonderlane (flickr), BY 2.0 — https://www.flickr.com/photos/71401718@N00/6474795081
+- 카메라·영상/cec2fb7aec3d.jpg — "View from the Video Camera" by Óglaigh na hÉireann (flickr), BY 2.0 — https://www.flickr.com/photos/42787928@N06/13219569093
+- 카메라·영상/3a6b5dff8c32.jpg — "Tibetan kids in line for blessings, long life initiation, foreground video camera man, Tharlam Monastery stage, Boudha, " by Wonderlane (flickr), BY 2.0 — https://www.flickr.com/photos/71401718@N00/4314946583
+- 카메라·영상/0b52dc6b9b09.jpg — "We are tracked by video camera!" by MIKI Yoshihito. (#mikiyoshihito) (flickr), BY 2.0 — https://www.flickr.com/photos/7940758@N07/7921585316
+- 카메라·영상/0bc754cabdcf.jpg — "Director of the Social Change Film Festival and video camera" by Innov8social (flickr), BY 2.0 — https://www.flickr.com/photos/44313045@N08/6339135517
+- 카메라·영상/a8ff117e08ec.jpg — "Cameramen and professional video cameras - 37th G8 summit in Deauville 021.jpg" by Guillaume Paumier (flickr), BY 2.0 — https://www.flickr.com/photos/17267678@N00/5847563575
+- 카메라·영상/297a49179bb9.jpg — "RCA CC010 Home Video Camera 1981" by Nesster (flickr), BY 2.0 — https://www.flickr.com/photos/80682954@N00/9479191394
+- 카메라·영상/12ef2376d8a4.jpg — "Video camera sensor" by ComputerHotline (flickr), BY 2.0 — https://www.flickr.com/photos/36519414@N00/5790447934
+- 카메라·영상/277f75fd65dd.jpg — "Video Camera, Sakya Lam Dre, Boudha, Kathmandu, Nepal - at Tharlam Monastery, 2007" by Wonderlane (flickr), BY 2.0 — https://www.flickr.com/photos/71401718@N00/3088400376
+- 카메라·영상/6a553f28cf55.jpg — "so we took this girl out into the middle of the woods with seven dudes and a video camera..." by permanently scatterbrained (flickr), BY 2.0 — https://www.flickr.com/photos/88774309@N00/2988121630
+- 카메라·영상/5cf1b21fb328.jpg — "Death of a video camera" by Elsie esq. (flickr), BY 2.0 — https://www.flickr.com/photos/61132483@N00/13325016
+- 카메라·영상/9e35d8083508.jpg — "Activities monitored by video cameras" by SmartSignBrooklyn (flickr), BY 2.0 — https://www.flickr.com/photos/102473613@N07/10276464703
+- 카메라·영상/06ebf62ba712.jpg — "Close-up of a professional video camera with light on a tripod" by Ivan Radic (flickr), BY 2.0 — https://www.flickr.com/photos/26344495@N05/47942995688
+- 카메라·영상/5c5799cf1bcf.jpg — "Extra surveillance video camera installed at planned site for OccupyMN protest starting October 7" by Fibonacci Blue (flickr), BY 2.0 — https://www.flickr.com/photos/44550450@N04/6211603147
+- 카메라·영상/c960cb585943.jpg — "Latest Barbie Doll Has Built In Video Camera" by thedailyenglishshow (flickr), BY 2.0 — https://www.flickr.com/photos/61904084@N00/13421611334
+- 카메라·영상/d654f116fd08.jpg — "Video Camera" by Xurble (flickr), BY 2.0 — https://www.flickr.com/photos/60456299@N00/2428264015
+- 카메라·영상/8a3e10154f2d.jpg — "Video camera diaphragm" by ComputerHotline (flickr), BY 2.0 — https://www.flickr.com/photos/36519414@N00/5790450216
+- 카메라·영상/7422da3f83ac.jpg — "Latest Barbie Doll Has Built In Video Camera" by thedailyenglishshow (flickr), BY 2.0 — https://www.flickr.com/photos/61904084@N00/13421612054
+- 카메라·영상/9fea16406989.jpg — "XIAOMI YI MINI TRIPOD TREPPIEDI ATTACCO PINZA IPHONE SMARTPHONE SUPPORTO ACTION CAM VIDEO CAMERA DIGITALE DVR CAMERA CAR" by stokkolotto (flickr), PDM 1.0 — https://www.flickr.com/photos/149705107@N08/33920200022
+- 카메라·영상/458cf5c08dff.jpg — "Camera Man With C300 Video Camera 10" by BoldContent (flickr), BY 2.0 — https://www.flickr.com/photos/131794563@N05/17612351634
+- 카메라·영상/46728ffa7d50.jpg — "broke @rideyeofficial video camera mount #ICanBreakAnyBicyclingEquipmentWByTakingItOffMyBicycleAndPuttingItBackOnAndOrEx" by roland (flickr), CC0 1.0 — https://www.flickr.com/photos/35034347371@N01/16394280993
+- 카메라·영상/d9948bb168a2.jpg — "Camera Man With C300 Video Camera 13" by BoldContent (flickr), BY 2.0 — https://www.flickr.com/photos/131794563@N05/18234940035
+- 카메라·영상/227fd2c51b6b.jpg — "Camera Man With C300 Video Camera 3" by BoldContent (flickr), BY 2.0 — https://www.flickr.com/photos/131794563@N05/18047292898
+- 카메라·영상/4d95f9877693.jpg — "Camera Man With C300 Video Camera 11" by BoldContent (flickr), BY 2.0 — https://www.flickr.com/photos/131794563@N05/17614358983
+- 카메라·영상/3e3bcda07576.jpg — "Camera Man With C300 Video Camera 5" by BoldContent (flickr), BY 2.0 — https://www.flickr.com/photos/131794563@N05/18208615176
+- 카메라·영상/4bdd43b69162.jpg — "Camera Man With C300 Video Camera 4" by BoldContent (flickr), BY 2.0 — https://www.flickr.com/photos/131794563@N05/18231389482
 - 책·학습/07f302f76171.jpg — "Call Numbers on Books (Library of Congress Classification)" by CCAC North Library (flickr), BY 2.0 — https://www.flickr.com/photos/29817792@N08/4775120660
+- 책·학습/6e29f5962d77.jpg — "Call Numbers on Books (Library of Congress Classification)" by CCAC North Library (flickr), BY 2.0 — https://www.flickr.com/photos/29817792@N08/4774483371
+- 책·학습/2bb4754b0aed.jpg — "The Thomas Fisher Rare Books Library" by PinkMoose (flickr), BY 2.0 — https://www.flickr.com/photos/82072056@N00/2661184926
+- 책·학습/4f1846219951.jpg — "Books Library" by Patrik Goethe (stocksnap), CC0 1.0 — https://stocksnap.io/photo/books-library-EB9B6BC1F6
+- 책·학습/2a5b8a74cf4d.jpg — "UF Smathers Books Library 14" by cdsessums (flickr), BY 2.0 — https://www.flickr.com/photos/53313745@N00/4485215455
+- 책·학습/815752f959a8.jpg — "Books Library" by Suzy Hazelwood (stocksnap), CC0 1.0 — https://stocksnap.io/photo/books-library-GTWPBBTRRN
+- 책·학습/0b9397055594.jpg — "Books Library Reading Girl Public Education" by Motilal Books (flickr), PDM 1.0 — https://www.flickr.com/photos/145498752@N06/34894102170
+- 책·학습/fcbd6bce4751.jpg — "Books Library" by Thomas Kelley (stocksnap), CC0 1.0 — https://stocksnap.io/photo/books-library-3CNOEZPLFX
+- 책·학습/faf06efb7390.jpg — "Thomas Fisher Rare Book Library" by bksutherland (flickr), BY 2.0 — https://www.flickr.com/photos/63417300@N02/5769701313
+- 책·학습/97ade6c7dc8b.jpg — "Left Bank Books library" by Rochelle Hartman (flickr), BY 2.0 — https://www.flickr.com/photos/34756977@N00/368627742
+- 책·학습/47942848dfda.jpg — "01-16-14 The American Innovation Center’s Books library" by AIT Public Diplomacy (flickr), PDM 1.0 — https://www.flickr.com/photos/110514648@N08/13099413524
+- 책·학습/0b9254c4c80e.jpg — "Books Library" by Janko Ferlic (stocksnap), CC0 1.0 — https://stocksnap.io/photo/books-library-6XANS2384I
+- 책·학습/34d26b792b9b.jpg — "Books Library in my iPhone 4" by junyaogura (flickr), BY 2.0 — https://www.flickr.com/photos/73344268@N00/4782174550
+- 책·학습/16e92cec5b7d.jpg — "Library Boy #reading #books #library #kid #coach #sitting #weekend" by brendan-c (flickr), BY 2.0 — https://www.flickr.com/photos/56145589@N00/9985972026
+- 책·학습/7eb753175673.jpg — "Opening Soon: The rare book library at the R.W. Norton Art Gallery, Shreveport" by Shreveport-Bossier: Louisiana's Other Side (flickr), BY 2.0 — https://www.flickr.com/photos/57902140@N08/5693147903
+- 책·학습/37aa444e2f14.jpg — "Beinecke Rare Book library, Yale, New Haven" by Jeremy Weate (flickr), BY 2.0 — https://www.flickr.com/photos/73542590@N00/8083773882
+- 책·학습/a7b6c9f9b7ee.jpg — "Guthenberg bible, 1455. The first book made using movable type, Beinecke Rare Book library, Yale, New Haven" by Jeremy Weate (flickr), BY 2.0 — https://www.flickr.com/photos/73542590@N00/8083777923
+- 책·학습/248fc84dfe28.jpg — "Books library students - Credit to https://homegets.com/" by homegets.com (flickr), BY 2.0 — https://www.flickr.com/photos/141436406@N04/43379665745
+- 책·학습/d79372a3e276.jpg — "Book, Library of Congress" by Citizen 4474 (flickr), BY 2.0 — https://www.flickr.com/photos/8590349@N05/20445800325
+- 책·학습/0cdd51b41e77.jpg — "Libraries are glorious places for imagination and so are jungles and forests. I've decided that you can have both at onc" by censemaker (flickr), BY 2.0 — https://www.flickr.com/photos/10316646@N07/34416641902
+- 책·학습/bf4e416b2c7d.jpg — "Books Library" by Clarisse Meyer (stocksnap), CC0 1.0 — https://stocksnap.io/photo/books-library-LNLBUY72XV
+- 책·학습/9d095cd62348.jpg — "Time to retire most of the tech book library... these things were getting old anyhow." by tlianza (flickr), BY 2.0 — https://www.flickr.com/photos/20133719@N00/7488296210
+- 책·학습/2f07e6699d53.jpg — "Books Library" by Drew Coffman (stocksnap), CC0 1.0 — https://stocksnap.io/photo/books-library-2M0E48ODOH
+- 책·학습/7892fa765c3a.jpg — "Books Library" by Roman Kraft (stocksnap), CC0 1.0 — https://stocksnap.io/photo/books-library-SR44Z81LP8
+- 책·학습/c51086b0e334.jpg — "Christmas Tree of Books - Library - Historic Center - Saltillo - Coahuila - Mexico" by Adam Jones, Ph.D. - Global Photo Archive (flickr), BY 2.0 — https://www.flickr.com/photos/41000732@N04/44450313530
+- 책·학습/e73346f069db.jpg — "Left Bank Books library" by Rochelle Hartman (flickr), BY 2.0 — https://www.flickr.com/photos/34756977@N00/368627739
+- 책·학습/af9fe247d076.jpg — "Books Library" by FOX (stocksnap), CC0 1.0 — https://stocksnap.io/photo/books-library-DOFC9OD5KE
+- 책·학습/7e1cdc8bb6a0.jpg — "Rare Books Library at UT Medical" by daveiam (flickr), BY 2.0 — https://www.flickr.com/photos/13481788@N02/3463550652
+- 책·학습/4d975fde01d9.jpg — "Comic Book Library" by comingstobrazil (flickr), BY 2.0 — https://www.flickr.com/photos/32711972@N00/4589106082
+- 책·학습/ebd78722e730.jpg — "Comic Book Library" by comingstobrazil (flickr), BY 2.0 — https://www.flickr.com/photos/32711972@N00/4588494225
+- 책·학습/b5589c5d17f1.jpg — "LAGG-free-book-library" by LAGreenGrounds (flickr), BY 2.0 — https://www.flickr.com/photos/62590725@N05/51860730841
+- 책·학습/de2ca7afc7eb.jpg — "Books library" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/3290466/free-photo-image-books-shelf-library-bookcase
+- 책·학습/e9989885e680.jpg — "Antique books library, our own" by Tong (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/4062295/photo-image-aesthetic-botanical-les-roses
+- 책·학습/c40f6f211191.jpg — "Books library" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/6040935/books-library-free-public-domain-cc0-photo
+- 책·학습/f1468f67648c.jpg — "Free book library at a park" by ChrisEdwardsCE (wordpress), CC0 1.0 — https://wordpress.org/photos/photo/31962f184d/
+- 책·학습/5b8295a7aef7.jpg — "Books library" by unknown (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/6040636/books-library-free-public-domain-cc0-photo
+- 책·학습/2fcf00706406.jpg — "Old books library, our own" by Tong (rawpixel), CC0 1.0 — https://www.rawpixel.com/image/4062296/photo-image-aesthetic-botanical-les-roses
+- 책·학습/8eae5634c761.jpg — "Books - Library, Dolls' House, 'Pendle Hall', 1940s" by Maker: Felicity Clemons (museumsvictoria), BY 4.0 — https://collections.museumsvictoria.com.au/items/1706978
+- 책·학습/522afc9ddd3e.jpg — "Books - Library, Dolls' House, 'Pendle Hall', 1940s" by Maker: Felicity Clemons (museumsvictoria), BY 4.0 — https://collections.museumsvictoria.com.au/items/1706978
+- 책·학습/1efe2bc8032a.jpg — "Books - Library, Dolls' House, 'Pendle Hall', 1940s" by Maker: Felicity Clemons,Photographer: Sandra Morrow (museumsvictoria), BY 4.0 — https://collections.museumsvictoria.com.au/items/1706978
+- 아이디어·전구/8e9d7b202c04.jpg — "Incandescent Light Bulb in Rural Community Center" by jaliyaj (flickr), BY 2.0 — https://www.flickr.com/photos/84303558@N00/4679866384
+- 아이디어·전구/6baf888a4fc9.jpg — "Light bulb" by kevin dooley (flickr), BY 2.0 — https://www.flickr.com/photos/12836528@N00/7330119620
+- 아이디어·전구/8201d13b8dbb.jpg — "The incandescent light bulb" by Anton Fomkin (flickr), BY 2.0 — https://www.flickr.com/photos/32598846@N07/3045744275
+- 아이디어·전구/5579fb30bb74.jpg — "My new energy saver light bulb!" by fofie57 (flickr), BY 2.0 — https://www.flickr.com/photos/46554843@N00/2177857843
+- 아이디어·전구/f6cd8bf445ea.jpg — "Edison Light Bulb" by terren in Virginia (flickr), BY 2.0 — https://www.flickr.com/photos/8136496@N05/2196367244
+- 아이디어·전구/f301a8c10737.jpg — "Light bulb" by Pedro Lozano (flickr), BY 2.0 — https://www.flickr.com/photos/25220804@N08/2661321197
+- 아이디어·전구/f343cc82aa20.jpg — "LED Light Bulb Upgrade" by MSVG (flickr), BY 2.0 — https://www.flickr.com/photos/13907834@N00/6671091413
+- 아이디어·전구/5586b1c2e0f1.jpg — "Light Bulb" by derekskey (flickr), BY 2.0 — https://www.flickr.com/photos/32211216@N06/9109573902
+- 아이디어·전구/2dec255bfee0.jpg — "Light Bulb" by thomasbrightbill (flickr), BY 2.0 — https://www.flickr.com/photos/8825143@N06/3063797387
+- 아이디어·전구/2f8a657e6e57.jpg — "Light Bulb" by olga.reznik (flickr), BY 2.0 — https://www.flickr.com/photos/55247565@N05/6058142799
+- 아이디어·전구/5ca462b81df5.jpg — "Incandescent Light Bulb" by flakeparadigm (flickr), BY 2.0 — https://www.flickr.com/photos/28288882@N08/4687752020
+- 아이디어·전구/5b62440f07eb.jpg — "Light Bulb" by tolomea (flickr), BY 2.0 — https://www.flickr.com/photos/9604653@N05/5692381773
+- 아이디어·전구/9bfe79daa875.jpg — "light bulb" by aoife mac (flickr), BY 2.0 — https://www.flickr.com/photos/74604677@N00/296818058
+- 아이디어·전구/850a2fab8108.jpg — "Light bulbs" by Spigoo (flickr), BY 2.0 — https://www.flickr.com/photos/89793512@N00/2099231
+- 아이디어·전구/f487487510e9.jpg — "Light bulbs" by Francisco Antunes (flickr), BY 2.0 — https://www.flickr.com/photos/60721972@N00/5801337836
+- 아이디어·전구/f1da70f5eea9.jpg — "Light bulb." by Polifemus (flickr), BY 2.0 — https://www.flickr.com/photos/58922876@N00/561986434
+- 아이디어·전구/25f30ab0356d.jpg — "A light bulb but no (good) ideas... (17/365)" by LifeSupercharger (flickr), BY 2.0 — https://www.flickr.com/photos/8047705@N02/5366637592
+- 아이디어·전구/c69e6ec3b2d6.jpg — "'six hours' neon light bulb by Julia Bickerstaff" by Glass Lass (flickr), BY 2.0 — https://www.flickr.com/photos/50871353@N02/5058005687
+- 아이디어·전구/bcdfe82a33ad.jpg — "Tungsten light bulb inside rusty old holder" by Horia Varlan (flickr), BY 2.0 — https://www.flickr.com/photos/10361931@N06/4273926684
+- 아이디어·전구/a0b0dc8572a8.jpg — "Light Bulb" by nodomain1 (flickr), BY 2.0 — https://www.flickr.com/photos/91609964@N00/2776616067
+- 아이디어·전구/393eb082ecbe.jpg — "Blue Light Bulb" by Steve Snodgrass (flickr), BY 2.0 — https://www.flickr.com/photos/10710442@N08/5490958794
+- 아이디어·전구/975219f678a7.jpg — "Light bulb" by plastAnka (flickr), BY 2.0 — https://www.flickr.com/photos/29783237@N05/5506400863
+- 아이디어·전구/ddd7a52b925c.jpg — "energy efficient light bulb" by Sean MacEntee (flickr), BY 2.0 — https://www.flickr.com/photos/18090920@N07/5441774658
+- 아이디어·전구/862539003e0f.jpg — "Light Bulb" by Matty Ring (flickr), BY 2.0 — https://www.flickr.com/photos/20711542@N02/2132371081
+- 아이디어·전구/8689af128b8a.jpg — "a light bulb" by achichi (flickr), BY 2.0 — https://www.flickr.com/photos/19906991@N00/5758571
 - 아이디어·전구/145e2bb7118d.jpg — "Three energy saving light bulbs" by Anton Fomkin (flickr), BY 2.0 — https://www.flickr.com/photos/32598846@N07/5243218781
+- 아이디어·전구/ee11b87e3659.jpg — "Death of a Light Bulb" by laszlo-photo (flickr), BY 2.0 — https://www.flickr.com/photos/40467171@N00/1812013437
+- 아이디어·전구/34fa4b6aa965.jpg — "Light Bulbs" by Sworldguy (flickr), BY 2.0 — https://www.flickr.com/photos/64233859@N06/14982037331
+- 아이디어·전구/56648e2bbb3e.jpg — "P365x52-288: Light bulbs" by kurafire (flickr), BY 2.0 — https://www.flickr.com/photos/62449696@N00/10305278876
+- 아이디어·전구/7f4aebf51723.jpg — "Light bulbs on a fishing trawler" by Ernst Moeksis (flickr), BY 2.0 — https://www.flickr.com/photos/16961193@N06/1847298432
+- 아이디어·전구/ac1852aba133.jpg — "CreativeTools.se - PackshotCreator - Light bulb" by Creative Tools (flickr), BY 2.0 — https://www.flickr.com/photos/33907867@N02/4315378855
 - 아이디어·전구/1c9e3b29341f.jpg — "light bulb" by gfairchild (flickr), BY 2.0 — https://www.flickr.com/photos/36770908@N08/3385695335
+- 아이디어·전구/59a72582eddb.jpg — "How many nuns does it take to change a light bulb?" by kevin dooley (flickr), BY 2.0 — https://www.flickr.com/photos/12836528@N00/2331236780
+- 아이디어·전구/4697820b4ae5.jpg — "Ecomensajes: Bombillos de Bajo Consumo // Energy Efficient Light Bulbs (12 de 52 y 1/2)" by NeoGaboX (flickr), BY 2.0 — https://www.flickr.com/photos/21400340@N05/3367815587
+- 아이디어·전구/a908768be868.jpg — "Osram AZO (electric light bulbs)" by MCAD Library (flickr), BY 2.0 — https://www.flickr.com/photos/69184488@N06/10348980965
+- 아이디어·전구/6c44feea9af9.jpg — "Preview of compact fluorescent light bulb free vector download" by Horia Varlan (flickr), BY 2.0 — https://www.flickr.com/photos/10361931@N06/4389362541
+- 아이디어·전구/7d7f2b92dd19.jpg — "3D Green Light Bulb" by ccPixs.com (flickr), BY 2.0 — https://www.flickr.com/photos/86530412@N02/11077627593
 - 아이디어·전구/0f13833862cd.jpg — "11.3.2010 <light bulb> 292/365" by Phil Roeder (flickr), BY 2.0 — https://www.flickr.com/photos/88876166@N00/5146978533
+- 아이디어·전구/4cc3c383d3d1.jpg — "Crowbar light bulbs" by Bernt Rostad (flickr), BY 2.0 — https://www.flickr.com/photos/67975030@N00/9670683814
+- 아이디어·전구/a8de68e715b3.jpg — "Light Bulb" by Gabriele Diwald (flickr), BY 2.0 — https://www.flickr.com/photos/52214493@N03/8386625481
 - 도구·공구/60bad1f7da2e.jpg — "Tools Workshop" by Barn Images (stocksnap), CC0 1.0 — https://stocksnap.io/photo/tools-workshop-KD30XPQR0A
 - 도구·공구/4a27d36dd9b4.jpg — "Tools workshop" by OregonDOT (flickr), BY 2.0 — https://www.flickr.com/photos/28364885@N02/10313853003
+- 도구·공구/b5d4c49203f8.jpg — "Room set up for Mozilla Webmaker tools workshop at One Day Digital" by dougbelshaw (flickr), BY 2.0 — https://www.flickr.com/photos/94991702@N00/8605806040
+- 도구·공구/5a5539a962a5.jpg — "Alan Kay scanning a book during the Collective IQ Tools Workshop" by jeanbaptisteparis (flickr), BY 2.0 — https://www.flickr.com/photos/49503077999@N01/3097770233
+- 도구·공구/2496e1365447.jpg — "Collective IQ Tools Workshop" by jeanbaptisteparis (flickr), BY 2.0 — https://www.flickr.com/photos/49503077999@N01/3097771103
+- 도구·공구/423dfd3fc6d8.jpg — "Collective IQ Tools Workshop" by jeanbaptisteparis (flickr), BY 2.0 — https://www.flickr.com/photos/49503077999@N01/3097771001
+- 도구·공구/d006253275d4.jpg — "Refreshments at the Mozilla Webmaker tools workshop" by dougbelshaw (flickr), BY 2.0 — https://www.flickr.com/photos/94991702@N00/8604688321
+- 도구·공구/f2393a2a812c.jpg — "Collective IQ Tools Workshop" by jeanbaptisteparis (flickr), BY 2.0 — https://www.flickr.com/photos/49503077999@N01/3097770739
+- 도구·공구/ae963bc7eb8c.jpg — "Collective IQ Tools Workshop" by jeanbaptisteparis (flickr), BY 2.0 — https://www.flickr.com/photos/49503077999@N01/3098606638
+- 도구·공구/e92730a7903a.jpg — "Collective IQ Tools Workshop" by jeanbaptisteparis (flickr), BY 2.0 — https://www.flickr.com/photos/49503077999@N01/3098605910
+- 도구·공구/c8286e61a9d9.jpg — "Collective IQ Tools Workshop" by jeanbaptisteparis (flickr), BY 2.0 — https://www.flickr.com/photos/49503077999@N01/3098606746
+- 도구·공구/8d65270a5120.jpg — "Collective IQ Tools Workshop" by jeanbaptisteparis (flickr), BY 2.0 — https://www.flickr.com/photos/49503077999@N01/3098606538
+- 도구·공구/568cfeb71d3d.jpg — "Collective IQ Tools Workshop" by jeanbaptisteparis (flickr), BY 2.0 — https://www.flickr.com/photos/49503077999@N01/3097771201
+- 도구·공구/09ca8c9d1a02.jpg — "Collective IQ Tools Workshop" by jeanbaptisteparis (flickr), BY 2.0 — https://www.flickr.com/photos/49503077999@N01/3097770523
+- 도구·공구/e408fa2d0e7f.jpg — "Collective IQ Tools Workshop" by jeanbaptisteparis (flickr), BY 2.0 — https://www.flickr.com/photos/49503077999@N01/3098606982
+- 도구·공구/0e39a10acd8c.jpg — "Collective IQ Tools Workshop" by jeanbaptisteparis (flickr), BY 2.0 — https://www.flickr.com/photos/49503077999@N01/3098607464
+- 도구·공구/24850599077e.jpg — "Collective IQ Tools Workshop" by jeanbaptisteparis (flickr), BY 2.0 — https://www.flickr.com/photos/49503077999@N01/3098606584
+- 도구·공구/526c75f13a63.jpg — "Collective IQ Tools Workshop" by jeanbaptisteparis (flickr), BY 2.0 — https://www.flickr.com/photos/49503077999@N01/3097770363
+- 도구·공구/625bba3755a4.jpg — "Collective IQ Tools Workshop" by jeanbaptisteparis (flickr), BY 2.0 — https://www.flickr.com/photos/49503077999@N01/3097770627
+- 도구·공구/9e4fd5530499.jpg — "Collective IQ Tools Workshop" by jeanbaptisteparis (flickr), BY 2.0 — https://www.flickr.com/photos/49503077999@N01/3097770829
+- 도구·공구/b033d3cab829.jpg — "Collective IQ Tools Workshop" by jeanbaptisteparis (flickr), BY 2.0 — https://www.flickr.com/photos/49503077999@N01/3098605990
+- 도구·공구/8932dfeb2bad.jpg — "Collective IQ Tools Workshop" by jeanbaptisteparis (flickr), BY 2.0 — https://www.flickr.com/photos/49503077999@N01/3097771741
+- 도구·공구/a32c1372dd2b.jpg — "Collective IQ Tools Workshop" by jeanbaptisteparis (flickr), BY 2.0 — https://www.flickr.com/photos/49503077999@N01/3097770585
+- 도구·공구/bf48cdf4fabd.jpg — "Collective IQ Tools Workshop" by jeanbaptisteparis (flickr), BY 2.0 — https://www.flickr.com/photos/49503077999@N01/3098606410
+- 도구·공구/25d567d30052.jpg — "Collective IQ Tools Workshop" by jeanbaptisteparis (flickr), BY 2.0 — https://www.flickr.com/photos/49503077999@N01/3097770193
+- 도구·공구/6f6d1b8c9c52.jpg — "Ratchet Box Wrench Tool Workshop Edited 2020" by patwilson687 (flickr), BY 2.0 — https://www.flickr.com/photos/188429784@N06/49949966307
+- 도구·공구/2e59a7052dae.jpg — "Collective IQ Tools Workshop" by jeanbaptisteparis (flickr), BY 2.0 — https://www.flickr.com/photos/49503077999@N01/3097770679
+- 도구·공구/ac167dc07721.jpg — "Inside the 'Designing Interplanetary Communication Tools' workshop" by Globalism Pictures (flickr), BY 2.0 — https://www.flickr.com/photos/41577730@N00/48445809766
+- 도구·공구/fba07f430ac0.jpg — "Hardware Wood Tool Workshop Nailer Edited 2020" by chimpwithcan (flickr), BY 2.0 — https://www.flickr.com/photos/188454520@N02/49931417433
+- 도구·공구/85681a57be49.jpg — "Screw Tool Workshop Build Repair Edited 2020" by chimpwithcan (flickr), BY 2.0 — https://www.flickr.com/photos/188454520@N02/49931942821
+- 도구·공구/cf415eaae108.jpg — "Tool Workshop Work Mechanic Wrench Edited 2020" by chimpwithcan (flickr), BY 2.0 — https://www.flickr.com/photos/188454520@N02/49905871178
+- 도구·공구/3e7104a3eb40.jpg — "Ratchet Tool Workshop Repair Edited 2020" by chimpwithcan (flickr), BY 2.0 — https://www.flickr.com/photos/188454520@N02/49906409461
+- 도구·공구/4100905d8309.jpg — "Tools Workshop Diy Equipment Edited 2020" by chimpwithcan (flickr), BY 2.0 — https://www.flickr.com/photos/188454520@N02/49927019723
+- 도구·공구/53bf49e1662c.jpg — "Anvil Smith Hammer Tool Workshop Edited 2020" by chimpwithcan (flickr), BY 2.0 — https://www.flickr.com/photos/188454520@N02/49906011888
+- 도구·공구/8d61611e57d8.jpg — "Spanner Tool Workshop Work Metal Edited 2020" by chimpwithcan (flickr), BY 2.0 — https://www.flickr.com/photos/188454520@N02/49921330117
+- 도구·공구/a617235de7be.jpg — "Wrench Tool Workshop Metal Craft Edited 2020" by chimpwithcan (flickr), BY 2.0 — https://www.flickr.com/photos/188454520@N02/49906365646
+- 도구·공구/ff24e5cdc877.jpg — "Tool Workshop Grinding Wheels Edited 2020" by chimpwithcan (flickr), BY 2.0 — https://www.flickr.com/photos/188454520@N02/49921325252
+- 도구·공구/b299d69a2a4a.jpg — "Bike Repair Shop Tool Workshop Table Edited 2020" by chimpwithcan (flickr), BY 2.0 — https://www.flickr.com/photos/188454520@N02/49905992428
+- 도구·공구/b346f4420e85.jpg — "Tools workshop (10313853003)" by Oregon Department of Transportation (wikimedia), BY 2.0 — https://commons.wikimedia.org/w/index.php?curid=29548171
+- 도구·공구/715f16ee454d.jpg — "Bicycle workshop tools" by londoncyclist (flickr), BY 2.0 — https://www.flickr.com/photos/10978010@N07/6169917260
 - 보안·자물쇠/bbc731c284c3.jpg — "Roma. Ponte Milvio. Lucchetti d'amore o spot pubblicitario? Roma.Ponte Milvio. Catene d'amore o spot pubblicitario? Love" by Zingaro. I am a gipsy too. (flickr), BY 2.0 — https://www.flickr.com/photos/30208099@N00/305088509
 - 보안·자물쇠/3d62a12138d2.jpg — "Couple of metallic padlocks on old door frame" by Horia Varlan (flickr), BY 2.0 — https://www.flickr.com/photos/10361931@N06/4268291295
+- 보안·자물쇠/584e919d82a9.jpg — "Luzhkov bridge. Padlocks of happiness" by akk_rus (flickr), BY 2.0 — https://www.flickr.com/photos/8414198@N04/2382415876
+- 보안·자물쇠/fb68d09ea8cc.jpg — "Padlock 1 & Key 5" by ~Brenda-Starr~ (flickr), BY 2.0 — https://www.flickr.com/photos/37753256@N08/4498078166
+- 보안·자물쇠/5e31762c1e81.jpg — "padlock of love" by powazny (flickr), BY 2.0 — https://www.flickr.com/photos/31665162@N06/3780514693
+- 보안·자물쇠/c44550ba863e.jpg — "Padlock" by stebulus (flickr), BY 2.0 — https://www.flickr.com/photos/69017177@N00/297522471
+- 보안·자물쇠/20a3e16a8aca.jpg — "Padlock" by außerirdische sind gesund (flickr), BY 2.0 — https://www.flickr.com/photos/88249458@N00/4241490395
+- 보안·자물쇠/a42450e4374c.jpg — "[2005] Rusty Padlock & Fence" by Diego3336 (flickr), BY 2.0 — https://www.flickr.com/photos/31018257@N00/5829881796
+- 보안·자물쇠/471219cee50e.jpg — "padlock" by CapCase (flickr), BY 2.0 — https://www.flickr.com/photos/7467877@N07/13337084155
+- 보안·자물쇠/5f10f0cd78f3.jpg — "Padlock" by zimpenfish (flickr), BY 2.0 — https://www.flickr.com/photos/12708857@N00/5641007361
+- 보안·자물쇠/a65366b8bd6d.jpg — "Padlock on Red Door" by rightee (flickr), BY 2.0 — https://www.flickr.com/photos/95172615@N00/260024771
+- 보안·자물쇠/66cc25c9072b.jpg — "Rusty Padlock" by darkday. (flickr), BY 2.0 — https://www.flickr.com/photos/99649389@N02/16372533931
+- 보안·자물쇠/ee97ce954a55.jpg — "Padlock" by andypowe11 (flickr), BY 2.0 — https://www.flickr.com/photos/63749317@N00/3167197837
+- 보안·자물쇠/5414647769f6.jpg — "Padlock" by zimpenfish (flickr), BY 2.0 — https://www.flickr.com/photos/12708857@N00/4392013265
+- 보안·자물쇠/39fe9d409d56.jpg — "Padlock" by rakugo (flickr), BY 2.0 — https://www.flickr.com/photos/24701860@N05/6532364663
+- 보안·자물쇠/a78edf6a88de.jpg — "Yummy Padlock" by darkday. (flickr), BY 2.0 — https://www.flickr.com/photos/99649389@N02/16195860589
+- 보안·자물쇠/f70c614ecd3d.jpg — "A Fistful of Padlocks" by Son of Groucho (flickr), BY 2.0 — https://www.flickr.com/photos/23401669@N00/8100562371
+- 보안·자물쇠/f06dbfdbf511.jpg — "Padlock" by Diego3336 (flickr), BY 2.0 — https://www.flickr.com/photos/31018257@N00/18016834
+- 보안·자물쇠/ab87c74cc80c.jpg — "Padlock and chain. Blurry background" by Ivan Radic (flickr), BY 2.0 — https://www.flickr.com/photos/26344495@N05/8922153077
+- 보안·자물쇠/e41f2ff55456.jpg — "Padlock and chain" by Ivan Radic (flickr), BY 2.0 — https://www.flickr.com/photos/26344495@N05/8922768268
+- 보안·자물쇠/d03616844d1f.jpg — "Another Padlock" by Diego3336 (flickr), BY 2.0 — https://www.flickr.com/photos/31018257@N00/5854008846
+- 보안·자물쇠/bd1937590a05.jpg — "Padlock" by johncarljohnson (flickr), BY 2.0 — https://www.flickr.com/photos/20968794@N00/276940066
+- 보안·자물쇠/76be3400f42f.jpg — "Padlock" by zimpenfish (flickr), BY 2.0 — https://www.flickr.com/photos/12708857@N00/5649354329
+- 보안·자물쇠/62210546350e.jpg — "padlocks" by siwiaszczyk (flickr), BY 2.0 — https://www.flickr.com/photos/28633756@N07/8514611749
+- 보안·자물쇠/d151d2d9facf.jpg — "A Few Padlocks More..." by Son of Groucho (flickr), BY 2.0 — https://www.flickr.com/photos/23401669@N00/8225411616
+- 보안·자물쇠/05cc61a2709b.jpg — "PADLOCK" by zimpenfish (flickr), BY 2.0 — https://www.flickr.com/photos/12708857@N00/475790305
+- 보안·자물쇠/28daa8c324f1.jpg — "padlock" by Steve A Johnson (flickr), BY 2.0 — https://www.flickr.com/photos/14529257@N03/7003915336
+- 보안·자물쇠/0c10ba8617e2.jpg — "Padlock" by zimpenfish (flickr), BY 2.0 — https://www.flickr.com/photos/12708857@N00/5649914518
+- 보안·자물쇠/bfd6576a39fd.jpg — "Love padlock" by Bartek Papierski (flickr), BY 2.0 — https://www.flickr.com/photos/35902691@N03/8870631573
+- 보안·자물쇠/1630c3db8444.jpg — "Love padlocks" by sarahstierch (flickr), BY 2.0 — https://www.flickr.com/photos/7633518@N08/8429030713
+- 보안·자물쇠/391ccf4eb7bb.jpg — "Padlocks" by Modern Relics (flickr), BY 2.0 — https://www.flickr.com/photos/47327682@N00/6889241086
+- 보안·자물쇠/30c538b8c8bf.jpg — "Padlock" by zimpenfish (flickr), BY 2.0 — https://www.flickr.com/photos/12708857@N00/4392783660
+- 보안·자물쇠/51cca280beef.jpg — "Padlocks" by Disco-Dan (flickr), BY 2.0 — https://www.flickr.com/photos/58420802@N08/8516121699
+- 보안·자물쇠/ed30b25fec72.jpg — "Padlock" by DeclanTM (flickr), BY 2.0 — https://www.flickr.com/photos/36006949@N00/2472470758
+- 보안·자물쇠/ffa0f550bf66.jpg — "Toy Padlock" by Steve A Johnson (flickr), BY 2.0 — https://www.flickr.com/photos/14529257@N03/5164025887
+- 보안·자물쇠/125ee820e676.jpg — "A bunch of rusty padlocks. Symbol for everlasting love" by Ivan Radic (flickr), BY 2.0 — https://www.flickr.com/photos/26344495@N05/47994319273
+- 보안·자물쇠/5d24f33b60f0.jpg — "Padlock" by alykat (flickr), BY 2.0 — https://www.flickr.com/photos/80081757@N00/5848843
+- 보안·자물쇠/17a3fee11d1d.jpg — "Toy Padlock" by Steve A Johnson (flickr), BY 2.0 — https://www.flickr.com/photos/14529257@N03/5164025853
+- 보안·자물쇠/88a66ed6ea47.jpg — "Padlock" by garryknight (flickr), BY 2.0 — https://www.flickr.com/photos/8176740@N05/2799604543
+- 보안·자물쇠/4a6601763678.jpg — "Padlock" by zimpenfish (flickr), BY 2.0 — https://www.flickr.com/photos/12708857@N00/5641570406
 - 검색·돋보기/6b3859092289.jpg — "Magnifying glass and pen with grip" by joebeone (flickr), BY 2.0 — https://www.flickr.com/photos/71753172@N00/292528887
 - 검색·돋보기/f018dcbed0c6.jpg — "Magnifying Glass" by emmacraig1 (flickr), BY 2.0 — https://www.flickr.com/photos/98925031@N08/10725669516
+- 검색·돋보기/dfd499962ee7.jpg — "British Money and magnify glass" by Images_of_Money (flickr), BY 2.0 — https://www.flickr.com/photos/59937401@N07/5857443389
+- 검색·돋보기/8157f014ed2d.jpg — "Magnifying glass 1/5" by John 'Pathfinder' Lester (flickr), BY 2.0 — https://www.flickr.com/photos/40615055@N00/7155072088
+- 검색·돋보기/42325bfcbe3f.jpg — "Magnifying Glass" by emmacraig1 (flickr), BY 2.0 — https://www.flickr.com/photos/98925031@N08/10725577815
+- 검색·돋보기/d4092b85a3f0.jpg — "Euro and Magnify Glass" by Images_of_Money (flickr), BY 2.0 — https://www.flickr.com/photos/59937401@N07/5857455533
+- 검색·돋보기/a2d9434fcc13.jpg — "Using a Magnifying Glass and Driving" by Mike 'Dakinewavamon' Kline (flickr), BY 2.0 — https://www.flickr.com/photos/91508524@N00/864978176
+- 검색·돋보기/6bdd2f7e6483.jpg — "UK Pounds and magnifying glass" by Images_of_Money (flickr), BY 2.0 — https://www.flickr.com/photos/59937401@N07/5857999234
+- 검색·돋보기/398d31213f2a.jpg — "Euros and Magnifying Glass" by Images_of_Money (flickr), BY 2.0 — https://www.flickr.com/photos/59937401@N07/5858002158
+- 검색·돋보기/6bac892e2661.jpg — "Magnify Glass and British bank notes" by Images_of_Money (flickr), BY 2.0 — https://www.flickr.com/photos/59937401@N07/5857465853
+- 검색·돋보기/967596cc20cc.jpg — "Magnifying glass" by nicolasnova (flickr), BY 2.0 — https://www.flickr.com/photos/20056291@N00/3241516884
+- 검색·돋보기/daf382b03fdb.jpg — "Magnifying Glass" by emmacraig1 (flickr), BY 2.0 — https://www.flickr.com/photos/98925031@N08/10725672054
+- 검색·돋보기/1ca04f40f032.jpg — "Magnify glass and 50 pound note" by Images_of_Money (flickr), BY 2.0 — https://www.flickr.com/photos/59937401@N07/5858020870
+- 검색·돋보기/900bffffd6ff.jpg — "Magnifying glass" by Mauro Cateb (flickr), BY 2.0 — https://www.flickr.com/photos/69102917@N06/10975838886
+- 검색·돋보기/2559cb7e2d59.jpg — "Magnifying glass 6/5" by John 'Pathfinder' Lester (flickr), BY 2.0 — https://www.flickr.com/photos/40615055@N00/7155071752
+- 검색·돋보기/1fc860f68803.jpg — "Macro Snowflakes (with magnifying glass)" by MarLeah Joy (flickr), BY 2.0 — https://www.flickr.com/photos/93969271@N03/12180906556
+- 검색·돋보기/9397b4fde1a2.jpg — "Magnifier glass and money" by Images_of_Money (flickr), BY 2.0 — https://www.flickr.com/photos/59937401@N07/5857436715
+- 검색·돋보기/44a38e214f03.jpg — "Magnifying glass" by the Italian voice (flickr), BY 2.0 — https://www.flickr.com/photos/77476789@N00/2337703151
+- 검색·돋보기/5f06d0f32159.jpg — "Magnify Glass and Money" by Images_of_Money (flickr), BY 2.0 — https://www.flickr.com/photos/59937401@N07/5857462455
+- 검색·돋보기/456ea56be2d4.jpg — "Money and Magnifying Glass" by Images_of_Money (flickr), BY 2.0 — https://www.flickr.com/photos/59937401@N07/5858011914
+- 검색·돋보기/978ec1c42d5b.jpg — "Credit Score - Magnifying Glass" by cafecredit (flickr), BY 2.0 — https://www.flickr.com/photos/143215168@N08/26700613813
+- 검색·돋보기/68f2c2775b0b.jpg — "Magnifying glass 4/5" by John 'Pathfinder' Lester (flickr), BY 2.0 — https://www.flickr.com/photos/40615055@N00/7155071850
+- 검색·돋보기/c05c68888e43.jpg — "magnifying glass" by Tall Chris (flickr), BY 2.0 — https://www.flickr.com/photos/12643882@N00/14288135
+- 검색·돋보기/84b5c7882dc6.jpg — "Queen Sabine Magnifying Glass Bus Stop Ad" by Sabine Mondestin (flickr), BY 2.0 — https://www.flickr.com/photos/12932354@N05/14804008241
+- 검색·돋보기/3e2ae27b92cb.jpg — "Magnifying glass" by Kai Hendry (flickr), BY 2.0 — https://www.flickr.com/photos/16105436@N00/467030028
+- 검색·돋보기/581f5be11602.jpg — "God's magnifying glass" by chucknado (flickr), BY 2.0 — https://www.flickr.com/photos/99185699@N00/6320616182
+- 검색·돋보기/74a030c7021e.jpg — "Magnifying glass" by Tomomarusan (wikimedia), BY 2.5 — https://commons.wikimedia.org/w/index.php?curid=621952
+- 검색·돋보기/de0f5009c769.jpg — "Magnifying glass 3/5" by John 'Pathfinder' Lester (flickr), BY 2.0 — https://www.flickr.com/photos/40615055@N00/7155071928
+- 검색·돋보기/af56b14a9394.jpg — "Magnifying glass 2/5" by John 'Pathfinder' Lester (flickr), BY 2.0 — https://www.flickr.com/photos/40615055@N00/7155072022
+- 검색·돋보기/02eab2cbd437.jpg — "Magnifying glass" by joebeone (flickr), BY 2.0 — https://www.flickr.com/photos/71753172@N00/292528514
+- 검색·돋보기/3706664f0067.jpg — "Magnifying glass held over lens" by vidalia_11 (flickr), BY 2.0 — https://www.flickr.com/photos/56832361@N00/522677899
+- 검색·돋보기/c5f4cd8329d0.jpg — "Natures Magnifying Glass" by Ian....See (flickr), BY 2.0 — https://www.flickr.com/photos/31787569@N04/4562494419
+- 검색·돋보기/03da816d5572.jpg — "Magnifying Glass" by Killfile (flickr), BY 2.0 — https://www.flickr.com/photos/7872665@N07/3345374630
+- 검색·돋보기/dbda5e693ad3.jpg — "Jackpot! Cosmic Magnifying-Glass Effect Captures Universe's Brightest Galaxies" by NASA Hubble (flickr), BY 2.0 — https://www.flickr.com/photos/144614754@N02/35155517525
+- 검색·돋보기/87ed67b316df.jpg — "Magnifying glass" by Siri Hardeland (flickr), BY 2.0 — https://www.flickr.com/photos/26101133@N04/5432836109
+- 검색·돋보기/459423a8496d.jpg — "Magnifying Glass" by Birmingham Conservation Trust (flickr), BY 2.0 — https://www.flickr.com/photos/57985854@N08/8208677475
+- 검색·돋보기/692fb8accda8.jpg — "Magnifying Glasses" by mrsdkrebs (flickr), BY 2.0 — https://www.flickr.com/photos/56041749@N02/6142856428
+- 검색·돋보기/decf02c36fb7.jpg — "A spacetime magnifying glass" by Hubble Space Telescope / ESA (flickr), BY 2.0 — https://www.flickr.com/photos/51268976@N08/8733991409
+- 검색·돋보기/7c9077480a22.jpg — "Magnifying glass" by Michael David Pedersen (flickr), BY 2.0 — https://www.flickr.com/photos/46289172@N04/4371144422
+- 검색·돋보기/ddd2236ea5d0.jpg — "magnifying glass" by nickton (flickr), BY 2.0 — https://www.flickr.com/photos/18203311@N08/4936453377
 - 퍼즐·연결/b72c2119b4a0.jpg — "Scattered puzzle pieces next to solved fragment" by Horia Varlan (flickr), BY 2.0 — https://www.flickr.com/photos/10361931@N06/4273913228
+- 퍼즐·연결/72ea415cfd9b.jpg — "Puzzle pieces" by liza31337 (flickr), BY 2.0 — https://www.flickr.com/photos/85763206@N00/2944407755
+- 퍼즐·연결/9c8ef82e20ac.jpg — "Question mark made of puzzle pieces" by Horia Varlan (flickr), BY 2.0 — https://www.flickr.com/photos/10361931@N06/4273168957
+- 퍼즐·연결/0bdf7a660006.jpg — "Puzzle pieces" by andrewmalone (flickr), BY 2.0 — https://www.flickr.com/photos/41894170049@N01/2177355189
+- 퍼즐·연결/ff23ba5425f7.jpg — "Tilted heart made of lots of jigsaw puzzle pieces" by Horia Varlan (flickr), BY 2.0 — https://www.flickr.com/photos/10361931@N06/4273913458
+- 퍼즐·연결/63a7bbdba91a.jpg — "Puzzle pieces" by liza31337 (flickr), BY 2.0 — https://www.flickr.com/photos/85763206@N00/2944376209
+- 퍼즐·연결/11858ac02e25.jpg — "Puzzle pieces" by rpongsaj (flickr), BY 2.0 — https://www.flickr.com/photos/15131913@N00/2547632537
+- 퍼즐·연결/8a418cf4cdbe.jpg — "Large copyright sign made of jigsaw puzzle pieces" by Horia Varlan (flickr), BY 2.0 — https://www.flickr.com/photos/10361931@N06/4839454263
+- 퍼즐·연결/44bcd487f7c1.jpg — "jigsaw puzzle pieces" by Electric-Eye (flickr), BY 2.0 — https://www.flickr.com/photos/35111587@N00/4054093512
+- 퍼즐·연결/03375a9f3258.jpg — "Puzzle pieces" by Electric-Eye (flickr), BY 2.0 — https://www.flickr.com/photos/35111587@N00/4054095536
+- 퍼즐·연결/8fd8bb129bf9.jpg — "Puzzle pieces" by liza31337 (flickr), BY 2.0 — https://www.flickr.com/photos/85763206@N00/2945260782
+- 퍼즐·연결/989c9abe98f0.jpg — "Puzzle pieces" by liza31337 (flickr), BY 2.0 — https://www.flickr.com/photos/85763206@N00/2944386347
+- 퍼즐·연결/351a04c557cb.jpg — "Diagonal arrow made from puzzle pieces" by Horia Varlan (flickr), BY 2.0 — https://www.flickr.com/photos/10361931@N06/4600524919
+- 퍼즐·연결/5f5bb1046e2c.jpg — "Hollow heart made of puzzle pieces" by Horia Varlan (flickr), BY 2.0 — https://www.flickr.com/photos/10361931@N06/4273169407
+- 퍼즐·연결/dd1cb46907ee.jpg — "Fat exclamation mark made from jigsaw puzzle pieces" by Horia Varlan (flickr), BY 2.0 — https://www.flickr.com/photos/10361931@N06/4290549470
+- 퍼즐·연결/59739581a088.jpg — "Punctuation marks made of puzzle pieces" by Horia Varlan (flickr), BY 2.0 — https://www.flickr.com/photos/10361931@N06/4273913966
+- 퍼즐·연결/0f8eaeed6d20.jpg — "A question and exclamation mark of jigsaw puzzle pieces" by Horia Varlan (flickr), BY 2.0 — https://www.flickr.com/photos/10361931@N06/4290549806
+- 퍼즐·연결/d20a625da314.jpg — "Copyright sign made of jigsaw puzzle pieces separated" by Horia Varlan (flickr), BY 2.0 — https://www.flickr.com/photos/10361931@N06/4522267829
+- 퍼즐·연결/fa3439599c5e.jpg — "Home symbol with chimney made from jisaw puzzle pieces" by Horia Varlan (flickr), BY 2.0 — https://www.flickr.com/photos/10361931@N06/4640819987
+- 퍼즐·연결/eac732b82009.jpg — "Word OK written using jigsaw puzzle pieces" by Horia Varlan (flickr), BY 2.0 — https://www.flickr.com/photos/10361931@N06/4516719171
+- 퍼즐·연결/ef0e903e4e60.jpg — "Puzzle pieces" by rpongsaj (flickr), BY 2.0 — https://www.flickr.com/photos/15131913@N00/2548455578
+- 퍼즐·연결/077d34be6fe7.jpg — "The word no made from jigsaw puzzle pieces" by Horia Varlan (flickr), BY 2.0 — https://www.flickr.com/photos/10361931@N06/4536149424
+- 퍼즐·연결/20cf5602ed86.jpg — "Puzzle Piece" by walknboston (flickr), BY 2.0 — https://www.flickr.com/photos/60309882@N00/3812703999
+- 퍼즐·연결/e46d7f72f6f2.jpg — "The word Go made from jigsaw puzzle pieces" by Horia Varlan (flickr), BY 2.0 — https://www.flickr.com/photos/10361931@N06/4536148364
+- 퍼즐·연결/36eb6d010a1d.jpg — "Laptop Lunches puzzle pieces for Autism - school lunch bento" by anotherlunch.com (flickr), BY 2.0 — https://www.flickr.com/photos/44176993@N03/8618459055
+- 퍼즐·연결/206c87b258fd.jpg — "puzzle-pieces-macro.jpg" by r.nial.bradshaw (flickr), BY 2.0 — https://www.flickr.com/photos/33227787@N05/8069716607
+- 퍼즐·연결/8ded7dd780b2.jpg — "Female sign made from jigsaw puzzle pieces" by Horia Varlan (flickr), BY 2.0 — https://www.flickr.com/photos/10361931@N06/4658887231
+- 퍼즐·연결/2120baaf138b.jpg — "Male sign made from jigsaw puzzle pieces" by Horia Varlan (flickr), BY 2.0 — https://www.flickr.com/photos/10361931@N06/4553306981
+- 퍼즐·연결/7d767a86813d.jpg — "Thick arrow made from jigsaw puzzle pieces" by Horia Varlan (flickr), BY 2.0 — https://www.flickr.com/photos/10361931@N06/4519955517
+- 퍼즐·연결/7104779a2854.jpg — "PlanetBox and puzzle pieces - granola bites, apples, grapes, crackers & cheese" by anotherlunch.com (flickr), BY 2.0 — https://www.flickr.com/photos/44176993@N03/8690774818
+- 퍼즐·연결/c99c84d017da.jpg — "Laptop Lunches - puzzle pieces for autism awareness month" by anotherlunch.com (flickr), BY 2.0 — https://www.flickr.com/photos/44176993@N03/8615620904
+- 퍼즐·연결/283f064c8f9f.jpg — "PlanetBox school lunch - square animal face sandwiches, cucumber slices, apple slices, organic gummy bears, puzzle piece" by anotherlunch.com (flickr), BY 2.0 — https://www.flickr.com/photos/44176993@N03/8643259368
+- 퍼즐·연결/6521573b9705.jpg — "3D Green Puzzle Piece" by ccPixs.com (flickr), BY 2.0 — https://www.flickr.com/photos/86530412@N02/8252117202
+- 퍼즐·연결/88c6fea9081e.jpg — "Easylunchboxes bento lunch with puzzle piece sandwiches for Autism Month" by anotherlunch.com (flickr), BY 2.0 — https://www.flickr.com/photos/44176993@N03/8639271872
+- 퍼즐·연결/5b6cb9f8ba02.jpg — "PlanetBox school lunch - piggies & puzzle pieces" by anotherlunch.com (flickr), BY 2.0 — https://www.flickr.com/photos/44176993@N03/8622361688
+- 퍼즐·연결/0c16d746894a.jpg — "Homemade cheese crackers - spicy cheddar puzzle pieces" by anotherlunch.com (flickr), BY 2.0 — https://www.flickr.com/photos/44176993@N03/8641269590
+- 퍼즐·연결/6fa5646ccc7d.jpg — "A bunch of puzzle pieces" by Ivan Radic (flickr), BY 2.0 — https://www.flickr.com/photos/26344495@N05/47971695923
+- 퍼즐·연결/91ac6155c7d5.jpg — "Puzzle piecing a software suite" by juhansonin (flickr), BY 2.0 — https://www.flickr.com/photos/38869431@N00/12659667364
+- 퍼즐·연결/7507bca632de.jpg — "LGM Puzzle Piece" by Sam Howzit (flickr), BY 2.0 — https://www.flickr.com/photos/12508217@N08/5604656426
+- 퍼즐·연결/d0397f5abb53.jpg — "yellow puzzle piece" by SFB579 Namaste (flickr), BY 2.0 — https://www.flickr.com/photos/50826080@N00/1859095929
+- 비·비오는날/e2df8b8df6bf.jpg — "Rain drops on my window" by angee09 (flickr), BY 2.0 — https://www.flickr.com/photos/23123736@N00/2264408983
+- 비·비오는날/6db070e46039.jpg — "Rain Drops" by weimieweim (flickr), BY 2.0 — https://www.flickr.com/photos/10300564@N05/2346384858
+- 비·비오는날/5db1a2a798ff.jpg — "Rain drops" by mac.rj (flickr), BY 2.0 — https://www.flickr.com/photos/38775064@N05/7171670314
+- 비·비오는날/41696d19a744.jpg — "rain drop" by kicksave2930 (flickr), BY 2.0 — https://www.flickr.com/photos/49438630@N00/365597776
+- 비·비오는날/38ae7ee5dbf5.jpg — "Rain-drops and seeds" by joka2000 (flickr), BY 2.0 — https://www.flickr.com/photos/77585122@N00/145404469
+- 비·비오는날/4e772bd4fdd8.jpg — "Rain drops" by The Shutterbug Eye™ (flickr), BY 2.0 — https://www.flickr.com/photos/38383073@N05/4798997876
+- 비·비오는날/4f1cd9259825.jpg — "#rain #drops #glass #water #clouds #macro" by ognjen.odobasic (flickr), BY 2.0 — https://www.flickr.com/photos/30393289@N05/8785297099
+- 비·비오는날/bd1fe62dde11.jpg — "rain drops" by Rex Roof (flickr), BY 2.0 — https://www.flickr.com/photos/18199354@N00/125755228
+- 비·비오는날/15ea94e62e23.jpg — "Rain drops on my garden!" by Launchyourgenius (flickr), BY 2.0 — https://www.flickr.com/photos/119832688@N08/13013805043
+- 비·비오는날/b84893b9124d.jpg — "Rain Drops on Skyscraper Window" by Alyssa L. Miller (flickr), BY 2.0 — https://www.flickr.com/photos/34701044@N06/3650365661
+- 비·비오는날/d31c724d4a83.jpg — "rain drops /" by mista stagga lee (flickr), BY 2.0 — https://www.flickr.com/photos/48510591@N07/4478466814
+- 비·비오는날/25e8f1e54223.jpg — "Rain Drops Hanging From Branch" by James P. Mann (flickr), BY 2.0 — https://www.flickr.com/photos/22979102@N04/9371788563
+- 비·비오는날/efa4f0ebc240.jpg — "orange rain drops flower" by u.hopper (flickr), BY 2.0 — https://www.flickr.com/photos/125857513@N06/14775273035
+- 비·비오는날/63fe91a8df2f.jpg — "Rain Drops Through The Window" by Alyssa L. Miller (flickr), BY 2.0 — https://www.flickr.com/photos/34701044@N06/3644815110
+- 비·비오는날/1932a5766e81.jpg — "Rain drops" by steve.garner32 (flickr), BY 2.0 — https://www.flickr.com/photos/22032337@N02/8416864736
+- 햇살·구름/0bb9319ba0c8.jpg — "sunbeams through clouds" by theharv58 (flickr), BY 2.0 — https://www.flickr.com/photos/23775118@N06/42326673132
+- 햇살·구름/f198066404ca.jpg — "Sunset on the Mersey River" by scott1346 (flickr), BY 2.0 — https://www.flickr.com/photos/42549779@N06/22184347018
+- 햇살·구름/98751d56c740.jpg — "The creator" by reXraXon (flickr), BY 2.0 — https://www.flickr.com/photos/88269222@N08/16945430932
+- 햇살·구름/adec6934243b.jpg — "~ Sparkly sun ~" by Andy Hay (flickr), BY 2.0 — https://www.flickr.com/photos/29172291@N00/531815679
+- 햇살·구름/9f392477bd32.jpg — "Sunrays" by Rikky_Satin (flickr), BY 2.0 — https://www.flickr.com/photos/95163690@N07/49557613741
+- 햇살·구름/a94f87dcb23e.jpg — "Tree of life" by reXraXon (flickr), BY 2.0 — https://www.flickr.com/photos/88269222@N08/18499780733
+- 햇살·구름/91a9f828d24c.jpg — "BEST shot of the day!!!" by SurFeRGiRL30 (flickr), BY 2.0 — https://www.flickr.com/photos/33143245@N02/10488954736
+- 햇살·구름/786efad6f897.jpg — "Rays (1 of 3)" by 16:9clue (flickr), BY 2.0 — https://www.flickr.com/photos/53255320@N07/4932269942
+- 햇살·구름/85a62eb0aa9d.jpg — "Rayo solar" by frankalf37 (flickr), PDM 1.0 — https://www.flickr.com/photos/29084791@N08/16363325034
+- 햇살·구름/d0be4a9feae8.jpg — "Clouds and Sun" by Mark, Vicki, Ellaura and Mason (flickr), BY 2.0 — https://www.flickr.com/photos/13509275@N03/4998987749
+- 햇살·구름/51f22c6cc9ba.jpg — "Sun Breaks through the Clouds" by Bernd Thaller (flickr), BY 2.0 — https://www.flickr.com/photos/44296132@N06/25782909758
+- 햇살·구름/fc9fcbbe4804.jpg — "After the Storm" by brainchildvn (flickr), BY 2.0 — https://www.flickr.com/photos/7453283@N02/3289379655
+- 햇살·구름/d67e450b67d0.jpg — "Forth Bridges Sunbeam" by Christopher Combe Photography (flickr), BY 2.0 — https://www.flickr.com/photos/79196871@N08/9209723303
+- 햇살·구름/dd731b8d46f0.jpg — "Sleeping beach chair" by piropiro3 (flickr), BY 2.0 — https://www.flickr.com/photos/65630793@N05/17272861488
+- 햇살·구름/ed0b68e5bbc8.jpg — "Sunrise" by Emotions-photo.ch (flickr), BY 2.0 — https://www.flickr.com/photos/132848474@N04/29421915136
+- 풀잎·이슬/e65f2c85efd4.jpg — "Dew Drop Rotation" by Clearly Ambiguous (flickr), BY 2.0 — https://www.flickr.com/photos/84617037@N00/30024041
+- 풀잎·이슬/91fa1fa6c509.jpg — "Dewdrop" by orangeacid (flickr), BY 2.0 — https://www.flickr.com/photos/71753457@N00/2338019873
+- 풀잎·이슬/f5628f0ea27e.jpg — "Android Firewall" by Uncalno (flickr), BY 2.0 — https://www.flickr.com/photos/59019203@N03/8538679708
+- 풀잎·이슬/4493a61e2876.jpg — "Rain 2" by *suika * (flickr), BY 2.0 — https://www.flickr.com/photos/14376024@N00/178808500
+- 풀잎·이슬/570a6908c5bb.jpg — "The Grass Is Always Greener...." by tarotastic (flickr), BY 2.0 — https://www.flickr.com/photos/30674396@N00/228103079
+- 풀잎·이슬/f1574b202005.jpg — "Morning Dew On Wild Grass" by A Guy Taking Pictures (flickr), BY 2.0 — https://www.flickr.com/photos/80901381@N04/11728996276
+- 풀잎·이슬/35ee2c8a6030.jpg — "Iluminação Natural" by alcides OTA (flickr), BY 2.0 — https://www.flickr.com/photos/41032277@N07/3778057508
+- 풀잎·이슬/d3795718eff7.jpg — "Water grasslets" by seantoyer (flickr), BY 2.0 — https://www.flickr.com/photos/16143699@N00/4344458755
+- 풀잎·이슬/6a7b030f012b.jpg — "brush stroke" by jenny downing (flickr), BY 2.0 — https://www.flickr.com/photos/7941044@N06/5488730993
+- 풀잎·이슬/b7d0ed70a810.jpg — "grasses" by waferboard (flickr), BY 2.0 — https://www.flickr.com/photos/60944931@N00/6011658832
+- 풀잎·이슬/7156fee5d826.jpg — "Grass" by Pawel M. (flickr), BY 2.0 — https://www.flickr.com/photos/67260373@N02/6773518747
+- 풀잎·이슬/aad589503a39.jpg — "Blue dart" by creyesk (flickr), BY 2.0 — https://www.flickr.com/photos/100477236@N02/15455318938
+- 풀잎·이슬/b50fa7bc8f2f.jpg — "Look at me Ma....." by Neal. (flickr), BY 2.0 — https://www.flickr.com/photos/31878512@N06/3593159778
+- 풀잎·이슬/c12296b75c30.jpg — "fantasie" by jenny downing (flickr), BY 2.0 — https://www.flickr.com/photos/7941044@N06/5584430423
+- 풀잎·이슬/19bbd13b731b.jpg — "dandelion [ˈdandɪlʌɪən]" by jenny downing (flickr), BY 2.0 — https://www.flickr.com/photos/7941044@N06/8691437509
+- 들판·풀밭/048ef24d1825.jpg — "Green meadow surrounded by high peaks" by Horia Varlan (flickr), BY 2.0 — https://www.flickr.com/photos/10361931@N06/5245030612
+- 들판·풀밭/efcf80a7cb9a.jpg — "Shadow driving a golf cart, Alderbrook Golf Course, green meadows, blue skies, Spruce trees, pond, Union, Washington, US" by Wonderlane (flickr), BY 2.0 — https://www.flickr.com/photos/71401718@N00/9303697128
+- 들판·풀밭/2b8141af51a0.jpg — "Green meadow" by OregonDOT (flickr), BY 2.0 — https://www.flickr.com/photos/28364885@N02/50345857702
+- 들판·풀밭/a1503da12b03.jpg — "Benches, green meadow and forest - Angarnssjöängen, Stockholm" by Tommie Hansen (flickr), BY 2.0 — https://www.flickr.com/photos/43830692@N04/18118895918
+- 들판·풀밭/4685e82bf814.jpg — "Green meadow and odd lightning - Angarnssjöängen, Stockholm" by Tommie Hansen (flickr), BY 2.0 — https://www.flickr.com/photos/43830692@N04/18306591965
+- 들판·풀밭/de89ae890fb9.jpg — "Kiwi Publicity Caption: Two small children holiding Kiwi eggs at the Hawke's Bay Acclimatisation Society Game Farm, Gree" by Archives New Zealand (flickr), BY 2.0 — https://www.flickr.com/photos/35759981@N08/36953774323
+- 들판·풀밭/3e6575147610.jpg — "Green meadow - Angarnssjöängen, Stockholm" by Tommie Hansen (flickr), BY 2.0 — https://www.flickr.com/photos/43830692@N04/18119005730
+- 들판·풀밭/f0c88c7ff920.jpg — "Green meadow - Angarnssjöängen, Stockholm" by Tommie Hansen (flickr), BY 2.0 — https://www.flickr.com/photos/43830692@N04/18120519989
+- 들판·풀밭/9693409ee817.jpg — "Green meadow - Angarnssjöängen, Stockholm" by Tommie Hansen (flickr), BY 2.0 — https://www.flickr.com/photos/43830692@N04/18306695955
+- 들판·풀밭/f3a0e3314051.jpg — "Green meadow and bird lake - Angarnssjöängen, Stockholm" by Tommie Hansen (flickr), BY 2.0 — https://www.flickr.com/photos/43830692@N04/18120290449
+- 들판·풀밭/7f4f729fca9b.jpg — "Green meadow at Fjärdlång, Stockholm (Sweden)" by Tommie Hansen (flickr), BY 2.0 — https://www.flickr.com/photos/43830692@N04/16696577540
+- 들판·풀밭/6fda8f11ded7.jpg — "Green meadow - Angarnssjöängen, Stockholm" by Tommie Hansen (flickr), BY 2.0 — https://www.flickr.com/photos/43830692@N04/18302768362
+- 들판·풀밭/474cf3326935.jpg — "Green meadow and bird lake - Angarnssjöängen, Stockholm" by Tommie Hansen (flickr), BY 2.0 — https://www.flickr.com/photos/43830692@N04/18307981061
+- 들판·풀밭/520219f7e856.jpg — "Dreams of the Green Meadows School" by lavocado@sbcglobal.net (flickr), BY 2.0 — https://www.flickr.com/photos/90809455@N00/5713443533
+- 들판·풀밭/78a6095dc40b.jpg — "Green Meadow Farm, A. Henkel, Prop., Phone 34-F-2, Freehold, Catskill Mts., N. Y." by Boston Public Library (flickr), BY 2.0 — https://www.flickr.com/photos/24029425@N06/6922183632

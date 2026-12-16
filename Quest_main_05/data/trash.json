@@ -1,0 +1,1026 @@
+[
+  {
+    "id": "vid_mxluhg3ebo4g",
+    "folder": "2026-12-13_1213-제목없음-흑백인포그래픽",
+    "title": "제목없음",
+    "style": "mono",
+    "styleName": "흑백 인포그래픽",
+    "topic": "temp",
+    "date": "2026-12-13",
+    "createdAt": 1797166419386,
+    "updatedAt": 1797166460904,
+    "status": "done",
+    "archived": false,
+    "clips": [
+      {
+        "images": [
+          {
+            "id": "codex_mxlr4ykmpb3",
+            "url": "/imagedb/Codex%EC%83%9D%EC%84%B1/cx_mxlr4ykmpb3.png",
+            "kind": "codex",
+            "license": "codex-generated",
+            "creator": "Codex (OpenAI 이미지 생성)",
+            "title": "A sleepy cat dozing on a sunny windowsill next to a steaming coffee cup in the warm afternoon light, no text or logos."
+          }
+        ],
+        "id": "01_00-00_창틀-고양이-표현주의-유화",
+        "file": "scenes/01_00-00_창틀-고양이-표현주의-유화.html",
+        "title": "창틀-고양이-표현주의-유화",
+        "at": 0,
+        "duration": 10.3,
+        "size": 8427,
+        "spec": {
+          "title": "창틀-고양이-표현주의-유화",
+          "layout": "photo",
+          "icons": [
+            "image",
+            "bolt",
+            "search"
+          ],
+          "count": 3,
+          "highlight": 0,
+          "keyword": "표현주의 유화",
+          "zoom": "in",
+          "note": "훅 장면이라 고양이 유화를 크게 보여 주고 켄 번즈 줌인으로 소용돌이치는 붓터치까지 다가가 프롬프트가 만든 결과를 바로 이해시킨다",
+          "useImages": true,
+          "imageQuery": "고양이 유화 창틀 그림",
+          "imagePrompt": "A vivid expressionist oil painting of a cat lounging lazily on a windowsill, with distorted expressive brushstrokes, bold saturated colors, swirling dynamic fur texture, and an abstracted early 20th-century expressionist window frame and background, no text or logos."
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=in"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "46px"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "10.3초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "창틀에서 나른하게 쉬고 있는 고양이를 생동감 넘치는 유화로 그려보세요. 왜곡되고 표현력 있는 붓터치와 대담하고 선명한 색상으로 표현하세요. 고양이의 털은 역동적이고 소용돌이치는 붓터치로 표현하고, 창틀과 배경은 20세기 표현주의 스타일로 추상화하세요."
+      }
+    ],
+    "model": "opus",
+    "engine": "claude",
+    "account": "acc_mxoicuiat586",
+    "purpose": "broll",
+    "startPct": "",
+    "endPct": "",
+    "request": "",
+    "keyword": "",
+    "jobId": "job_mxluhg3ewb31",
+    "totalSec": 17.2,
+    "duration": 10.3,
+    "deletedAt": 1797388125706
+  },
+  {
+    "id": "vid_mxluhg3hzuzq",
+    "folder": "2026-12-13_1213-제목없음-파스텔",
+    "title": "제목없음",
+    "style": "pastel",
+    "styleName": "파스텔",
+    "topic": "temp",
+    "date": "2026-12-13",
+    "createdAt": 1797166419389,
+    "updatedAt": 1797166450111,
+    "status": "done",
+    "archived": false,
+    "clips": [
+      {
+        "images": [
+          {
+            "id": "codex_mxlr4ykmpb3",
+            "url": "/imagedb/Codex%EC%83%9D%EC%84%B1/cx_mxlr4ykmpb3.png",
+            "kind": "codex",
+            "license": "codex-generated",
+            "creator": "Codex (OpenAI 이미지 생성)",
+            "title": "A sleepy cat dozing on a sunny windowsill next to a steaming coffee cup in the warm afternoon light, no text or logos."
+          }
+        ],
+        "id": "01_00-00_창틀-고양이-표현주의-유화",
+        "file": "scenes/01_00-00_창틀-고양이-표현주의-유화.html",
+        "title": "창틀-고양이-표현주의-유화",
+        "at": 0,
+        "duration": 10.3,
+        "size": 8491,
+        "spec": {
+          "title": "창틀-고양이-표현주의-유화",
+          "layout": "photo",
+          "icons": [
+            "image",
+            "bolt",
+            "gear"
+          ],
+          "count": 3,
+          "highlight": 0,
+          "keyword": "표현주의 유화 고양이",
+          "zoom": "in",
+          "note": "훅 장면이라 그림 속 고양이로 천천히 줌인하고, 붓터치·색·배경 추상화 세 요소를 보조 카드로 차례로 띄운다",
+          "useImages": true,
+          "imageQuery": "고양이 창틀 유화 그림",
+          "imagePrompt": "A vivid expressionist oil painting of a cat lounging lazily on a windowsill, with swirling dynamic brushstrokes in its fur, bold saturated colors, and an abstracted distorted window frame and background in early 20th-century expressionist style, no text"
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=in"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "10.3초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "창틀에서 나른하게 쉬고 있는 고양이를 생동감 넘치는 유화로 그려보세요. 왜곡되고 표현력 있는 붓터치와 대담하고 선명한 색상으로 표현하세요. 고양이의 털은 역동적이고 소용돌이치는 붓터치로 표현하고, 창틀과 배경은 20세기 표현주의 스타일로 추상화하세요."
+      }
+    ],
+    "model": "opus",
+    "engine": "claude",
+    "account": "acc_mxoicuiat586",
+    "purpose": "broll",
+    "startPct": "",
+    "endPct": "",
+    "request": "",
+    "keyword": "",
+    "jobId": "job_mxluhg3hpejx",
+    "totalSec": 17.2,
+    "duration": 10.3,
+    "deletedAt": 1797388117539
+  },
+  {
+    "id": "vid_mxluhg3kmr0o",
+    "folder": "2026-12-13_1213-제목없음-퍼플릭",
+    "title": "제목없음",
+    "style": "puplic",
+    "styleName": "퍼플릭",
+    "topic": "temp",
+    "date": "2026-12-13",
+    "createdAt": 1797166419392,
+    "updatedAt": 1797166440228,
+    "status": "done",
+    "archived": false,
+    "clips": [
+      {
+        "images": [
+          {
+            "id": "codex_mxlr4ykmpb3",
+            "url": "/imagedb/Codex%EC%83%9D%EC%84%B1/cx_mxlr4ykmpb3.png",
+            "kind": "codex",
+            "license": "codex-generated",
+            "creator": "Codex (OpenAI 이미지 생성)",
+            "title": "A sleepy cat dozing on a sunny windowsill next to a steaming coffee cup in the warm afternoon light, no text or logos."
+          }
+        ],
+        "id": "01_00-00_창틀-고양이-유화-그리기",
+        "file": "scenes/01_00-00_창틀-고양이-유화-그리기.html",
+        "title": "창틀-고양이-유화-그리기",
+        "at": 0,
+        "duration": 10.3,
+        "size": 8586,
+        "spec": {
+          "title": "창틀-고양이-유화-그리기",
+          "layout": "photo",
+          "icons": [
+            "image",
+            "bolt",
+            "gear"
+          ],
+          "count": 3,
+          "highlight": 0,
+          "keyword": "표현주의 고양이 유화",
+          "zoom": "in",
+          "note": "훅 장면이라 완성된 표현주의 유화 한 장을 크게 보여 준다. 소용돌이치는 털 붓터치 쪽으로 켄 번즈 줌인을 해서 원고의 '역동적인 붓터치'를 눈으로 보이게 하고, 보조 카드 3장으로 이미지·대담한 색·스타일 변환을 짚는다.",
+          "useImages": true,
+          "imageQuery": "고양이 유화 창틀 그림",
+          "imagePrompt": "A vivid expressionist oil painting of a cat lounging lazily on a sunlit windowsill, with distorted, expressive swirling brushstrokes in the fur, bold saturated colors, and an abstracted early 20th-century expressionist window frame and background, no text or logos."
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=in"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "10.3초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "창틀에서 나른하게 쉬고 있는 고양이를 생동감 넘치는 유화로 그려보세요. 왜곡되고 표현력 있는 붓터치와 대담하고 선명한 색상으로 표현하세요. 고양이의 털은 역동적이고 소용돌이치는 붓터치로 표현하고, 창틀과 배경은 20세기 표현주의 스타일로 추상화하세요."
+      }
+    ],
+    "model": "opus",
+    "engine": "claude",
+    "account": "acc_mxoicuiat586",
+    "purpose": "broll",
+    "startPct": "",
+    "endPct": "",
+    "request": "",
+    "keyword": "",
+    "jobId": "job_mxluhg3kwidz",
+    "totalSec": 17.2,
+    "duration": 10.3,
+    "deletedAt": 1797388115914
+  },
+  {
+    "id": "vid_mxotcpxmj3bw",
+    "folder": "2026-12-15_1215-제목없음-파스텔",
+    "title": "제목없음",
+    "style": "pastel",
+    "styleName": "파스텔",
+    "topic": "temp",
+    "date": "2026-12-15",
+    "createdAt": 1797345917770,
+    "updatedAt": 1797345939911,
+    "status": "done",
+    "archived": false,
+    "clips": [
+      {
+        "images": [
+          {
+            "id": "codex_mxlr4ykmpb3",
+            "url": "/imagedb/Codex%EC%83%9D%EC%84%B1/cx_mxlr4ykmpb3.png",
+            "kind": "codex",
+            "license": "codex-generated",
+            "creator": "Codex (OpenAI 이미지 생성)",
+            "title": "A sleepy cat dozing on a sunny windowsill next to a steaming coffee cup in the warm afternoon light, no text or logos."
+          },
+          {
+            "id": "web_297a49179bb9",
+            "url": "/imagedb/%EC%B9%B4%EB%A9%94%EB%9D%BC%C2%B7%EC%98%81%EC%83%81/297a49179bb9.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "Nesster",
+            "landingUrl": "https://www.flickr.com/photos/80682954@N00/9479191394",
+            "title": "RCA CC010 Home Video Camera 1981"
+          },
+          {
+            "id": "web_78a71e792fa2",
+            "url": "/imagedb/%EC%B9%B4%EB%A9%94%EB%9D%BC%C2%B7%EC%98%81%EC%83%81/78a71e792fa2.jpg",
+            "kind": "web",
+            "license": "cc0",
+            "creator": "Wonderlane",
+            "landingUrl": "https://www.flickr.com/photos/71401718@N00/3948827046",
+            "title": "Photographer, videographer, Linda Lane taking a break with the video camera, praying using a white mala, at ruins of the"
+          },
+          {
+            "id": "web_882d766c7d94",
+            "url": "/imagedb/%EC%B9%B4%EB%A9%94%EB%9D%BC%C2%B7%EC%98%81%EC%83%81/882d766c7d94.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "Nesster",
+            "landingUrl": "https://www.flickr.com/photos/80682954@N00/3691764080",
+            "title": "RCA Home Video Camera 1982"
+          }
+        ],
+        "id": "01_00-00_석양-한옥-요가-나무자세",
+        "file": "scenes/01_00-00_석양-한옥-요가-나무자세.html",
+        "title": "석양-한옥-요가-나무자세",
+        "at": 0,
+        "duration": 12,
+        "size": 8975,
+        "spec": {
+          "title": "석양-한옥-요가-나무자세",
+          "layout": "photo",
+          "icons": [
+            "user",
+            "clock",
+            "image",
+            "check"
+          ],
+          "count": 3,
+          "highlight": 0,
+          "keyword": "",
+          "zoom": "in",
+          "note": "노을빛 반야외 한옥 공간에서 나무 자세를 잡은 인물을 풀숏 사진으로 크게 보여 주고, 켄 번즈 줌인으로 평온한 표정과 전통 문양 레깅스로 서서히 다가가 집중감을 준다",
+          "useImages": true,
+          "imageQuery": "요가 노을 한옥 여성",
+          "imagePrompt": "Cinematic hyperrealistic full shot of a Korean woman in her 20s holding a yoga tree pose at sunset on a wooden floor with a yoga mat, in a semi-outdoor space with traditional Korean hanok architecture, her leggings decorated with traditional Korean patterns, slightly sweating with a calm expression, soft natural daylight, no text, no logos."
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=in"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "12초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "A Korean woman in her 20s practicing yoga during sunset, slightly sweating, with a calm expression. She is holding the tree pose. Her leggings are adorned with traditional Korean patterns. 인물) The setting is a semi-outdoor space with a wooden floor and a yoga mat laid out; the interior features traditional Korean design elements. 배경) The camera captures a full shot of her. 카메라) style cinematic, hyperrealism, lighting soft natural daylight. 스타일)"
+      }
+    ],
+    "model": "opus",
+    "engine": "claude",
+    "account": "acc_mxoicuiat586",
+    "purpose": "broll",
+    "startPct": "",
+    "endPct": "",
+    "request": "",
+    "keyword": "",
+    "jobId": "job_mxotcpxmmx1i",
+    "engineUsed": "claude",
+    "fallback": "",
+    "totalSec": 58,
+    "duration": 12,
+    "deletedAt": 1797388104014
+  },
+  {
+    "id": "vid_mxotl59b8t10",
+    "folder": "2026-12-15_1215-제목없음-흑백인포그래픽-v2",
+    "title": "제목없음",
+    "style": "mono",
+    "styleName": "흑백 인포그래픽",
+    "topic": "temp",
+    "date": "2026-12-15",
+    "createdAt": 1797346310879,
+    "updatedAt": 1797346345581,
+    "status": "done",
+    "archived": false,
+    "clips": [
+      {
+        "images": [
+          {
+            "id": "codex_mxlr4ykmpb3",
+            "url": "/imagedb/Codex%EC%83%9D%EC%84%B1/cx_mxlr4ykmpb3.png",
+            "kind": "codex",
+            "license": "codex-generated",
+            "creator": "Codex (OpenAI 이미지 생성)",
+            "title": "A sleepy cat dozing on a sunny windowsill next to a steaming coffee cup in the warm afternoon light, no text or logos."
+          },
+          {
+            "id": "web_297a49179bb9",
+            "url": "/imagedb/%EC%B9%B4%EB%A9%94%EB%9D%BC%C2%B7%EC%98%81%EC%83%81/297a49179bb9.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "Nesster",
+            "landingUrl": "https://www.flickr.com/photos/80682954@N00/9479191394",
+            "title": "RCA CC010 Home Video Camera 1981"
+          },
+          {
+            "id": "web_78a71e792fa2",
+            "url": "/imagedb/%EC%B9%B4%EB%A9%94%EB%9D%BC%C2%B7%EC%98%81%EC%83%81/78a71e792fa2.jpg",
+            "kind": "web",
+            "license": "cc0",
+            "creator": "Wonderlane",
+            "landingUrl": "https://www.flickr.com/photos/71401718@N00/3948827046",
+            "title": "Photographer, videographer, Linda Lane taking a break with the video camera, praying using a white mala, at ruins of the"
+          },
+          {
+            "id": "web_882d766c7d94",
+            "url": "/imagedb/%EC%B9%B4%EB%A9%94%EB%9D%BC%C2%B7%EC%98%81%EC%83%81/882d766c7d94.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "Nesster",
+            "landingUrl": "https://www.flickr.com/photos/80682954@N00/3691764080",
+            "title": "RCA Home Video Camera 1982"
+          }
+        ],
+        "id": "01_00-00_노을-속-나무자세-요가",
+        "file": "scenes/01_00-00_노을-속-나무자세-요가.html",
+        "title": "노을-속-나무자세-요가",
+        "at": 0,
+        "duration": 12,
+        "size": 8809,
+        "spec": {
+          "title": "노을-속-나무자세-요가",
+          "layout": "photo",
+          "icons": [
+            "user",
+            "image",
+            "clock",
+            "bolt"
+          ],
+          "count": 3,
+          "highlight": 0,
+          "keyword": "",
+          "zoom": "in",
+          "note": "훅 장면이라 인물 전신 사진을 켄 번즈 줌인으로 천천히 당겨 나무 자세의 고요한 집중을 바로 보여 준다",
+          "useImages": true,
+          "imageQuery": "요가 여성 노을 한옥",
+          "imagePrompt": "Cinematic hyperrealistic full shot of a Korean woman in her 20s holding the yoga tree pose at sunset on a yoga mat over a wooden floor in a semi-outdoor space with traditional Korean hanok design elements, slightly sweating with a calm expression, wearing leggings with traditional Korean patterns, soft natural daylight, no text or logos."
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=in"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "12초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "A Korean woman in her 20s practicing yoga during sunset, slightly sweating, with a calm expression. She is holding the tree pose. Her leggings are adorned with traditional Korean patterns. 인물) The setting is a semi-outdoor space with a wooden floor and a yoga mat laid out; the interior features traditional Korean design elements. 배경) The camera captures a full shot of her. 카메라) style cinematic, hyperrealism, lighting soft natural daylight. 스타일)"
+      }
+    ],
+    "model": "opus",
+    "engine": "claude",
+    "account": "acc_mxoicuiat586",
+    "purpose": "broll",
+    "startPct": "",
+    "endPct": "",
+    "request": "",
+    "keyword": "",
+    "jobId": "job_mxotl59brv02",
+    "engineUsed": "claude",
+    "fallback": "",
+    "totalSec": 58,
+    "duration": 12,
+    "deletedAt": 1797388102122
+  },
+  {
+    "id": "vid_mxotl59fxy79",
+    "folder": "2026-12-15_1215-제목없음-파스텔-v2",
+    "title": "제목없음",
+    "style": "pastel",
+    "styleName": "파스텔",
+    "topic": "temp",
+    "date": "2026-12-15",
+    "createdAt": 1797346310883,
+    "updatedAt": 1797346335146,
+    "status": "done",
+    "archived": false,
+    "clips": [
+      {
+        "images": [
+          {
+            "id": "codex_mxlr4ykmpb3",
+            "url": "/imagedb/Codex%EC%83%9D%EC%84%B1/cx_mxlr4ykmpb3.png",
+            "kind": "codex",
+            "license": "codex-generated",
+            "creator": "Codex (OpenAI 이미지 생성)",
+            "title": "A sleepy cat dozing on a sunny windowsill next to a steaming coffee cup in the warm afternoon light, no text or logos."
+          },
+          {
+            "id": "web_297a49179bb9",
+            "url": "/imagedb/%EC%B9%B4%EB%A9%94%EB%9D%BC%C2%B7%EC%98%81%EC%83%81/297a49179bb9.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "Nesster",
+            "landingUrl": "https://www.flickr.com/photos/80682954@N00/9479191394",
+            "title": "RCA CC010 Home Video Camera 1981"
+          },
+          {
+            "id": "web_78a71e792fa2",
+            "url": "/imagedb/%EC%B9%B4%EB%A9%94%EB%9D%BC%C2%B7%EC%98%81%EC%83%81/78a71e792fa2.jpg",
+            "kind": "web",
+            "license": "cc0",
+            "creator": "Wonderlane",
+            "landingUrl": "https://www.flickr.com/photos/71401718@N00/3948827046",
+            "title": "Photographer, videographer, Linda Lane taking a break with the video camera, praying using a white mala, at ruins of the"
+          },
+          {
+            "id": "web_882d766c7d94",
+            "url": "/imagedb/%EC%B9%B4%EB%A9%94%EB%9D%BC%C2%B7%EC%98%81%EC%83%81/882d766c7d94.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "Nesster",
+            "landingUrl": "https://www.flickr.com/photos/80682954@N00/3691764080",
+            "title": "RCA Home Video Camera 1982"
+          }
+        ],
+        "id": "01_00-00_노을빛-요가-나무자세",
+        "file": "scenes/01_00-00_노을빛-요가-나무자세.html",
+        "title": "노을빛-요가-나무자세",
+        "at": 0,
+        "duration": 12,
+        "size": 9023,
+        "spec": {
+          "title": "노을빛-요가-나무자세",
+          "layout": "photo",
+          "icons": [
+            "user",
+            "image",
+            "clock"
+          ],
+          "count": 3,
+          "highlight": 0,
+          "keyword": "",
+          "zoom": "in",
+          "useImages": true,
+          "imageQuery": "요가 노을 한옥 여성",
+          "imagePrompt": "Cinematic hyperrealistic full shot of a calm Korean woman in her 20s, lightly sweating, holding the tree yoga pose on a yoga mat on a wooden floor in a semi-outdoor space with traditional Korean hanok design elements, wearing leggings with traditional Korean patterns, warm sunset glow blended with soft natural daylight, no text, no logos.",
+          "note": "후킹 장면이라 인물 전신 사진에 켄 번즈 줌인을 천천히 걸어 고요한 나무자세에 시선을 모으고, 보조 카드 3장으로 인물·노을·한옥 공간을 차례로 보여 준다. DB에 요가 폴더가 없으므로 Codex 생성을 대비해 imagePrompt를 둔다."
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=in"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "12초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "A Korean woman in her 20s practicing yoga during sunset, slightly sweating, with a calm expression. She is holding the tree pose. Her leggings are adorned with traditional Korean patterns. 인물) The setting is a semi-outdoor space with a wooden floor and a yoga mat laid out; the interior features traditional Korean design elements. 배경) The camera captures a full shot of her. 카메라) style cinematic, hyperrealism, lighting soft natural daylight. 스타일)"
+      }
+    ],
+    "model": "opus",
+    "engine": "claude",
+    "account": "acc_mxoicuiat586",
+    "purpose": "broll",
+    "startPct": "",
+    "endPct": "",
+    "request": "",
+    "keyword": "",
+    "jobId": "job_mxotl59ft4vh",
+    "engineUsed": "claude",
+    "fallback": "",
+    "totalSec": 58,
+    "duration": 12,
+    "deletedAt": 1797388099714
+  },
+  {
+    "id": "vid_mxotcpxpowxw",
+    "folder": "2026-12-15_1215-제목없음-퍼플릭",
+    "title": "제목없음",
+    "style": "puplic",
+    "styleName": "퍼플릭",
+    "topic": "temp",
+    "date": "2026-12-15",
+    "createdAt": 1797345917773,
+    "updatedAt": 1797345929053,
+    "status": "done",
+    "archived": false,
+    "clips": [
+      {
+        "images": [
+          {
+            "id": "codex_mxlr4ykmpb3",
+            "url": "/imagedb/Codex%EC%83%9D%EC%84%B1/cx_mxlr4ykmpb3.png",
+            "kind": "codex",
+            "license": "codex-generated",
+            "creator": "Codex (OpenAI 이미지 생성)",
+            "title": "A sleepy cat dozing on a sunny windowsill next to a steaming coffee cup in the warm afternoon light, no text or logos."
+          },
+          {
+            "id": "web_297a49179bb9",
+            "url": "/imagedb/%EC%B9%B4%EB%A9%94%EB%9D%BC%C2%B7%EC%98%81%EC%83%81/297a49179bb9.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "Nesster",
+            "landingUrl": "https://www.flickr.com/photos/80682954@N00/9479191394",
+            "title": "RCA CC010 Home Video Camera 1981"
+          },
+          {
+            "id": "web_78a71e792fa2",
+            "url": "/imagedb/%EC%B9%B4%EB%A9%94%EB%9D%BC%C2%B7%EC%98%81%EC%83%81/78a71e792fa2.jpg",
+            "kind": "web",
+            "license": "cc0",
+            "creator": "Wonderlane",
+            "landingUrl": "https://www.flickr.com/photos/71401718@N00/3948827046",
+            "title": "Photographer, videographer, Linda Lane taking a break with the video camera, praying using a white mala, at ruins of the"
+          },
+          {
+            "id": "web_882d766c7d94",
+            "url": "/imagedb/%EC%B9%B4%EB%A9%94%EB%9D%BC%C2%B7%EC%98%81%EC%83%81/882d766c7d94.jpg",
+            "kind": "web",
+            "license": "by",
+            "creator": "Nesster",
+            "landingUrl": "https://www.flickr.com/photos/80682954@N00/3691764080",
+            "title": "RCA Home Video Camera 1982"
+          }
+        ],
+        "id": "01_00-00_노을-속-나무자세-요가",
+        "file": "scenes/01_00-00_노을-속-나무자세-요가.html",
+        "title": "노을-속-나무자세-요가",
+        "at": 0,
+        "duration": 12,
+        "size": 8859,
+        "spec": {
+          "title": "노을-속-나무자세-요가",
+          "layout": "photo",
+          "icons": [
+            "user",
+            "image",
+            "clock"
+          ],
+          "count": 3,
+          "highlight": 0,
+          "keyword": "",
+          "zoom": "in",
+          "note": "노을빛 반야외 한옥 마루에서 나무 자세로 선 인물을 전신으로 보여 주다가 천천히 줌인해, 차분한 표정과 정적인 균형이 느껴지게 한다",
+          "useImages": true,
+          "imageQuery": "요가 한옥 노을 여성",
+          "imagePrompt": "Cinematic hyperrealistic full shot of a Korean woman in her 20s holding the tree yoga pose on a yoga mat at sunset, slightly sweating with a calm expression, wearing leggings with traditional Korean patterns, in a semi-outdoor hanok-style space with a wooden floor and traditional Korean design elements, soft natural daylight, no text, no logos."
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=in"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "12초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "A Korean woman in her 20s practicing yoga during sunset, slightly sweating, with a calm expression. She is holding the tree pose. Her leggings are adorned with traditional Korean patterns. 인물) The setting is a semi-outdoor space with a wooden floor and a yoga mat laid out; the interior features traditional Korean design elements. 배경) The camera captures a full shot of her. 카메라) style cinematic, hyperrealism, lighting soft natural daylight. 스타일)"
+      }
+    ],
+    "model": "opus",
+    "engine": "claude",
+    "account": "acc_mxoicuiat586",
+    "purpose": "broll",
+    "startPct": "",
+    "endPct": "",
+    "request": "",
+    "keyword": "",
+    "jobId": "job_mxotcpxpabjt",
+    "engineUsed": "claude",
+    "fallback": "",
+    "totalSec": 58,
+    "duration": 12,
+    "deletedAt": 1797388089123
+  },
+  {
+    "id": "vid_mxpi223ceaqy",
+    "folder": "2026-12-16_1216-흥부와-놀부-아이코닉",
+    "title": "흥부와 놀부",
+    "style": "iconic",
+    "styleName": "아이코닉",
+    "topic": "temp",
+    "date": "2026-12-16",
+    "createdAt": 1797387410712,
+    "updatedAt": 1797387945577,
+    "status": "done",
+    "archived": false,
+    "clips": [
+      {
+        "images": [],
+        "id": "01_00-00_다친-제비와-박씨-2막",
+        "file": "scenes/01_00-00_다친-제비와-박씨-2막.html",
+        "title": "다친-제비와-박씨-2막",
+        "at": 0,
+        "duration": 3.5,
+        "size": 8034,
+        "spec": {
+          "title": "다친-제비와-박씨-2막",
+          "layout": "photo",
+          "icons": [
+            "image",
+            "bolt",
+            "search"
+          ],
+          "count": 3,
+          "highlight": 0,
+          "keyword": "다친 제비와 박씨",
+          "zoom": "in",
+          "note": "2막을 여는 훅 장면이다. 처마 밑 새끼 제비 사진을 켄 번즈로 줌인해 사건의 시작에 시선을 모은다.",
+          "useImages": true,
+          "imageQuery": "제비 처마 초가집 봄",
+          "imagePrompt": "A small injured baby swallow sitting under the thatched eaves of a traditional Korean hanok house in spring, soft morning light, no text, no logos."
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=in"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "3.5초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "2막: 다친 제비와 박씨"
+      },
+      {
+        "images": [],
+        "id": "02_00-01_제비-치료하고-박씨-심음",
+        "file": "scenes/02_00-01_제비-치료하고-박씨-심음.html",
+        "title": "제비-치료하고-박씨-심음",
+        "at": 1.5,
+        "duration": 12,
+        "size": 9761,
+        "spec": {
+          "title": "제비-치료하고-박씨-심음",
+          "layout": "flow",
+          "icons": [
+            "user",
+            "check",
+            "cloud",
+            "clock",
+            "bolt",
+            "chart"
+          ],
+          "count": 6,
+          "highlight": 5,
+          "keyword": "박에서 쏟아진 보화",
+          "zoom": "out",
+          "note": "구렁이·부상, 치료, 남쪽으로 날아감, 다음 봄의 박씨, 심기, 박에서 쏟아진 보화를 흐름으로 잇는다. 마지막 보화 단계를 강조한 뒤 줌아웃해 부자가 된 결말 전체를 보여 준다.",
+          "useImages": true,
+          "imageQuery": "박 쌀 금은보화 돈",
+          "imagePrompt": "A giant gourd split in half on a traditional Korean farmyard with rice, gold coins and jewels spilling out, warm light, no text, no logos."
+        },
+        "verdict": "PASS",
+        "checks": [
+          {
+            "id": "zoom",
+            "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+            "ok": true,
+            "detail": "zoom=out"
+          },
+          {
+            "id": "still",
+            "label": "1.5초 이상 멈춤 없음",
+            "ok": true,
+            "detail": "최대 공백 1.20초"
+          },
+          {
+            "id": "number",
+            "label": "화면에 장면 번호 없음",
+            "ok": true,
+            "detail": "없음"
+          },
+          {
+            "id": "safe",
+            "label": "세이프 존(6%) 안",
+            "ok": true,
+            "detail": "모두 안쪽"
+          },
+          {
+            "id": "font",
+            "label": "키워드 글자 크기 ≥ 28px",
+            "ok": true,
+            "detail": "키워드 없음"
+          },
+          {
+            "id": "length",
+            "label": "장면 길이 2.5~14초",
+            "ok": true,
+            "detail": "12초"
+          }
+        ],
+        "status": "review",
+        "memo": "",
+        "version": 1,
+        "paragraph": "해설: 봄이 찾아왔어요. 어느 날 흥부 집 처마 밑에서 구렁이가 새끼 제비를 노리다 제비가 떨어져 다리를 다쳤어요.\n흥부: 아이고, 불쌍해라. 구렁이는 가고 너만 남았구나. 내가 잘 치료해 줄게.\n흥부 아내: 여보, 정성껏 돌봐줘요. 금방 나을 거예요.\n해설: 흥부가 다리를 감싸 주자 제비는 건강해져서 남쪽으로 날아갔어요. 그리고 다음 해 봄, 제비가 입에 박씨 하나를 물고 돌아왔지요.\n흥부: 어서 심어 보자. 큰 박이 열리면 식구들 반찬이라도 되겠지!\n해설: 심은 박씨에서 커다란 박이 열려 둘로 갈라 보니, 그 안에서 쌀과 금은보화, 멋진 집이 쏟아져 나와 흥부네는 큰 부자가 되었어요."
+      }
+    ],
+    "model": "opus",
+    "engine": "claude",
+    "account": "acc_mxoicuiat586",
+    "purpose": "broll",
+    "startPct": "",
+    "endPct": "",
+    "request": "",
+    "keyword": "",
+    "jobId": "job_mxpi223ch0s6",
+    "engineUsed": "claude",
+    "fallback": "",
+    "totalSec": 39.5,
+    "duration": 15.5,
+    "cover": "01_00-00_다친-제비와-박씨-2막",
+    "deletedAt": 1797388079378
+  }
+]

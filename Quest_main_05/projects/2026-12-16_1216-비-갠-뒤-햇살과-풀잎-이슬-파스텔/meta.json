@@ -1,0 +1,311 @@
+{
+  "id": "vid_mxpiktc24aoy",
+  "folder": "2026-12-16_1216-비-갠-뒤-햇살과-풀잎-이슬-파스텔",
+  "title": "비 갠 뒤 햇살과 풀잎 이슬",
+  "style": "pastel",
+  "styleName": "파스텔",
+  "topic": "temp",
+  "date": "2026-12-16",
+  "createdAt": 1797388285826,
+  "updatedAt": 1797388303501,
+  "status": "done",
+  "archived": false,
+  "clips": [
+    {
+      "images": [],
+      "id": "01_00-00_회색-하늘-아래-내리는-비",
+      "file": "scenes/01_00-00_회색-하늘-아래-내리는-비.html",
+      "title": "회색-하늘-아래-내리는-비",
+      "at": 0,
+      "duration": 3.8,
+      "size": 8130,
+      "spec": {
+        "title": "회색-하늘-아래-내리는-비",
+        "layout": "photo",
+        "icons": [
+          "cloud",
+          "clock",
+          "image"
+        ],
+        "count": 3,
+        "highlight": 0,
+        "keyword": "",
+        "zoom": "out",
+        "note": "젖은 풀밭에서 회색 하늘까지 천천히 줌아웃해 하루 종일 조용히 비가 내리는 분위기를 넓게 보여 준다",
+        "useImages": true,
+        "imageQuery": "비 구름 풀밭 하늘",
+        "imagePrompt": "A soft pastel illustration of gentle rain falling from a gray overcast sky onto a quiet wet meadow, muted calm tones, no text, no logos."
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "id": "zoom",
+          "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+          "ok": true,
+          "detail": "zoom=out"
+        },
+        {
+          "id": "still",
+          "label": "1.5초 이상 멈춤 없음",
+          "ok": true,
+          "detail": "최대 공백 1.20초"
+        },
+        {
+          "id": "number",
+          "label": "화면에 장면 번호 없음",
+          "ok": true,
+          "detail": "없음"
+        },
+        {
+          "id": "safe",
+          "label": "세이프 존(6%) 안",
+          "ok": true,
+          "detail": "모두 안쪽"
+        },
+        {
+          "id": "font",
+          "label": "키워드 글자 크기 ≥ 28px",
+          "ok": true,
+          "detail": "키워드 없음"
+        },
+        {
+          "id": "length",
+          "label": "장면 길이 2.5~14초",
+          "ok": true,
+          "detail": "3.8초"
+        }
+      ],
+      "status": "review",
+      "memo": "",
+      "version": 1,
+      "paragraph": "회색 구름 아래, 하루 종일 조용히 비가 내립니다. 풀밭은 젖고 공기는 차분하게 가라앉아 있어요."
+    },
+    {
+      "images": [
+        {
+          "id": "codex_mxlsfiffv5m",
+          "url": "/imagedb/Codex%EC%83%9D%EC%84%B1/cx_mxlsfiffv5m.png",
+          "kind": "codex",
+          "license": "codex-generated",
+          "creator": "Codex (OpenAI 이미지 생성)",
+          "title": "아침 햇살에 비친 이슬이 머금은 지금 바로 딴 colorful한 찐한 색상의 풍성한 여러 과일이 담긴 바구니"
+        }
+      ],
+      "id": "02_00-06_구름-사이로-햇살",
+      "file": "scenes/02_00-06_구름-사이로-햇살.html",
+      "title": "구름-사이로-햇살",
+      "at": 6.3,
+      "duration": 3.5,
+      "size": 8783,
+      "spec": {
+        "title": "구름-사이로-햇살",
+        "layout": "flow",
+        "icons": [
+          "cloud",
+          "bolt",
+          "image",
+          "check"
+        ],
+        "count": 4,
+        "highlight": 3,
+        "keyword": "",
+        "zoom": "pan",
+        "note": "구름이 갈라지고 햇살이 풀밭에 닿기까지를 위에서 아래로 패닝하며 차례로 보여 준다",
+        "useImages": true,
+        "imageQuery": "구름 햇살 하늘 풀밭",
+        "imagePrompt": "A soft pastel painting of gray clouds parting as a single golden sunbeam pours down onto a green meadow, gentle light rays, no text, no logos."
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "id": "zoom",
+          "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+          "ok": true,
+          "detail": "zoom=pan"
+        },
+        {
+          "id": "still",
+          "label": "1.5초 이상 멈춤 없음",
+          "ok": true,
+          "detail": "최대 공백 0.46초"
+        },
+        {
+          "id": "number",
+          "label": "화면에 장면 번호 없음",
+          "ok": true,
+          "detail": "없음"
+        },
+        {
+          "id": "safe",
+          "label": "세이프 존(6%) 안",
+          "ok": true,
+          "detail": "모두 안쪽"
+        },
+        {
+          "id": "font",
+          "label": "키워드 글자 크기 ≥ 28px",
+          "ok": true,
+          "detail": "키워드 없음"
+        },
+        {
+          "id": "length",
+          "label": "장면 길이 2.5~14초",
+          "ok": true,
+          "detail": "3.5초"
+        }
+      ],
+      "status": "review",
+      "memo": "",
+      "version": 1,
+      "paragraph": "그때 구름 사이가 천천히 갈라지고, 한 줄기 햇살이 풀밭 위로 쏟아져 내립니다."
+    },
+    {
+      "images": [],
+      "id": "03_00-11_풀잎-끝-이슬-반짝임",
+      "file": "scenes/03_00-11_풀잎-끝-이슬-반짝임.html",
+      "title": "풀잎-끝-이슬-반짝임",
+      "at": 11.4,
+      "duration": 3.5,
+      "size": 8093,
+      "spec": {
+        "title": "풀잎-끝-이슬-반짝임",
+        "layout": "photo",
+        "icons": [
+          "image",
+          "search",
+          "bolt"
+        ],
+        "count": 3,
+        "highlight": 1,
+        "keyword": "",
+        "zoom": "in",
+        "note": "풀잎 끝 이슬방울로 천천히 줌인해 햇빛에 보석처럼 반짝이는 순간을 클로즈업한다",
+        "useImages": true,
+        "imageQuery": "풀잎 이슬 물방울 햇빛",
+        "imagePrompt": "A soft pastel macro illustration of a grass blade tip holding sparkling dewdrops that glitter like tiny jewels in warm sunlight, blurred green background, no text, no logos."
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "id": "zoom",
+          "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+          "ok": true,
+          "detail": "zoom=in"
+        },
+        {
+          "id": "still",
+          "label": "1.5초 이상 멈춤 없음",
+          "ok": true,
+          "detail": "최대 공백 1.20초"
+        },
+        {
+          "id": "number",
+          "label": "화면에 장면 번호 없음",
+          "ok": true,
+          "detail": "없음"
+        },
+        {
+          "id": "safe",
+          "label": "세이프 존(6%) 안",
+          "ok": true,
+          "detail": "모두 안쪽"
+        },
+        {
+          "id": "font",
+          "label": "키워드 글자 크기 ≥ 28px",
+          "ok": true,
+          "detail": "키워드 없음"
+        },
+        {
+          "id": "length",
+          "label": "장면 길이 2.5~14초",
+          "ok": true,
+          "detail": "3.5초"
+        }
+      ],
+      "status": "review",
+      "memo": "",
+      "version": 1,
+      "paragraph": "빗방울을 머금은 풀잎 끝마다 이슬이 맺히고, 햇빛을 받아 작은 보석처럼 반짝입니다."
+    },
+    {
+      "images": [],
+      "id": "04_00-16_이슬-떨어지고-빛-번짐",
+      "file": "scenes/04_00-16_이슬-떨어지고-빛-번짐.html",
+      "title": "이슬-떨어지고-빛-번짐",
+      "at": 16.9,
+      "duration": 3.7,
+      "size": 7609,
+      "spec": {
+        "title": "이슬-떨어지고-빛-번짐",
+        "layout": "stack",
+        "icons": [
+          "image",
+          "cloud",
+          "check"
+        ],
+        "count": 3,
+        "highlight": 2,
+        "keyword": "",
+        "zoom": "out",
+        "note": "이슬이 굴러 떨어지는 순간에서 줌아웃해 따스한 빛이 들판 가득 번지는 마무리로 이어 간다",
+        "useImages": true,
+        "imageQuery": "들판 햇빛 이슬 풀밭",
+        "imagePrompt": "A soft pastel painting of a single dewdrop rolling off a grass blade in a light breeze while warm golden light spreads across a fresh meadow after the rain, no text, no logos."
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "id": "zoom",
+          "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+          "ok": true,
+          "detail": "zoom=out"
+        },
+        {
+          "id": "still",
+          "label": "1.5초 이상 멈춤 없음",
+          "ok": true,
+          "detail": "최대 공백 1.20초"
+        },
+        {
+          "id": "number",
+          "label": "화면에 장면 번호 없음",
+          "ok": true,
+          "detail": "없음"
+        },
+        {
+          "id": "safe",
+          "label": "세이프 존(6%) 안",
+          "ok": true,
+          "detail": "모두 안쪽"
+        },
+        {
+          "id": "font",
+          "label": "키워드 글자 크기 ≥ 28px",
+          "ok": true,
+          "detail": "키워드 없음"
+        },
+        {
+          "id": "length",
+          "label": "장면 길이 2.5~14초",
+          "ok": true,
+          "detail": "3.7초"
+        }
+      ],
+      "status": "review",
+      "memo": "",
+      "version": 1,
+      "paragraph": "바람이 살짝 불자 이슬 한 방울이 또르르 굴러 떨어지고, 비 갠 들판에 따스한 빛이 가득 번집니다."
+    }
+  ],
+  "model": "opus",
+  "engine": "claude",
+  "account": "acc_mxoicuiat586",
+  "request": "전체 약 30초. 비 오는 회색 하늘 → 구름이 갈라지며 햇살 → 풀잎 끝 이슬이 반짝이는 클로즈업(줌인) → 이슬이 굴러 떨어지고 따스한 빛이 번지는 마무리. 텍스트 없이 그림과 움직임으로만.",
+  "keyword": "",
+  "jobId": "job_mxpiktc2udjk",
+  "engineUsed": "claude",
+  "fallback": "",
+  "totalSec": 23.1,
+  "duration": 14.5
+}

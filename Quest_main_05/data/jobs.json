@@ -1,5 +1,1260 @@
 [
   {
+    "type": "create",
+    "videoId": "vid_mxpits2dfas7",
+    "style": "pastel",
+    "title": "비 갠 뒤 햇살과 풀잎 이슬 30초 사진판 · 파스텔",
+    "input": {
+      "keyword": "",
+      "sceneLen": "7.5",
+      "engine": "claude",
+      "codex": false,
+      "topic": "auto",
+      "styles": [
+        "pastel"
+      ],
+      "script": "회색 구름 아래, 하루 종일 조용히 비가 내립니다. 풀밭은 젖고 공기는 차분하게 가라앉아 있어요.\n\n그때 구름 사이가 천천히 갈라지고, 한 줄기 햇살이 풀밭 위로 쏟아져 내립니다.\n\n빗방울을 머금은 풀잎 끝마다 이슬이 맺히고, 햇빛을 받아 작은 보석처럼 반짝입니다.\n\n바람이 살짝 불자 이슬 한 방울이 또르르 굴러 떨어지고, 비 갠 들판에 따스한 빛이 가득 번집니다.",
+      "title": "비 갠 뒤 햇살과 풀잎 이슬 30초 사진판",
+      "extra": "장면 4개 × 7.5초 = 30초. 모든 장면에 사진을 크게 쓰는 photo 레이아웃 위주로. imageQuery는 장면마다 한국어로: 1) 비 빗방울 흐린 구름 2) 햇살 구름 갈라지 빛 3) 이슬 풀잎 물방울 반짝 4) 풀밭 들판 따스한 빛. 1번 줌아웃, 3번 줌인. 텍스트 없이 그림과 움직임으로만.",
+      "account": "acc_mxoicuiat586"
+    },
+    "id": "job_mxpits2dalb7",
+    "status": "done",
+    "logs": [
+      "[11시 38분 24초] 기획: 원고 205자 → 장면 4개 (6.5자/초 기준)",
+      "[11시 38분 24초] 생성: Claude Code (opus) 호출 중… (scene-writer)",
+      "[11시 38분 44초] 생성: 명세 4개 수신",
+      "[11시 38분 44초] 장면 1/4: photo · 7.5초",
+      "[11시 38분 45초]   이미지 4장: 비·비오는날",
+      "[11시 38분 45초]   ✓ 검증 통과 (1회) — 회색-구름-아래-조용히-내리는-비",
+      "[11시 38분 45초] 장면 2/4: compare · 7.5초",
+      "[11시 38분 45초]   이미지 2장: 햇살·구름",
+      "[11시 38분 45초]   ✓ 검증 통과 (1회) — 구름이-갈라지며-쏟아지는-햇살",
+      "[11시 38분 45초] 장면 3/4: photo · 7.5초",
+      "[11시 38분 45초]   이미지 4장: 풀잎·이슬",
+      "[11시 38분 45초]   ✓ 검증 통과 (1회) — 풀잎-끝에-맺혀-반짝이는-이슬",
+      "[11시 38분 45초] 장면 4/4: photo · 7.5초",
+      "[11시 38분 45초]   이미지 4장: 들판·풀밭",
+      "[11시 38분 45초]   ✓ 검증 통과 (1회) — 이슬이-굴러-떨어지고-빛이-번짐",
+      "[11시 38분 45초] 저장 완료: projects/2026-12-16_1216-비-갠-뒤-햇살과-풀잎-이슬-30초-사진판-파스텔 (클립 4개)",
+      "[11시 38분 45초] 요약: 총 21.0초 · 모델 호출 1회 (20.8초) · 도구 호출 13회 · 검증 재시도 0회 · 토큰 입력 54,039 / 출력 1,828 · 비용 약 $0.2242"
+    ],
+    "createdAt": 1797388704085,
+    "startedAt": 1797388704098,
+    "updatedAt": 1797388725146,
+    "metrics": {
+      "steps": [
+        {
+          "name": "생성",
+          "ms": 20865
+        },
+        {
+          "name": "렌더·검증",
+          "ms": 156
+        },
+        {
+          "name": "저장",
+          "ms": 8
+        }
+      ],
+      "tools": [
+        {
+          "tool": "llm:claude",
+          "ms": 20832,
+          "ok": true
+        },
+        {
+          "tool": "image-search",
+          "ms": 0,
+          "ok": true,
+          "note": "4장"
+        },
+        {
+          "tool": "render",
+          "ms": 2,
+          "ok": true
+        },
+        {
+          "tool": "verify",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "tool": "image-search",
+          "ms": 0,
+          "ok": true,
+          "note": "2장"
+        },
+        {
+          "tool": "render",
+          "ms": 1,
+          "ok": true
+        },
+        {
+          "tool": "verify",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "tool": "image-search",
+          "ms": 0,
+          "ok": true,
+          "note": "4장"
+        },
+        {
+          "tool": "render",
+          "ms": 1,
+          "ok": true
+        },
+        {
+          "tool": "verify",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "tool": "image-search",
+          "ms": 0,
+          "ok": true,
+          "note": "4장"
+        },
+        {
+          "tool": "render",
+          "ms": 1,
+          "ok": true
+        },
+        {
+          "tool": "verify",
+          "ms": 0,
+          "ok": true
+        }
+      ],
+      "llmCalls": 1,
+      "llmMs": 20832,
+      "retries": 0,
+      "fallback": "",
+      "inputTokens": 54039,
+      "outputTokens": 1828,
+      "costUsd": 0.2242482,
+      "totalMs": 21047
+    },
+    "finishedAt": 1797388725149
+  },
+  {
+    "type": "create",
+    "videoId": "vid_mxpilt28e0v8",
+    "style": "pastel",
+    "title": "비 갠 뒤 햇살과 풀잎 이슬 30초 · 파스텔",
+    "input": {
+      "keyword": "",
+      "sceneLen": "7.5",
+      "engine": "claude",
+      "codex": false,
+      "topic": "auto",
+      "styles": [
+        "pastel"
+      ],
+      "script": "회색 구름 아래, 하루 종일 조용히 비가 내립니다. 풀밭은 젖고 공기는 차분하게 가라앉아 있어요.\n\n그때 구름 사이가 천천히 갈라지고, 한 줄기 햇살이 풀밭 위로 쏟아져 내립니다.\n\n빗방울을 머금은 풀잎 끝마다 이슬이 맺히고, 햇빛을 받아 작은 보석처럼 반짝입니다.\n\n바람이 살짝 불자 이슬 한 방울이 또르르 굴러 떨어지고, 비 갠 들판에 따스한 빛이 가득 번집니다.",
+      "title": "비 갠 뒤 햇살과 풀잎 이슬 30초",
+      "extra": "장면 4개 × 7.5초 = 30초. 비 오는 회색 하늘 → 구름이 갈라지며 햇살 → 풀잎 끝 이슬이 반짝이는 클로즈업(줌인) → 이슬이 굴러 떨어지고 따스한 빛이 번지는 마무리. 텍스트 없이 그림과 움직임으로만.",
+      "account": "acc_mxoicuiat586"
+    },
+    "id": "job_mxpilt28h223",
+    "status": "done",
+    "logs": [
+      "[11시 32분 12초] 기획: 원고 205자 → 장면 4개 (6.5자/초 기준)",
+      "[11시 32분 12초] 생성: Claude Code (opus) 호출 중… (scene-writer)",
+      "[11시 32분 28초] 생성: 명세 4개 수신",
+      "[11시 32분 28초] 장면 1/4: photo · 7.5초",
+      "[11시 32분 28초]   ✓ 검증 통과 (1회) — 회색-하늘-아래-비-내림",
+      "[11시 32분 28초] 장면 2/4: compare · 7.5초",
+      "[11시 32분 28초]   이미지 1장: Codex생성",
+      "[11시 32분 28초]   ✓ 검증 통과 (1회) — 구름-갈라지며-햇살",
+      "[11시 32분 28초] 장면 3/4: photo · 7.5초",
+      "[11시 32분 28초]   ✓ 검증 통과 (1회) — 풀잎-끝-이슬-반짝임",
+      "[11시 32분 28초] 장면 4/4: flow · 7.5초",
+      "[11시 32분 28초]   ✓ 검증 통과 (1회) — 이슬-굴러-떨어지고-빛-번짐",
+      "[11시 32분 28초] 저장 완료: projects/2026-12-16_1216-비-갠-뒤-햇살과-풀잎-이슬-30초-파스텔 (클립 4개)",
+      "[11시 32분 28초] 요약: 총 16.5초 · 모델 호출 1회 (16.3초) · 도구 호출 13회 · 검증 재시도 0회 · 토큰 입력 53,951 / 출력 1,231 · 비용 약 $0.2116"
+    ],
+    "createdAt": 1797388332128,
+    "startedAt": 1797388332140,
+    "updatedAt": 1797388348617,
+    "metrics": {
+      "steps": [
+        {
+          "name": "생성",
+          "ms": 16298
+        },
+        {
+          "name": "렌더·검증",
+          "ms": 153
+        },
+        {
+          "name": "저장",
+          "ms": 9
+        }
+      ],
+      "tools": [
+        {
+          "tool": "llm:claude",
+          "ms": 16288,
+          "ok": true
+        },
+        {
+          "tool": "image-search",
+          "ms": 0,
+          "ok": true,
+          "note": "0장"
+        },
+        {
+          "tool": "render",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "tool": "verify",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "tool": "image-search",
+          "ms": 0,
+          "ok": true,
+          "note": "1장"
+        },
+        {
+          "tool": "render",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "tool": "verify",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "tool": "image-search",
+          "ms": 0,
+          "ok": true,
+          "note": "0장"
+        },
+        {
+          "tool": "render",
+          "ms": 1,
+          "ok": true
+        },
+        {
+          "tool": "verify",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "tool": "image-search",
+          "ms": 0,
+          "ok": true,
+          "note": "0장"
+        },
+        {
+          "tool": "render",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "tool": "verify",
+          "ms": 0,
+          "ok": true
+        }
+      ],
+      "llmCalls": 1,
+      "llmMs": 16288,
+      "retries": 0,
+      "fallback": "",
+      "inputTokens": 53951,
+      "outputTokens": 1231,
+      "costUsd": 0.21160420000000002,
+      "totalMs": 16477
+    },
+    "finishedAt": 1797388348621
+  },
+  {
+    "type": "create",
+    "videoId": "vid_mxpiktc24aoy",
+    "style": "pastel",
+    "title": "비 갠 뒤 햇살과 풀잎 이슬 · 파스텔",
+    "input": {
+      "topic": "auto",
+      "codex": false,
+      "keyword": "",
+      "title": "비 갠 뒤 햇살과 풀잎 이슬",
+      "extra": "전체 약 30초. 비 오는 회색 하늘 → 구름이 갈라지며 햇살 → 풀잎 끝 이슬이 반짝이는 클로즈업(줌인) → 이슬이 굴러 떨어지고 따스한 빛이 번지는 마무리. 텍스트 없이 그림과 움직임으로만.",
+      "script": "회색 구름 아래, 하루 종일 조용히 비가 내립니다. 풀밭은 젖고 공기는 차분하게 가라앉아 있어요.\n\n그때 구름 사이가 천천히 갈라지고, 한 줄기 햇살이 풀밭 위로 쏟아져 내립니다.\n\n빗방울을 머금은 풀잎 끝마다 이슬이 맺히고, 햇빛을 받아 작은 보석처럼 반짝입니다.\n\n바람이 살짝 불자 이슬 한 방울이 또르르 굴러 떨어지고, 비 갠 들판에 따스한 빛이 가득 번집니다.",
+      "engine": "claude",
+      "styles": [
+        "pastel"
+      ],
+      "account": "acc_mxoicuiat586"
+    },
+    "id": "job_mxpiktc2udjk",
+    "status": "done",
+    "logs": [
+      "[11시 31분 25초] 기획: 원고 205자 → 장면 4개 (6.5자/초 기준)",
+      "[11시 31분 25초] 생성: Claude Code (opus) 호출 중… (scene-writer)",
+      "[11시 31분 43초] 생성: 명세 4개 수신",
+      "[11시 31분 43초] 장면 1/4: photo · 3.8초",
+      "[11시 31분 43초]   ✓ 검증 통과 (1회) — 회색-하늘-아래-내리는-비",
+      "[11시 31분 43초] 장면 2/4: flow · 3.5초",
+      "[11시 31분 43초]   이미지 1장: Codex생성",
+      "[11시 31분 43초]   ✓ 검증 통과 (1회) — 구름-사이로-햇살",
+      "[11시 31분 43초] 장면 3/4: photo · 3.5초",
+      "[11시 31분 43초]   ✓ 검증 통과 (1회) — 풀잎-끝-이슬-반짝임",
+      "[11시 31분 43초] 장면 4/4: stack · 3.7초",
+      "[11시 31분 43초]   ✓ 검증 통과 (1회) — 이슬-떨어지고-빛-번짐",
+      "[11시 31분 43초] 저장 완료: projects/2026-12-16_1216-비-갠-뒤-햇살과-풀잎-이슬-파스텔 (클립 4개)",
+      "[11시 31분 43초] 요약: 총 17.7초 · 모델 호출 1회 (17.5초) · 도구 호출 13회 · 검증 재시도 0회 · 토큰 입력 53,938 / 출력 1,359 · 비용 약 $0.2141"
+    ],
+    "createdAt": 1797388285826,
+    "startedAt": 1797388285833,
+    "updatedAt": 1797388303510,
+    "metrics": {
+      "steps": [
+        {
+          "name": "생성",
+          "ms": 17522
+        },
+        {
+          "name": "렌더·검증",
+          "ms": 138
+        },
+        {
+          "name": "저장",
+          "ms": 7
+        }
+      ],
+      "tools": [
+        {
+          "tool": "llm:claude",
+          "ms": 17514,
+          "ok": true
+        },
+        {
+          "tool": "image-search",
+          "ms": 0,
+          "ok": true,
+          "note": "0장"
+        },
+        {
+          "tool": "render",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "tool": "verify",
+          "ms": 1,
+          "ok": true
+        },
+        {
+          "tool": "image-search",
+          "ms": 0,
+          "ok": true,
+          "note": "1장"
+        },
+        {
+          "tool": "render",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "tool": "verify",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "tool": "image-search",
+          "ms": 0,
+          "ok": true,
+          "note": "0장"
+        },
+        {
+          "tool": "render",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "tool": "verify",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "tool": "image-search",
+          "ms": 0,
+          "ok": true,
+          "note": "0장"
+        },
+        {
+          "tool": "render",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "tool": "verify",
+          "ms": 0,
+          "ok": true
+        }
+      ],
+      "llmCalls": 1,
+      "llmMs": 17515,
+      "retries": 0,
+      "fallback": "",
+      "inputTokens": 53938,
+      "outputTokens": 1359,
+      "costUsd": 0.2140602,
+      "totalMs": 17677
+    },
+    "finishedAt": 1797388303514
+  },
+  {
+    "type": "create",
+    "videoId": "vid_mxpi223ceaqy",
+    "style": "iconic",
+    "title": "흥부와 놀부 · 아이코닉",
+    "input": {
+      "mode": "broll",
+      "title": "흥부와 놀부",
+      "styles": [
+        "iconic"
+      ],
+      "topic": "auto",
+      "startPct": "",
+      "endPct": "",
+      "script": "\n2막: 다친 제비와 박씨\n\n해설: 봄이 찾아왔어요. 어느 날 흥부 집 처마 밑에서 구렁이가 새끼 제비를 노리다 제비가 떨어져 다리를 다쳤어요.\n흥부: 아이고, 불쌍해라. 구렁이는 가고 너만 남았구나. 내가 잘 치료해 줄게.\n흥부 아내: 여보, 정성껏 돌봐줘요. 금방 나을 거예요.\n해설: 흥부가 다리를 감싸 주자 제비는 건강해져서 남쪽으로 날아갔어요. 그리고 다음 해 봄, 제비가 입에 박씨 하나를 물고 돌아왔지요.\n흥부: 어서 심어 보자. 큰 박이 열리면 식구들 반찬이라도 되겠지!\n해설: 심은 박씨에서 커다란 박이 열려 둘로 갈라 보니, 그 안에서 쌀과 금은보화, 멋진 집이 쏟아져 나와 흥부네는 큰 부자가 되었어요.\n",
+      "guide": "",
+      "extra": "",
+      "engine": "claude",
+      "model": "opus",
+      "timing": "est",
+      "keyword": "",
+      "purpose": "broll",
+      "emphasis": [
+        "hook"
+      ],
+      "shorts": false,
+      "icon3d": false,
+      "useImages": true,
+      "codex": false,
+      "sceneLen": "auto",
+      "account": "acc_mxoicuiat586",
+      "confirmCodex": false,
+      "startSec": 0
+    },
+    "id": "job_mxpi223ch0s6",
+    "status": "done",
+    "logs": [
+      "[11시 16분 50초] 기획: 원고 349자 → 장면 2개 (6.5자/초 기준)",
+      "[11시 16분 50초] 생성: Claude Code (opus) 호출 중… (scene-writer)",
+      "[11시 17분 6초] 생성: 명세 2개 수신",
+      "[11시 17분 6초] 장면 1/2: photo · 3.5초",
+      "[11시 17분 6초]   ✓ 검증 통과 (1회) — 다친-제비와-박씨-2막",
+      "[11시 17분 6초] 장면 2/2: flow · 12초",
+      "[11시 17분 6초]   ✓ 검증 통과 (1회) — 제비-치료하고-박씨-심음",
+      "[11시 17분 6초] 저장 완료: projects/2026-12-16_1216-흥부와-놀부-아이코닉 (클립 2개)",
+      "[11시 17분 6초] 요약: 총 15.8초 · 모델 호출 1회 (15.6초) · 도구 호출 7회 · 검증 재시도 0회 · 토큰 입력 53,952 / 출력 892 · 비용 약 $0.4494"
+    ],
+    "createdAt": 1797387410712,
+    "startedAt": 1797387410722,
+    "updatedAt": 1797387426598,
+    "metrics": {
+      "steps": [
+        {
+          "name": "생성",
+          "ms": 15649
+        },
+        {
+          "name": "렌더·검증",
+          "ms": 179
+        },
+        {
+          "name": "저장",
+          "ms": 9
+        }
+      ],
+      "tools": [
+        {
+          "tool": "llm:claude",
+          "ms": 15640,
+          "ok": true
+        },
+        {
+          "tool": "image-search",
+          "ms": 0,
+          "ok": true,
+          "note": "0장"
+        },
+        {
+          "tool": "render",
+          "ms": 1,
+          "ok": true
+        },
+        {
+          "tool": "verify",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "tool": "image-search",
+          "ms": 0,
+          "ok": true,
+          "note": "0장"
+        },
+        {
+          "tool": "render",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "tool": "verify",
+          "ms": 0,
+          "ok": true
+        }
+      ],
+      "llmCalls": 1,
+      "llmMs": 15640,
+      "retries": 0,
+      "fallback": "",
+      "inputTokens": 53952,
+      "outputTokens": 892,
+      "costUsd": 0.44944799999999996,
+      "totalMs": 15850
+    },
+    "finishedAt": 1797387426603
+  },
+  {
+    "type": "create",
+    "videoId": "vid_mxphmhvmkxdr",
+    "style": "mono",
+    "title": "클로드 코드 스킬 3분 소개 · 흑백 인포그래픽",
+    "input": {
+      "mode": "script",
+      "title": "클로드 코드 스킬 3분 소개",
+      "styles": [
+        "mono"
+      ],
+      "topic": "MCP",
+      "startPct": "",
+      "endPct": "",
+      "script": "클로드 코드의 스킬은 자주 하는 일을 매뉴얼로 묶어 둔 것입니다.\n폴더에 SKILL.md 파일 하나만 두면 필요할 때 자동으로 불러옵니다.\n오늘은 가장 많이 쓰는 스킬 세 가지를 차례로 살펴봅니다.",
+      "guide": "의도 : 입문자가 스킬을 바로 써 보게\n출력 : 3장면 모션 · 흑백 인포그래픽",
+      "extra": "",
+      "engine": "local",
+      "model": "",
+      "timing": "est",
+      "keyword": "",
+      "purpose": "broll",
+      "emphasis": [
+        "hook"
+      ],
+      "shorts": false,
+      "icon3d": false,
+      "useImages": true,
+      "codex": false,
+      "sceneLen": "auto",
+      "account": "acc_mxoicuiat586",
+      "confirmCodex": false,
+      "startSec": 0
+    },
+    "id": "job_mxphmhvmcusc",
+    "status": "done",
+    "logs": [
+      "[11시 4분 44초] 기획: 원고 110자 → 장면 3개 (6.5자/초 기준)",
+      "[11시 4분 44초] 생성: 로컬 엔진 (규칙 기반 연출)",
+      "[11시 4분 44초] 장면 1/3: cards · 3.5초",
+      "[11시 4분 44초]   ✓ 검증 통과 (1회) — 클로드-코드의-스킬은-자주-하는",
+      "[11시 4분 44초] 장면 2/3: flow · 3.5초",
+      "[11시 4분 44초]   ✓ 검증 통과 (1회) — 폴더에-SKILL-md-파일-하나만",
+      "[11시 4분 44초] 장면 3/3: grid · 3.5초",
+      "[11시 4분 44초]   ✓ 검증 통과 (1회) — 오늘은-가장-많이-쓰는-스킬",
+      "[11시 4분 44초] 저장 완료: projects/2026-12-16_1216-클로드-코드-스킬-3분-소개-흑백인포그래픽 (클립 3개)",
+      "[11시 4분 44초] 요약: 총 0.3초 · 모델 호출 0회 · 도구 호출 9회 · 검증 재시도 0회 · 토큰 0 (모델 호출 없음) · 비용 $0"
+    ],
+    "createdAt": 1797386684674,
+    "startedAt": 1797386684685,
+    "updatedAt": 1797386684949,
+    "metrics": {
+      "steps": [
+        {
+          "name": "생성",
+          "ms": 10
+        },
+        {
+          "name": "렌더·검증",
+          "ms": 131
+        },
+        {
+          "name": "저장",
+          "ms": 5
+        }
+      ],
+      "tools": [
+        {
+          "tool": "image-search",
+          "ms": 0,
+          "ok": true,
+          "note": "0장"
+        },
+        {
+          "tool": "render",
+          "ms": 2,
+          "ok": true
+        },
+        {
+          "tool": "verify",
+          "ms": 1,
+          "ok": true
+        },
+        {
+          "tool": "image-search",
+          "ms": 0,
+          "ok": true,
+          "note": "0장"
+        },
+        {
+          "tool": "render",
+          "ms": 2,
+          "ok": true
+        },
+        {
+          "tool": "verify",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "tool": "image-search",
+          "ms": 0,
+          "ok": true,
+          "note": "0장"
+        },
+        {
+          "tool": "render",
+          "ms": 1,
+          "ok": true
+        },
+        {
+          "tool": "verify",
+          "ms": 0,
+          "ok": true
+        }
+      ],
+      "llmCalls": 0,
+      "llmMs": 0,
+      "retries": 0,
+      "fallback": "",
+      "inputTokens": null,
+      "outputTokens": null,
+      "costUsd": null,
+      "totalMs": 263
+    },
+    "finishedAt": 1797386684956
+  },
+  {
+    "type": "create",
+    "videoId": "vid_mxotl59hdb8n",
+    "style": "puplic",
+    "title": "제목없음 · 퍼플릭",
+    "input": {
+      "mode": "script",
+      "title": "제목없음",
+      "styles": [
+        "mono",
+        "pastel",
+        "puplic"
+      ],
+      "topic": "auto",
+      "startPct": "",
+      "endPct": "",
+      "script": "A Korean woman in her 20s practicing yoga during sunset, slightly sweating, with a calm expression. She is holding the tree pose. Her leggings are adorned with traditional Korean patterns. 인물) The setting is a semi-outdoor space with a wooden floor and a yoga mat laid out; the interior features traditional Korean design elements. 배경) The camera captures a full shot of her. 카메라) style cinematic, hyperrealism, lighting soft natural daylight. 스타일)",
+      "guide": "A Korean woman in her 20s practicing yoga during sunset, slightly sweating, with a calm expression. She is holding the tree pose. Her leggings are adorned with traditional Korean patterns. 인물) The setting is a semi-outdoor space with a wooden floor and a yoga mat laid out; the interior features traditional Korean design elements. 배경) The camera captures a full shot of her. 카메라) style cinematic, hyperrealism, lighting soft natural daylight. 스타일)",
+      "extra": "",
+      "engine": "claude",
+      "model": "opus",
+      "timing": "est",
+      "keyword": "",
+      "purpose": "broll",
+      "emphasis": [
+        "hook"
+      ],
+      "shorts": false,
+      "icon3d": false,
+      "useImages": true,
+      "codex": false,
+      "sceneLen": "auto",
+      "account": "acc_mxoicuiat586",
+      "confirmCodex": false,
+      "startSec": 0
+    },
+    "id": "job_mxotl59hddks",
+    "status": "done",
+    "logs": [
+      "[23시 51분 50초] 기획: 원고 448자 → 장면 1개 (6.5자/초 기준)",
+      "[23시 51분 50초] 생성: Claude Code (opus) 호출 중… (scene-writer)",
+      "[23시 52분 2초] 생성: 명세 1개 수신",
+      "[23시 52분 2초] 장면 1/1: photo · 12초",
+      "[23시 52분 2초]   이미지 4장: Codex생성, 카메라·영상",
+      "[23시 52분 2초]   ✓ 검증 통과 (1회) — 노을-속-나무자세-요가",
+      "[23시 52분 2초] 저장 완료: projects/2026-12-15_1215-제목없음-퍼플릭-v2 (클립 1개)",
+      "[23시 52분 2초] 요약: 총 11.4초 · 모델 호출 1회 (11.1초) · 도구 호출 4회 · 검증 재시도 0회 · 토큰 입력 53,925 / 출력 452 · 비용 약 $0.1960"
+    ],
+    "createdAt": 1797346310885,
+    "startedAt": 1797346310892,
+    "updatedAt": 1797346322281,
+    "metrics": {
+      "steps": [
+        {
+          "name": "생성",
+          "ms": 11147
+        },
+        {
+          "name": "렌더·검증",
+          "ms": 212
+        },
+        {
+          "name": "저장",
+          "ms": 15
+        }
+      ],
+      "tools": [
+        {
+          "tool": "llm:claude",
+          "ms": 11135,
+          "ok": true
+        },
+        {
+          "tool": "image-search",
+          "ms": 0,
+          "ok": true,
+          "note": "4장"
+        },
+        {
+          "tool": "render",
+          "ms": 3,
+          "ok": true
+        },
+        {
+          "tool": "verify",
+          "ms": 1,
+          "ok": true
+        }
+      ],
+      "llmCalls": 1,
+      "llmMs": 11135,
+      "retries": 0,
+      "fallback": "",
+      "inputTokens": 53925,
+      "outputTokens": 452,
+      "costUsd": 0.1960034,
+      "totalMs": 11389
+    },
+    "finishedAt": 1797346322288
+  },
+  {
+    "type": "create",
+    "videoId": "vid_mxotl59fxy79",
+    "style": "pastel",
+    "title": "제목없음 · 파스텔",
+    "input": {
+      "mode": "script",
+      "title": "제목없음",
+      "styles": [
+        "mono",
+        "pastel",
+        "puplic"
+      ],
+      "topic": "auto",
+      "startPct": "",
+      "endPct": "",
+      "script": "A Korean woman in her 20s practicing yoga during sunset, slightly sweating, with a calm expression. She is holding the tree pose. Her leggings are adorned with traditional Korean patterns. 인물) The setting is a semi-outdoor space with a wooden floor and a yoga mat laid out; the interior features traditional Korean design elements. 배경) The camera captures a full shot of her. 카메라) style cinematic, hyperrealism, lighting soft natural daylight. 스타일)",
+      "guide": "A Korean woman in her 20s practicing yoga during sunset, slightly sweating, with a calm expression. She is holding the tree pose. Her leggings are adorned with traditional Korean patterns. 인물) The setting is a semi-outdoor space with a wooden floor and a yoga mat laid out; the interior features traditional Korean design elements. 배경) The camera captures a full shot of her. 카메라) style cinematic, hyperrealism, lighting soft natural daylight. 스타일)",
+      "extra": "",
+      "engine": "claude",
+      "model": "opus",
+      "timing": "est",
+      "keyword": "",
+      "purpose": "broll",
+      "emphasis": [
+        "hook"
+      ],
+      "shorts": false,
+      "icon3d": false,
+      "useImages": true,
+      "codex": false,
+      "sceneLen": "auto",
+      "account": "acc_mxoicuiat586",
+      "confirmCodex": false,
+      "startSec": 0
+    },
+    "id": "job_mxotl59ft4vh",
+    "status": "done",
+    "logs": [
+      "[23시 52분 2초] 기획: 원고 448자 → 장면 1개 (6.5자/초 기준)",
+      "[23시 52분 2초] 생성: Claude Code (opus) 호출 중… (scene-writer)",
+      "[23시 52분 15초] 생성: 명세 1개 수신",
+      "[23시 52분 15초] 장면 1/1: photo · 12초",
+      "[23시 52분 15초]   이미지 4장: Codex생성, 카메라·영상",
+      "[23시 52분 15초]   ✓ 검증 통과 (1회) — 노을빛-요가-나무자세",
+      "[23시 52분 15초] 저장 완료: projects/2026-12-15_1215-제목없음-파스텔-v2 (클립 1개)",
+      "[23시 52분 15초] 요약: 총 12.9초 · 모델 호출 1회 (12.7초) · 도구 호출 4회 · 검증 재시도 0회 · 토큰 입력 53,921 / 출력 537 · 비용 약 $0.1977"
+    ],
+    "createdAt": 1797346310883,
+    "startedAt": 1797346322293,
+    "updatedAt": 1797346335154,
+    "metrics": {
+      "steps": [
+        {
+          "name": "생성",
+          "ms": 12723
+        },
+        {
+          "name": "렌더·검증",
+          "ms": 119
+        },
+        {
+          "name": "저장",
+          "ms": 6
+        }
+      ],
+      "tools": [
+        {
+          "tool": "llm:claude",
+          "ms": 12715,
+          "ok": true
+        },
+        {
+          "tool": "image-search",
+          "ms": 0,
+          "ok": true,
+          "note": "4장"
+        },
+        {
+          "tool": "render",
+          "ms": 1,
+          "ok": true
+        },
+        {
+          "tool": "verify",
+          "ms": 1,
+          "ok": true
+        }
+      ],
+      "llmCalls": 1,
+      "llmMs": 12715,
+      "retries": 0,
+      "fallback": "",
+      "inputTokens": 53921,
+      "outputTokens": 537,
+      "costUsd": 0.1976714,
+      "totalMs": 12861
+    },
+    "finishedAt": 1797346335157
+  },
+  {
+    "type": "create",
+    "videoId": "vid_mxotl59b8t10",
+    "style": "mono",
+    "title": "제목없음 · 흑백 인포그래픽",
+    "input": {
+      "mode": "script",
+      "title": "제목없음",
+      "styles": [
+        "mono",
+        "pastel",
+        "puplic"
+      ],
+      "topic": "auto",
+      "startPct": "",
+      "endPct": "",
+      "script": "A Korean woman in her 20s practicing yoga during sunset, slightly sweating, with a calm expression. She is holding the tree pose. Her leggings are adorned with traditional Korean patterns. 인물) The setting is a semi-outdoor space with a wooden floor and a yoga mat laid out; the interior features traditional Korean design elements. 배경) The camera captures a full shot of her. 카메라) style cinematic, hyperrealism, lighting soft natural daylight. 스타일)",
+      "guide": "A Korean woman in her 20s practicing yoga during sunset, slightly sweating, with a calm expression. She is holding the tree pose. Her leggings are adorned with traditional Korean patterns. 인물) The setting is a semi-outdoor space with a wooden floor and a yoga mat laid out; the interior features traditional Korean design elements. 배경) The camera captures a full shot of her. 카메라) style cinematic, hyperrealism, lighting soft natural daylight. 스타일)",
+      "extra": "",
+      "engine": "claude",
+      "model": "opus",
+      "timing": "est",
+      "keyword": "",
+      "purpose": "broll",
+      "emphasis": [
+        "hook"
+      ],
+      "shorts": false,
+      "icon3d": false,
+      "useImages": true,
+      "codex": false,
+      "sceneLen": "auto",
+      "account": "acc_mxoicuiat586",
+      "confirmCodex": false,
+      "startSec": 0
+    },
+    "id": "job_mxotl59brv02",
+    "status": "done",
+    "logs": [
+      "[23시 52분 15초] 기획: 원고 448자 → 장면 1개 (6.5자/초 기준)",
+      "[23시 52분 15초] 생성: Claude Code (opus) 호출 중… (scene-writer)",
+      "[23시 52분 25초] 생성: 명세 1개 수신",
+      "[23시 52분 25초] 장면 1/1: photo · 12초",
+      "[23시 52분 25초]   이미지 4장: Codex생성, 카메라·영상",
+      "[23시 52분 25초]   ✓ 검증 통과 (1회) — 노을-속-나무자세-요가",
+      "[23시 52분 25초] 저장 완료: projects/2026-12-15_1215-제목없음-흑백인포그래픽-v2 (클립 1개)",
+      "[23시 52분 25초] 요약: 총 10.4초 · 모델 호출 1회 (10.3초) · 도구 호출 4회 · 검증 재시도 0회 · 토큰 입력 53,936 / 출력 440 · 비용 약 $0.1959"
+    ],
+    "createdAt": 1797346310879,
+    "startedAt": 1797346335173,
+    "updatedAt": 1797346345592,
+    "metrics": {
+      "steps": [
+        {
+          "name": "생성",
+          "ms": 10310
+        },
+        {
+          "name": "렌더·검증",
+          "ms": 92
+        },
+        {
+          "name": "저장",
+          "ms": 9
+        }
+      ],
+      "tools": [
+        {
+          "tool": "llm:claude",
+          "ms": 10300,
+          "ok": true
+        },
+        {
+          "tool": "image-search",
+          "ms": 0,
+          "ok": true,
+          "note": "4장"
+        },
+        {
+          "tool": "render",
+          "ms": 1,
+          "ok": true
+        },
+        {
+          "tool": "verify",
+          "ms": 1,
+          "ok": true
+        }
+      ],
+      "llmCalls": 1,
+      "llmMs": 10300,
+      "retries": 0,
+      "fallback": "",
+      "inputTokens": 53936,
+      "outputTokens": 440,
+      "costUsd": 0.19585139999999998,
+      "totalMs": 10419
+    },
+    "finishedAt": 1797346345597
+  },
+  {
+    "type": "create",
+    "videoId": "vid_mxotcpxpowxw",
+    "style": "puplic",
+    "title": "제목없음 · 퍼플릭",
+    "input": {
+      "mode": "script",
+      "title": "제목없음",
+      "styles": [
+        "mono",
+        "pastel",
+        "puplic"
+      ],
+      "topic": "auto",
+      "startPct": "",
+      "endPct": "",
+      "script": "A Korean woman in her 20s practicing yoga during sunset, slightly sweating, with a calm expression. She is holding the tree pose. Her leggings are adorned with traditional Korean patterns. 인물) The setting is a semi-outdoor space with a wooden floor and a yoga mat laid out; the interior features traditional Korean design elements. 배경) The camera captures a full shot of her. 카메라) style cinematic, hyperrealism, lighting soft natural daylight. 스타일)",
+      "guide": "",
+      "extra": "",
+      "engine": "claude",
+      "model": "opus",
+      "timing": "est",
+      "keyword": "",
+      "purpose": "broll",
+      "emphasis": [
+        "hook"
+      ],
+      "shorts": false,
+      "icon3d": false,
+      "useImages": true,
+      "codex": false,
+      "sceneLen": "auto",
+      "account": "acc_mxoicuiat586",
+      "confirmCodex": false,
+      "startSec": 0
+    },
+    "id": "job_mxotcpxpabjt",
+    "status": "done",
+    "logs": [
+      "[23시 45분 17초] 기획: 원고 448자 → 장면 1개 (6.5자/초 기준)",
+      "[23시 45분 17초] 생성: Claude Code (opus) 호출 중… (scene-writer)",
+      "[23시 45분 28초] 생성: 명세 1개 수신",
+      "[23시 45분 28초] 장면 1/1: photo · 12초",
+      "[23시 45분 29초]   이미지 4장: Codex생성, 카메라·영상",
+      "[23시 45분 29초]   ✓ 검증 통과 (1회) — 노을-속-나무자세-요가",
+      "[23시 45분 29초] 저장 완료: projects/2026-12-15_1215-제목없음-퍼플릭 (클립 1개)",
+      "[23시 45분 29초] 요약: 총 11.3초 · 모델 호출 1회 (11.1초) · 도구 호출 4회 · 검증 재시도 0회 · 토큰 입력 53,764 / 출력 513 · 비용 약 $0.4404"
+    ],
+    "createdAt": 1797345917773,
+    "startedAt": 1797345917795,
+    "updatedAt": 1797345929065,
+    "metrics": {
+      "steps": [
+        {
+          "name": "생성",
+          "ms": 11064
+        },
+        {
+          "name": "렌더·검증",
+          "ms": 151
+        },
+        {
+          "name": "저장",
+          "ms": 5
+        }
+      ],
+      "tools": [
+        {
+          "tool": "llm:claude",
+          "ms": 11053,
+          "ok": true
+        },
+        {
+          "tool": "image-search",
+          "ms": 0,
+          "ok": true,
+          "note": "4장"
+        },
+        {
+          "tool": "render",
+          "ms": 0,
+          "ok": true
+        },
+        {
+          "tool": "verify",
+          "ms": 1,
+          "ok": true
+        }
+      ],
+      "llmCalls": 1,
+      "llmMs": 11053,
+      "retries": 0,
+      "fallback": "",
+      "inputTokens": 53764,
+      "outputTokens": 513,
+      "costUsd": 0.440364,
+      "totalMs": 11264
+    },
+    "finishedAt": 1797345929069
+  },
+  {
+    "type": "create",
+    "videoId": "vid_mxotcpxmj3bw",
+    "style": "pastel",
+    "title": "제목없음 · 파스텔",
+    "input": {
+      "mode": "script",
+      "title": "제목없음",
+      "styles": [
+        "mono",
+        "pastel",
+        "puplic"
+      ],
+      "topic": "auto",
+      "startPct": "",
+      "endPct": "",
+      "script": "A Korean woman in her 20s practicing yoga during sunset, slightly sweating, with a calm expression. She is holding the tree pose. Her leggings are adorned with traditional Korean patterns. 인물) The setting is a semi-outdoor space with a wooden floor and a yoga mat laid out; the interior features traditional Korean design elements. 배경) The camera captures a full shot of her. 카메라) style cinematic, hyperrealism, lighting soft natural daylight. 스타일)",
+      "guide": "",
+      "extra": "",
+      "engine": "claude",
+      "model": "opus",
+      "timing": "est",
+      "keyword": "",
+      "purpose": "broll",
+      "emphasis": [
+        "hook"
+      ],
+      "shorts": false,
+      "icon3d": false,
+      "useImages": true,
+      "codex": false,
+      "sceneLen": "auto",
+      "account": "acc_mxoicuiat586",
+      "confirmCodex": false,
+      "startSec": 0
+    },
+    "id": "job_mxotcpxmmx1i",
+    "status": "done",
+    "logs": [
+      "[23시 45분 29초] 기획: 원고 448자 → 장면 1개 (6.5자/초 기준)",
+      "[23시 45분 29초] 생성: Claude Code (opus) 호출 중… (scene-writer)",
+      "[23시 45분 39초] 생성: 명세 1개 수신",
+      "[23시 45분 39초] 장면 1/1: photo · 12초",
+      "[23시 45분 39초]   이미지 4장: Codex생성, 카메라·영상",
+      "[23시 45분 39초]   ✓ 검증 통과 (1회) — 석양-한옥-요가-나무자세",
+      "[23시 45분 39초] 저장 완료: projects/2026-12-15_1215-제목없음-파스텔 (클립 1개)",
+      "[23시 45분 39초] 요약: 총 10.9초 · 모델 호출 1회 (10.7초) · 도구 호출 4회 · 검증 재시도 0회 · 토큰 입력 53,760 / 출력 478 · 비용 약 $0.1952"
+    ],
+    "createdAt": 1797345917770,
+    "startedAt": 1797345929072,
+    "updatedAt": 1797345939923,
+    "metrics": {
+      "steps": [
+        {
+          "name": "생성",
+          "ms": 10737
+        },
+        {
+          "name": "렌더·검증",
+          "ms": 95
+        },
+        {
+          "name": "저장",
+          "ms": 8
+        }
+      ],
+      "tools": [
+        {
+          "tool": "llm:claude",
+          "ms": 10727,
+          "ok": true
+        },
+        {
+          "tool": "image-search",
+          "ms": 0,
+          "ok": true,
+          "note": "4장"
+        },
+        {
+          "tool": "render",
+          "ms": 2,
+          "ok": true
+        },
+        {
+          "tool": "verify",
+          "ms": 2,
+          "ok": true
+        }
+      ],
+      "llmCalls": 1,
+      "llmMs": 10727,
+      "retries": 0,
+      "fallback": "",
+      "inputTokens": 53760,
+      "outputTokens": 478,
+      "costUsd": 0.1952034,
+      "totalMs": 10851
+    },
+    "finishedAt": 1797345939926
+  },
+  {
+    "type": "create",
+    "videoId": "vid_mxotcpxg6v69",
+    "style": "mono",
+    "title": "제목없음 · 흑백 인포그래픽",
+    "input": {
+      "mode": "script",
+      "title": "제목없음",
+      "styles": [
+        "mono",
+        "pastel",
+        "puplic"
+      ],
+      "topic": "auto",
+      "startPct": "",
+      "endPct": "",
+      "script": "A Korean woman in her 20s practicing yoga during sunset, slightly sweating, with a calm expression. She is holding the tree pose. Her leggings are adorned with traditional Korean patterns. 인물) The setting is a semi-outdoor space with a wooden floor and a yoga mat laid out; the interior features traditional Korean design elements. 배경) The camera captures a full shot of her. 카메라) style cinematic, hyperrealism, lighting soft natural daylight. 스타일)",
+      "guide": "",
+      "extra": "",
+      "engine": "claude",
+      "model": "opus",
+      "timing": "est",
+      "keyword": "",
+      "purpose": "broll",
+      "emphasis": [
+        "hook"
+      ],
+      "shorts": false,
+      "icon3d": false,
+      "useImages": true,
+      "codex": false,
+      "sceneLen": "auto",
+      "account": "acc_mxoicuiat586",
+      "confirmCodex": false,
+      "startSec": 0
+    },
+    "id": "job_mxotcpxgwf95",
+    "status": "done",
+    "logs": [
+      "[23시 45분 39초] 기획: 원고 448자 → 장면 1개 (6.5자/초 기준)",
+      "[23시 45분 39초] 생성: Claude Code (opus) 호출 중… (scene-writer)",
+      "[23시 45분 51초] 생성: 명세 1개 수신",
+      "[23시 45분 51초] 장면 1/1: photo · 12초",
+      "[23시 45분 51초]   이미지 4장: Codex생성, 카메라·영상",
+      "[23시 45분 51초]   ✓ 검증 통과 (1회) — 노을-속-나무자세-요가",
+      "[23시 45분 51초] 저장 완료: projects/2026-12-15_1215-제목없음-흑백인포그래픽 (클립 1개)",
+      "[23시 45분 51초] 요약: 총 11.7초 · 모델 호출 1회 (11.5초) · 도구 호출 4회 · 검증 재시도 0회 · 토큰 입력 53,775 / 출력 500 · 비용 약 $0.1958"
+    ],
+    "createdAt": 1797345917764,
+    "startedAt": 1797345939930,
+    "updatedAt": 1797345951600,
+    "metrics": {
+      "steps": [
+        {
+          "name": "생성",
+          "ms": 11508
+        },
+        {
+          "name": "렌더·검증",
+          "ms": 137
+        },
+        {
+          "name": "저장",
+          "ms": 10
+        }
+      ],
+      "tools": [
+        {
+          "tool": "llm:claude",
+          "ms": 11498,
+          "ok": true
+        },
+        {
+          "tool": "image-search",
+          "ms": 0,
+          "ok": true,
+          "note": "4장"
+        },
+        {
+          "tool": "render",
+          "ms": 1,
+          "ok": true
+        },
+        {
+          "tool": "verify",
+          "ms": 2,
+          "ok": true
+        }
+      ],
+      "llmCalls": 1,
+      "llmMs": 11498,
+      "retries": 0,
+      "fallback": "",
+      "inputTokens": 53775,
+      "outputTokens": 500,
+      "costUsd": 0.1957634,
+      "totalMs": 11669
+    },
+    "finishedAt": 1797345951606
+  },
+  {
     "type": "art",
     "artId": "2026-12-15_할머니사진_26년10월",
     "title": "사진 → 그림 · 할머니사진_26년10월",

@@ -17,6 +17,5 @@ data/usage.json
 art/*
 !art/.gitkeep
 
-# 실행 파일 · 빌드 중간 파일 (npm run build:exe 로 다시 만든다)
-*.exe
+# 빌드 중간 파일 (실행 파일 SorexStudio.exe 는 배포용으로 올린다)
 build/

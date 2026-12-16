@@ -7,10 +7,15 @@
 | 문서 | 내용 |
 |---|---|
 | [PRD.md](PRD.md) | 문제 정의 · 타겟 유저 · 워크플로(에이전트 판단 / 도구 처리) · 도구 계획과 권한 · 사람 개입 지점 · 수용 기준 · MVP · 화면 |
-| [docs/소렉스튜디오_구성도.html](docs/소렉스튜디오_구성도.html) ([바로 보기](https://htmlpreview.github.io/?https://github.com/sorek-charlie/AIFFEL-Quest/blob/main/Quest_main_05/docs/%EC%86%8C%EB%A0%89%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4_%EA%B5%AC%EC%84%B1%EB%8F%84.html)) | 한 장 구성도: 에이전트 · 하네스 흐름(오케스트레이터 → 생성 담당 → 렌더러 → 검증자 → 저장), 수정 요청 루프, 편집 기억, 에이전트 5부품, 결정적 vs 비결정적 |
+| [docs/소렉스튜디오_구성도.html (바로 보기)](https://htmlpreview.github.io/?https://github.com/sorek-charlie/AIFFEL-Quest/blob/main/Quest_main_05/docs/%EC%86%8C%EB%A0%89%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4_%EA%B5%AC%EC%84%B1%EB%8F%84.html) | 한 장 구성도: 에이전트 · 하네스 흐름(오케스트레이터 → 생성 담당 → 렌더러 → 검증자 → 저장), 수정 요청 루프, 편집 기억, 에이전트 5부품, 결정적 vs 비결정적 |
 | [docs/평가결과.md](docs/평가결과.md) | 대표 시나리오 6개의 완료율 · 검증 통과율 · 시간 · 토큰/비용, 실패 사례 (`npm run eval`) |
 | [docs/배포안내.md](docs/배포안내.md) | 실행 모드 4종(local · tunnel · api · demo), 공개 모드에서 막는 것, 배포 순서, 실행 파일 |
-| 배포 URL | (배포 후 여기에 적습니다) |
+| 배포 · 실행 파일 | [SorexStudio.exe](https://github.com/sorek-charlie/AIFFEL-Quest/raw/main/Quest_main_05/SorexStudio.exe) — 서버에 따로 배포하지 않고 실행 파일로 보여 줍니다. 저장소의 `Quest_main_05` 폴더를 받아 그 안에서 `SorexStudio.exe`를 더블클릭하면 서버가 켜지고 브라우저가 http://localhost:4545 로 열립니다(Windows, Node.js 설치 불필요). |
+
+## 구성도
+[![소렉스튜디오 — 에이전트 · 하네스 구성도](docs/captures/00_구성도.png)](https://htmlpreview.github.io/?https://github.com/sorek-charlie/AIFFEL-Quest/blob/main/Quest_main_05/docs/%EC%86%8C%EB%A0%89%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4_%EA%B5%AC%EC%84%B1%EB%8F%84.html)
+
+그림을 누르면 구성도 HTML(`docs/소렉스튜디오_구성도.html`)이 브라우저에서 바로 열립니다.
 
 ## 화면 캡처
 | | |

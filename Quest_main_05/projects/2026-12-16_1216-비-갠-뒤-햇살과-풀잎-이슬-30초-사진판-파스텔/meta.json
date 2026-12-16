@@ -1,0 +1,431 @@
+{
+  "id": "vid_mxpits2dfas7",
+  "folder": "2026-12-16_1216-비-갠-뒤-햇살과-풀잎-이슬-30초-사진판-파스텔",
+  "title": "비 갠 뒤 햇살과 풀잎 이슬 30초 사진판",
+  "style": "pastel",
+  "styleName": "파스텔",
+  "topic": "temp",
+  "date": "2026-12-16",
+  "createdAt": 1797388704085,
+  "updatedAt": 1797388725131,
+  "status": "done",
+  "archived": false,
+  "clips": [
+    {
+      "images": [
+        {
+          "id": "web_15ea94e62e23",
+          "url": "/imagedb/%EB%B9%84%C2%B7%EB%B9%84%EC%98%A4%EB%8A%94%EB%82%A0/15ea94e62e23.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "Launchyourgenius",
+          "landingUrl": "https://www.flickr.com/photos/119832688@N08/13013805043",
+          "title": "Rain drops on my garden!"
+        },
+        {
+          "id": "web_1932a5766e81",
+          "url": "/imagedb/%EB%B9%84%C2%B7%EB%B9%84%EC%98%A4%EB%8A%94%EB%82%A0/1932a5766e81.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "steve.garner32",
+          "landingUrl": "https://www.flickr.com/photos/22032337@N02/8416864736",
+          "title": "Rain drops"
+        },
+        {
+          "id": "web_25e8f1e54223",
+          "url": "/imagedb/%EB%B9%84%C2%B7%EB%B9%84%EC%98%A4%EB%8A%94%EB%82%A0/25e8f1e54223.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "James P. Mann",
+          "landingUrl": "https://www.flickr.com/photos/22979102@N04/9371788563",
+          "title": "Rain Drops Hanging From Branch"
+        },
+        {
+          "id": "web_38ae7ee5dbf5",
+          "url": "/imagedb/%EB%B9%84%C2%B7%EB%B9%84%EC%98%A4%EB%8A%94%EB%82%A0/38ae7ee5dbf5.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "joka2000",
+          "landingUrl": "https://www.flickr.com/photos/77585122@N00/145404469",
+          "title": "Rain-drops and seeds"
+        }
+      ],
+      "id": "01_00-00_회색-구름-아래-조용히-내리는-비",
+      "file": "scenes/01_00-00_회색-구름-아래-조용히-내리는-비.html",
+      "title": "회색-구름-아래-조용히-내리는-비",
+      "at": 0,
+      "duration": 7.5,
+      "size": 8643,
+      "spec": {
+        "title": "회색-구름-아래-조용히-내리는-비",
+        "layout": "photo",
+        "icons": [
+          "cloud",
+          "clock",
+          "image"
+        ],
+        "count": 3,
+        "highlight": -1,
+        "keyword": "",
+        "zoom": "out",
+        "useImages": true,
+        "imageQuery": "비 빗방울 흐린 구름",
+        "imagePrompt": "Soft pastel scene of gentle steady rain falling from heavy gray clouds over a quiet wet meadow, calm muted atmosphere, no text, no logos.",
+        "note": "빗방울 클로즈업에서 줌아웃해 흐린 하늘 아래 젖은 풀밭 전체의 가라앉은 분위기를 드러낸다."
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "id": "zoom",
+          "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+          "ok": true,
+          "detail": "zoom=out"
+        },
+        {
+          "id": "still",
+          "label": "1.5초 이상 멈춤 없음",
+          "ok": true,
+          "detail": "최대 공백 1.20초"
+        },
+        {
+          "id": "number",
+          "label": "화면에 장면 번호 없음",
+          "ok": true,
+          "detail": "없음"
+        },
+        {
+          "id": "safe",
+          "label": "세이프 존(6%) 안",
+          "ok": true,
+          "detail": "모두 안쪽"
+        },
+        {
+          "id": "font",
+          "label": "키워드 글자 크기 ≥ 28px",
+          "ok": true,
+          "detail": "키워드 없음"
+        },
+        {
+          "id": "length",
+          "label": "장면 길이 2.5~14초",
+          "ok": true,
+          "detail": "7.5초"
+        }
+      ],
+      "status": "review",
+      "memo": "",
+      "version": 1,
+      "paragraph": "회색 구름 아래, 하루 종일 조용히 비가 내립니다. 풀밭은 젖고 공기는 차분하게 가라앉아 있어요."
+    },
+    {
+      "images": [
+        {
+          "id": "web_0bb9319ba0c8",
+          "url": "/imagedb/%ED%96%87%EC%82%B4%C2%B7%EA%B5%AC%EB%A6%84/0bb9319ba0c8.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "theharv58",
+          "landingUrl": "https://www.flickr.com/photos/23775118@N06/42326673132",
+          "title": "sunbeams through clouds"
+        },
+        {
+          "id": "web_51f22c6cc9ba",
+          "url": "/imagedb/%ED%96%87%EC%82%B4%C2%B7%EA%B5%AC%EB%A6%84/51f22c6cc9ba.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "Bernd Thaller",
+          "landingUrl": "https://www.flickr.com/photos/44296132@N06/25782909758",
+          "title": "Sun Breaks through the Clouds"
+        }
+      ],
+      "id": "02_00-06_구름이-갈라지며-쏟아지는-햇살",
+      "file": "scenes/02_00-06_구름이-갈라지며-쏟아지는-햇살.html",
+      "title": "구름이-갈라지며-쏟아지는-햇살",
+      "at": 6.3,
+      "duration": 7.5,
+      "size": 8094,
+      "spec": {
+        "title": "구름이-갈라지며-쏟아지는-햇살",
+        "layout": "compare",
+        "icons": [
+          "cloud",
+          "bolt",
+          "image"
+        ],
+        "count": 2,
+        "highlight": 1,
+        "keyword": "",
+        "zoom": "in",
+        "useImages": true,
+        "imageQuery": "햇살 구름 갈라지 빛",
+        "imagePrompt": "Pastel landscape where gray clouds slowly part and a single beam of warm sunlight pours down onto a green meadow, no text, no logos.",
+        "note": "흐린 하늘(앞)과 햇살이 비치는 하늘(뒤)을 나란히 두고, 결론 쪽인 햇살 패널을 강조해 줌인한다. 연속으로 사진만 쓰지 않도록 레이아웃을 바꿨다."
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "id": "zoom",
+          "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+          "ok": true,
+          "detail": "zoom=in"
+        },
+        {
+          "id": "still",
+          "label": "1.5초 이상 멈춤 없음",
+          "ok": true,
+          "detail": "최대 공백 1.20초"
+        },
+        {
+          "id": "number",
+          "label": "화면에 장면 번호 없음",
+          "ok": true,
+          "detail": "없음"
+        },
+        {
+          "id": "safe",
+          "label": "세이프 존(6%) 안",
+          "ok": true,
+          "detail": "모두 안쪽"
+        },
+        {
+          "id": "font",
+          "label": "키워드 글자 크기 ≥ 28px",
+          "ok": true,
+          "detail": "키워드 없음"
+        },
+        {
+          "id": "length",
+          "label": "장면 길이 2.5~14초",
+          "ok": true,
+          "detail": "7.5초"
+        }
+      ],
+      "status": "review",
+      "memo": "",
+      "version": 1,
+      "paragraph": "그때 구름 사이가 천천히 갈라지고, 한 줄기 햇살이 풀밭 위로 쏟아져 내립니다."
+    },
+    {
+      "images": [
+        {
+          "id": "web_19bbd13b731b",
+          "url": "/imagedb/%ED%92%80%EC%9E%8E%C2%B7%EC%9D%B4%EC%8A%AC/19bbd13b731b.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "jenny downing",
+          "landingUrl": "https://www.flickr.com/photos/7941044@N06/8691437509",
+          "title": "dandelion [ˈdandɪlʌɪən]"
+        },
+        {
+          "id": "web_35ee2c8a6030",
+          "url": "/imagedb/%ED%92%80%EC%9E%8E%C2%B7%EC%9D%B4%EC%8A%AC/35ee2c8a6030.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "alcides OTA",
+          "landingUrl": "https://www.flickr.com/photos/41032277@N07/3778057508",
+          "title": "Iluminação Natural"
+        },
+        {
+          "id": "web_4493a61e2876",
+          "url": "/imagedb/%ED%92%80%EC%9E%8E%C2%B7%EC%9D%B4%EC%8A%AC/4493a61e2876.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "*suika *",
+          "landingUrl": "https://www.flickr.com/photos/14376024@N00/178808500",
+          "title": "Rain 2"
+        },
+        {
+          "id": "web_570a6908c5bb",
+          "url": "/imagedb/%ED%92%80%EC%9E%8E%C2%B7%EC%9D%B4%EC%8A%AC/570a6908c5bb.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "tarotastic",
+          "landingUrl": "https://www.flickr.com/photos/30674396@N00/228103079",
+          "title": "The Grass Is Always Greener...."
+        }
+      ],
+      "id": "03_00-11_풀잎-끝에-맺혀-반짝이는-이슬",
+      "file": "scenes/03_00-11_풀잎-끝에-맺혀-반짝이는-이슬.html",
+      "title": "풀잎-끝에-맺혀-반짝이는-이슬",
+      "at": 11.4,
+      "duration": 7.5,
+      "size": 8539,
+      "spec": {
+        "title": "풀잎-끝에-맺혀-반짝이는-이슬",
+        "layout": "photo",
+        "icons": [
+          "image",
+          "search",
+          "bolt"
+        ],
+        "count": 3,
+        "highlight": 1,
+        "keyword": "",
+        "zoom": "in",
+        "useImages": true,
+        "imageQuery": "이슬 풀잎 물방울 반짝",
+        "imagePrompt": "Pastel macro view of tiny dew drops on the tips of grass blades sparkling like little jewels in fresh sunlight, no text, no logos.",
+        "note": "풀잎 끝 이슬 방울로 천천히 줌인해 보석처럼 반짝이는 순간을 가까이에서 보여 준다."
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "id": "zoom",
+          "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+          "ok": true,
+          "detail": "zoom=in"
+        },
+        {
+          "id": "still",
+          "label": "1.5초 이상 멈춤 없음",
+          "ok": true,
+          "detail": "최대 공백 1.20초"
+        },
+        {
+          "id": "number",
+          "label": "화면에 장면 번호 없음",
+          "ok": true,
+          "detail": "없음"
+        },
+        {
+          "id": "safe",
+          "label": "세이프 존(6%) 안",
+          "ok": true,
+          "detail": "모두 안쪽"
+        },
+        {
+          "id": "font",
+          "label": "키워드 글자 크기 ≥ 28px",
+          "ok": true,
+          "detail": "키워드 없음"
+        },
+        {
+          "id": "length",
+          "label": "장면 길이 2.5~14초",
+          "ok": true,
+          "detail": "7.5초"
+        }
+      ],
+      "status": "review",
+      "memo": "",
+      "version": 1,
+      "paragraph": "빗방울을 머금은 풀잎 끝마다 이슬이 맺히고, 햇빛을 받아 작은 보석처럼 반짝입니다."
+    },
+    {
+      "images": [
+        {
+          "id": "web_048ef24d1825",
+          "url": "/imagedb/%EB%93%A4%ED%8C%90%C2%B7%ED%92%80%EB%B0%AD/048ef24d1825.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "Horia Varlan",
+          "landingUrl": "https://www.flickr.com/photos/10361931@N06/5245030612",
+          "title": "Green meadow surrounded by high peaks"
+        },
+        {
+          "id": "web_2b8141af51a0",
+          "url": "/imagedb/%EB%93%A4%ED%8C%90%C2%B7%ED%92%80%EB%B0%AD/2b8141af51a0.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "OregonDOT",
+          "landingUrl": "https://www.flickr.com/photos/28364885@N02/50345857702",
+          "title": "Green meadow"
+        },
+        {
+          "id": "web_3e6575147610",
+          "url": "/imagedb/%EB%93%A4%ED%8C%90%C2%B7%ED%92%80%EB%B0%AD/3e6575147610.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "Tommie Hansen",
+          "landingUrl": "https://www.flickr.com/photos/43830692@N04/18119005730",
+          "title": "Green meadow - Angarnssjöängen, Stockholm"
+        },
+        {
+          "id": "web_4685e82bf814",
+          "url": "/imagedb/%EB%93%A4%ED%8C%90%C2%B7%ED%92%80%EB%B0%AD/4685e82bf814.jpg",
+          "kind": "web",
+          "license": "by",
+          "creator": "Tommie Hansen",
+          "landingUrl": "https://www.flickr.com/photos/43830692@N04/18306591965",
+          "title": "Green meadow and odd lightning - Angarnssjöängen, Stockholm"
+        }
+      ],
+      "id": "04_00-16_이슬이-굴러-떨어지고-빛이-번짐",
+      "file": "scenes/04_00-16_이슬이-굴러-떨어지고-빛이-번짐.html",
+      "title": "이슬이-굴러-떨어지고-빛이-번짐",
+      "at": 16.9,
+      "duration": 7.5,
+      "size": 8586,
+      "spec": {
+        "title": "이슬이-굴러-떨어지고-빛이-번짐",
+        "layout": "photo",
+        "icons": [
+          "image",
+          "cloud",
+          "check"
+        ],
+        "count": 3,
+        "highlight": -1,
+        "keyword": "",
+        "zoom": "pan",
+        "useImages": true,
+        "imageQuery": "풀밭 들판 따스한 빛",
+        "imagePrompt": "Pastel scene of a dew drop rolling off a grass blade in a light breeze, with a wide meadow after the rain glowing in warm golden light, no text, no logos.",
+        "note": "바람 따라 옆으로 흐르는 팬으로 이슬이 떨어지는 풀잎에서 따스한 빛이 퍼진 들판까지 이어 간다."
+      },
+      "verdict": "PASS",
+      "checks": [
+        {
+          "id": "zoom",
+          "label": "줌인·줌아웃(공감각 요소) 1개 이상",
+          "ok": true,
+          "detail": "zoom=pan"
+        },
+        {
+          "id": "still",
+          "label": "1.5초 이상 멈춤 없음",
+          "ok": true,
+          "detail": "최대 공백 1.20초"
+        },
+        {
+          "id": "number",
+          "label": "화면에 장면 번호 없음",
+          "ok": true,
+          "detail": "없음"
+        },
+        {
+          "id": "safe",
+          "label": "세이프 존(6%) 안",
+          "ok": true,
+          "detail": "모두 안쪽"
+        },
+        {
+          "id": "font",
+          "label": "키워드 글자 크기 ≥ 28px",
+          "ok": true,
+          "detail": "키워드 없음"
+        },
+        {
+          "id": "length",
+          "label": "장면 길이 2.5~14초",
+          "ok": true,
+          "detail": "7.5초"
+        }
+      ],
+      "status": "review",
+      "memo": "",
+      "version": 1,
+      "paragraph": "바람이 살짝 불자 이슬 한 방울이 또르르 굴러 떨어지고, 비 갠 들판에 따스한 빛이 가득 번집니다."
+    }
+  ],
+  "model": "opus",
+  "engine": "claude",
+  "account": "acc_mxoicuiat586",
+  "request": "장면 4개 × 7.5초 = 30초. 모든 장면에 사진을 크게 쓰는 photo 레이아웃 위주로. imageQuery는 장면마다 한국어로: 1) 비 빗방울 흐린 구름 2) 햇살 구름 갈라지 빛 3) 이슬 풀잎 물방울 반짝 4) 풀밭 들판 따스한 빛. 1번 줌아웃, 3번 줌인. 텍스트 없이 그림과 움직임으로만.",
+  "keyword": "",
+  "jobId": "job_mxpits2dalb7",
+  "engineUsed": "claude",
+  "fallback": "",
+  "totalSec": 23.1,
+  "duration": 30
+}

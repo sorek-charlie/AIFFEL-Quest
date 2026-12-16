@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>구름-갈라지며-햇살</title>
+<script type="application/json" id="scene-meta">{"engine":"rain-studio-render/1","style":"pastel","layout":"compare","duration":7.5,"zoom":"in","starts":[0.25,1.45,2.65,3.85,5.05,6.25],"images":["../../../imagedb/Codex%EC%83%9D%EC%84%B1/cx_mxlsfiffv5m.png"],"boxes":[{"x":260,"y":260,"w":640,"h":560},{"x":1020,"y":260,"w":640,"h":560},{"x":920,"y":500,"w":80,"h":80}],"keyword":"","keywordSize":46,"sceneNumberShown":false,"title":"구름-갈라지며-햇살","spec":{"title":"구름-갈라지며-햇살","layout":"compare","icons":["cloud","bolt","image"],"count":3,"highlight":1,"keyword":"","zoom":"in","note":"흐린 하늘과 햇살 비치는 하늘을 나란히 두고, 결론인 햇살 패널을 강조해 그쪽으로 줌인한다","useImages":true,"imageQuery":"구름 햇살 하늘 풀밭","imagePrompt":"Soft pastel illustration of gray clouds parting to release a single golden sunbeam pouring down onto a rain-soaked green meadow, no text, no logos."}}</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;overflow:hidden;background:#000}
+.wrap{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.stage{position:relative;width:1920px;height:1080px;background:linear-gradient(135deg,#fbf6ff 0%,#f1f7ff 50%,#f3fbf6 100%);overflow:hidden;transform-origin:center;flex:none;font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+.cam{position:absolute;inset:0;animation:zoomIn 7.5s ease-in-out both}
+.el{position:absolute;transform:rotate(var(--rot))}
+.card{width:100%;height:100%;border:2px solid;border-radius:28px;padding:36px;box-shadow:0 20px 50px rgba(139,108,240,.14);position:relative}
+.center{display:flex;align-items:center;justify-content:center;padding:0}
+.row{display:flex;align-items:center}
+.dots{display:flex;gap:8px;margin-top:16px}.dots b{width:16px;height:16px;border-radius:4px;display:block}
+.badge{position:absolute;right:30px;bottom:30px;width:84px;height:84px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.arrow{position:relative;height:6px;border-radius:3px;transform-origin:left center}
+.arrow i{position:absolute;right:-14px;top:-9px;border:12px solid transparent;border-left-width:16px}
+.browser{width:100%;height:100%;border:2px solid;border-radius:20px;overflow:hidden;box-shadow:0 20px 50px rgba(139,108,240,.14)}
+.bar{height:62px;border-bottom:2px solid;display:flex;align-items:center;gap:12px;padding:0 24px}
+.bar i{width:18px;height:18px;border-radius:50%;display:block}
+.url{margin-left:30px;height:26px;width:520px;border-radius:13px}
+.bbody{padding:50px 60px}
+.kw{font-size:46px;font-weight:800;letter-spacing:-0.5px;display:flex;align-items:center;gap:6px;height:56px}
+.type{display:inline-block;overflow:hidden;white-space:nowrap;animation:type 1.2s steps(14) .9s both}
+.caret{width:4px;height:48px;display:block;animation:blink .8s step-end infinite}
+.tiles{display:flex;gap:28px;margin-top:56px;flex-wrap:wrap}
+.kb{width:100%;height:100%;animation:kb 7.5s ease-in-out both}
+@keyframes kb{from{transform:scale(1.02) translate(0,0)}to{transform:scale(1.14) translate(-2%,-1%)}}
+.tile{width:220px;height:220px;border:2px solid;border-radius:18px;padding:26px;animation:rise .6s cubic-bezier(.2,.8,.2,1) both}
+@keyframes pop{from{opacity:0;transform:rotate(var(--rot)) scale(.6)}to{opacity:1;transform:rotate(var(--rot)) scale(1)}}
+@keyframes rise{from{opacity:0;transform:rotate(var(--rot)) translateY(50px)}to{opacity:1;transform:rotate(var(--rot)) translateY(0)}}
+@keyframes drop{from{opacity:0;transform:rotate(calc(var(--rot) - 14deg)) translateY(-120px) scale(1.1)}to{opacity:1;transform:rotate(var(--rot)) translateY(0) scale(1)}}
+@keyframes slideL{from{opacity:0;transform:translateX(-140px)}to{opacity:1;transform:none}}
+@keyframes slideR{from{opacity:0;transform:translateX(140px)}to{opacity:1;transform:none}}
+@keyframes draw{from{opacity:0;clip-path:inset(0 100% 0 0)}to{opacity:1;clip-path:inset(0 0 0 0)}}
+@keyframes pulse{0%{filter:none}40%{filter:drop-shadow(0 0 24px #8b6cf0)}100%{filter:none}}
+@keyframes zoomIn{from{transform:scale(1)}to{transform:scale(1.09)}}
+@keyframes zoomOut{from{transform:scale(1.12)}to{transform:scale(1)}}
+@keyframes pan{from{transform:scale(1.08) translateX(-40px)}to{transform:scale(1.08) translateX(40px)}}
+@keyframes type{from{max-width:0}to{max-width:1200px}}
+@keyframes blink{50%{opacity:0}}
+</style></head>
+<body><div class="wrap"><div class="stage" id="stage"><div class="cam">
+<div class="el" data-i="0" style="left:260px;top:260px;width:640px;height:560px;--rot:0deg;animation:slideL .7s cubic-bezier(.2,.8,.2,1) 0.25s both"><div class="card" style="background:#efe6ff;border-color:#efe8fb">
+    <div class="row" style="gap:20px"><svg width="80" height="80" viewBox="0 0 60 60" fill="none" stroke="#ffb38a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 46h26a10 10 0 0 0 0-20 14 14 0 0 0-27-2A11 11 0 0 0 18 46z"/></svg><div style="flex:1"><div style="height:14px;width:198.00000000000003px;border-radius:8px;background:#3b3355;opacity:0.85;margin-top:0px"></div><div style="height:10px;width:280.8px;border-radius:8px;background:#e7e0f5;opacity:1;margin-top:12px"></div></div></div>
+    <div style="margin-top:30px"><div style="width:578px;height:300px;border-radius:14px;overflow:hidden;background:#ddd;"><img src="../../../imagedb/Codex%EC%83%9D%EC%84%B1/cx_mxlsfiffv5m.png" style="width:100%;height:100%;object-fit:cover;display:block" alt=""></div></div>
+    <div class="badge" style="background:#e7e0f5"><svg width="44" height="44" viewBox="0 0 60 60" fill="none" stroke="#3b3355" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="30" cy="30" r="22"/><path d="M30 16v15l10 6"/></svg></div></div></div>
+<div class="el" data-i="1" style="left:1020px;top:260px;width:640px;height:560px;--rot:0deg;animation:slideR .7s cubic-bezier(.2,.8,.2,1) 1.45s both,pulse .8s ease 3.85s 1,pulse .8s ease 5.05s 1,pulse .8s ease 6.25s 1"><div class="card" style="background:#e3f4ec;border-color:#8b6cf0">
+    <div class="row" style="gap:20px"><svg width="80" height="80" viewBox="0 0 60 60" fill="none" stroke="#8b6cf0" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M34 6L14 34h14l-4 20 22-30H32z"/></svg><div style="flex:1"><div style="height:14px;width:198.00000000000003px;border-radius:8px;background:#3b3355;opacity:0.85;margin-top:0px"></div><div style="height:10px;width:280.8px;border-radius:8px;background:#e7e0f5;opacity:1;margin-top:12px"></div></div></div>
+    <div style="margin-top:30px"><div style="width:578px;height:300px;border-radius:14px;overflow:hidden;background:#ddd;"><img src="../../../imagedb/Codex%EC%83%9D%EC%84%B1/cx_mxlsfiffv5m.png" style="width:100%;height:100%;object-fit:cover;display:block" alt=""></div></div>
+    <div class="badge" style="background:#8b6cf0"><svg width="44" height="44" viewBox="0 0 60 60" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="30" cy="30" r="22"/><path d="M19 31l8 8 15-16"/></svg></div></div></div>
+<div class="el" data-i="2" style="left:920px;top:500px;width:80px;height:80px;--rot:0deg;animation:pop .7s cubic-bezier(.2,.8,.2,1) 2.65s both"><div class="center" style="height:80px;font:800 44px/1 sans-serif;color:#ffb38a">↔</div></div>
+</div></div></div>
+<script>
+(function(){var s=document.getElementById('stage');function fit(){var k=Math.min(innerWidth/1920,innerHeight/1080);s.style.transform='scale('+k+')';}fit();addEventListener('resize',fit);
+window.SCENE_DURATION=7.5;
+if(location.hash==='#still'){var t=7.5*1000*0.8;document.getAnimations().forEach(function(a){a.pause();a.currentTime=t;});}})();
+</script></body></html>
