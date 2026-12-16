@@ -12,7 +12,6 @@
 | [docs/배포안내.md](docs/배포안내.md) | 실행 모드 4종(local · tunnel · api · demo), 공개 모드에서 막는 것, 배포 순서, 실행 파일 |
 | 배포 · 바로 실행 (다운로드 없음) | 브라우저에서 바로 열립니다: **[https://sorek-studio-sorex-studio-onrender-com.onrender.com](https://sorek-studio-sorex-studio-onrender-com.onrender.com/)** — 로컬 엔진 · 사진 → 그림만 돌아가는 상시 공개판(비용 없음, 15분 동안 접속이 없으면 잠들었다가 첫 접속 때 약 1분 뒤 깨어남). 배포 서버 수용 기준 재확인: [docs/평가결과_배포.md](docs/평가결과_배포.md) — 6/6 완료, 검증 100% |
 | 배포 (Claude 엔진 시연) | 이 PC를 터널로 잠시 공개합니다: `npm run tunnel` → 창에 나오는 `https://….trycloudflare.com` 주소 + 접속 암호. Claude 구독 범위에서 돌고, PC가 켜져 있는 동안만 열립니다 |
-| 실행 파일 · PC용 다운로드 | [Quest_main_05 폴더째 받기(zip)](https://download-directory.github.io/?url=https://github.com/sorek-charlie/AIFFEL-Quest/tree/main/Quest_main_05) → 압축을 푼 폴더 안에서 `SorexStudio.exe` 더블클릭 → 서버가 켜지고 브라우저가 열립니다(Windows, Node.js 설치 불필요). exe만 따로 받으면 옆의 `server.js`를 찾지 못해 실행되지 않습니다 |
 
 ## 구성도
 [![소렉스튜디오 — 에이전트 · 하네스 구성도](docs/captures/00_구성도.png)](https://htmlpreview.github.io/?https://github.com/sorek-charlie/AIFFEL-Quest/blob/main/Quest_main_05/docs/%EC%86%8C%EB%A0%89%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4_%EA%B5%AC%EC%84%B1%EB%8F%84.html)
