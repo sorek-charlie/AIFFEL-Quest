@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-21",
+ "model": "claude-cli:sonnet (선별 haiku)",
+ "sources": {
+  "GeekNews": {
+   "count": 20,
+   "ok": true
+  },
+  "전자신문": {
+   "count": 30,
+   "ok": true
+  },
+  "ZDNet Korea": {
+   "count": 30,
+   "ok": true
+  },
+  "Hacker News": {
+   "count": 22,
+   "ok": true
+  }
+ },
+ "collected": 102,
+ "preselected": 24,
+ "selected": 4,
+ "passed": 4,
+ "skipped": 0,
+ "llm_calls": 34,
+ "elapsed_sec": 109.4,
+ "inject_fault": true,
+ "webhooks": []
+}

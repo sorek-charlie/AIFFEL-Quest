@@ -167,3 +167,44 @@ def test_git_push_commits_and_pushes(tmp_path):
     (work / "b.txt").write_text("2")
     assert nl.git_push(work, "2099-01-01") == "push 완료"
     assert nl.git_push(work, "2099-01-01") == "변경 없음"
+
+
+class FakeLLM:
+    """llm_check 결과를 순서대로 돌려주는 가짜 LLM (요약은 rules 방식)."""
+    backend = "fake"
+
+    def __init__(self, verdicts):
+        self.verdicts = list(verdicts)
+
+    def json(self, prompt, **k):
+        return {"issues": self.verdicts.pop(0)}
+
+
+def _patch_summary(monkeypatch):
+    monkeypatch.setattr(nl, "summarize", lambda it, ev, llm, fb="": nl.rule_summary(it, ev))
+    monkeypatch.setattr(nl, "robots_allows", lambda url: False)
+
+
+def test_minor_triggers_one_polish_then_publish(monkeypatch):
+    _patch_summary(monkeypatch)
+    llm = FakeLLM([[{"severity": "minor", "text": "맥락 누락"}], []])
+    r = nl.process_item(make_item(1), llm, fault=False)
+    assert r["status"] == "passed" and r["rewrites"] == 1
+    assert [a["action"] for a in r["attempts"]] == ["다듬기 재작성", "발행"]
+
+
+def test_polish_failure_falls_back_to_minor_summary(monkeypatch):
+    _patch_summary(monkeypatch)
+    llm = FakeLLM([[{"severity": "minor", "text": "맥락 누락"}],
+                   [{"severity": "major", "text": "근거에 없는 수치"}],
+                   [{"severity": "major", "text": "근거에 없는 수치"}]])
+    r = nl.process_item(make_item(1), llm, fault=False)
+    assert r["status"] == "passed" and r["rewrites"] == 0 and r["attempts"][-1]["action"] == "발행(대체)"
+
+
+def test_minor_only_after_first_try_is_accepted(monkeypatch):
+    _patch_summary(monkeypatch)
+    llm = FakeLLM([[{"severity": "major", "text": "과장"}], [{"severity": "minor", "text": "표현"}],
+                   [{"severity": "minor", "text": "표현"}]])
+    r = nl.process_item(make_item(1), llm, fault=False)
+    assert r["status"] == "passed"

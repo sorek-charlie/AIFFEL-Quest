@@ -556,9 +556,18 @@ def inject_fault(s: dict) -> dict:
 
 
 def process_item(it: Item, llm: LLM, fault: bool) -> dict:
-    """요약 → 검수 → (실패 시 재작성) 루프. 결과와 모든 시도 기록을 돌려준다."""
+    """요약 → 검수 → (실패 시 재작성) 루프. 결과와 모든 시도 기록을 돌려준다.
+    - major(코드 검수 실패 포함) → 지적 사항을 주고 재작성, 최대 MAX_RETRIES회, 넘으면 건너뜀
+    - minor만 있으면 → 첫 시도에 한해 1회 '다듬기' 재작성. 다듬은 결과가 major로 떨어지면 처음 요약(minor만)을 발행"""
     ev = build_evidence(it)
     attempts, feedback = [], ""
+    fallback = None  # minor 지적만 있었던 요약 (다듬기 실패 시 발행용)
+
+    def result(final, status, rewrites):
+        return {"item": asdict(it), "evidence_type": ev["type"], "evidence_note": ev["fulltext_note"],
+                "evidence_chars": len(ev["text"]), "final": final, "status": status,
+                "rewrites": rewrites, "attempts": attempts}
+
     for n in range(MAX_RETRIES + 1):
         s = summarize(it, ev, llm, feedback)
         if fault and n == 0:
@@ -567,18 +576,26 @@ def process_item(it: Item, llm: LLM, fault: bool) -> dict:
         issues = code_checks(s, ev["text"])
         if not issues:  # 코드 검수를 통과한 것만 LLM 검수 (비용 절약)
             issues = llm_check(s, ev["text"], llm, notes)
+        polish = (not issues and notes and fallback is None and n < MAX_RETRIES)
         attempts.append({"try": n + 1, "injected_fault": bool(fault and n == 0), "summary": s,
-                         "passed": not issues, "issues": issues, "minor_notes": notes})
-        log.info("[검수] %s 시도%d → %s %s", it.title[:30], n + 1, "PASS" if not issues else "FAIL",
-                 "; ".join(issues)[:160])
-        if not issues:
-            return {"item": asdict(it), "evidence_type": ev["type"], "evidence_note": ev["fulltext_note"],
-                    "evidence_chars": len(ev["text"]), "final": s, "status": "passed",
-                    "rewrites": n, "attempts": attempts}
+                         "passed": not issues, "issues": issues, "minor_notes": notes,
+                         "action": "다듬기 재작성" if polish else ("발행" if not issues else "재작성")})
+        log.info("[검수] %s 시도%d → %s %s", it.title[:30], n + 1,
+                 "PASS" if not issues and not polish else ("PASS(minor→다듬기)" if polish else "FAIL"),
+                 "; ".join(issues or notes)[:160])
+        if not issues and not polish:
+            return result(s, "passed", n)
+        if polish:
+            fallback = (s, n)
+            feedback = "[경미한 문제 — 사실은 맞지만 더 정확히 다듬어라]\n" + "\n".join(notes)
+            continue
         feedback = "\n".join(issues)
-    return {"item": asdict(it), "evidence_type": ev["type"], "evidence_note": ev["fulltext_note"],
-            "evidence_chars": len(ev["text"]), "final": None, "status": "skipped",
-            "rewrites": MAX_RETRIES, "attempts": attempts}
+    if fallback:
+        attempts.append({"try": "-", "injected_fault": False, "summary": fallback[0], "passed": True,
+                         "issues": [], "minor_notes": ["다듬기 재작성이 통과하지 못해 처음의 minor-only 요약을 발행"],
+                         "action": "발행(대체)"})
+        return result(fallback[0], "passed", fallback[1])
+    return result(None, "skipped", MAX_RETRIES)
 
 
 # ---------------------------------------------------------------- 6) 발행
@@ -658,7 +675,7 @@ def render_run(date: str, items: list[Item], results: list[dict], run: dict) -> 
     for r in results:
         for a in r["attempts"]:
             vrows.append(f"<tr><td>{E(r['item']['title'][:50])}</td><td>{a['try']}{' (고장 주입)' if a['injected_fault'] else ''}</td>"
-                         f"<td>{'<span class=badge ok>PASS</span>' if a['passed'] else '<span class=badge bad>FAIL</span>'}</td>"
+                         f"<td>{'<span class=badge ok>PASS</span>' if a['passed'] else '<span class=badge bad>FAIL</span>'}<br><small>{E(a.get('action', ''))}</small></td>"
                          f"<td>{E(a['summary'].get('headline',''))}<br><small>{E(a['summary'].get('summary',''))}</small></td>"
                          f"<td>{'<br>'.join(E(x) for x in a['issues'] + a.get('minor_notes', [])) or '-'}</td></tr>")
         vrows.append(f"<tr><td colspan=5><b>최종 처리: {'발행' if r['status']=='passed' else '건너뜀(재작성 한도 초과) → 예비 후보로 대체'}</b>"
