@@ -21,11 +21,12 @@
  },
  "collected": 102,
  "preselected": 24,
- "selected": 4,
- "passed": 4,
- "skipped": 0,
- "llm_calls": 34,
- "elapsed_sec": 109.4,
+ "selected": 3,
+ "passed": 3,
+ "skipped": 1,
+ "llm_calls": 44,
+ "elapsed_sec": 201.8,
  "inject_fault": true,
- "webhooks": []
+ "webhooks": [],
+ "git": "push 완료"
 }
