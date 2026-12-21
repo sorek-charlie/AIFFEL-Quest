@@ -12,7 +12,7 @@
 | 1차 실행 기록 (검수 3회 실패 → 건너뜀 사례) | [site/runs/2026-12-21_run1_strict-judge.html](https://sorek-charlie.github.io/AIFFEL-Quest/%EA%B3%BC%EC%A0%9C_261221_%EB%89%B4%EC%8A%A4%EB%A0%88%ED%84%B0%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8/site/runs/2026-12-21_run1_strict-judge.html) |
 | 전체 구조도 (HTML) | [docs/architecture.html](https://sorek-charlie.github.io/AIFFEL-Quest/%EA%B3%BC%EC%A0%9C_261221_%EB%89%B4%EC%8A%A4%EB%A0%88%ED%84%B0%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8/docs/architecture.html) |
 | RSS 구독 (새 호 알림) | [site/feed.xml](https://sorek-charlie.github.io/AIFFEL-Quest/%EA%B3%BC%EC%A0%9C_261221_%EB%89%B4%EC%8A%A4%EB%A0%88%ED%84%B0%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8/site/feed.xml) |
-| GitHub Actions 실행 (클라우드에서 전체 파이프라인 1회 실행) | [actions/runs/50722340780](https://github.com/sorek-charlie/AIFFEL-Quest/actions/runs/50722340780) |
+| GitHub Actions 실행 (클라우드에서 전체 파이프라인 1회 실행) | [actions/runs/50723569894](https://github.com/sorek-charlie/AIFFEL-Quest/actions/runs/50723569894) |
 | **보고서** | **[REPORT.md](REPORT.md)** |
 
 ## 🗺️ 전체 구조

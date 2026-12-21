@@ -142,7 +142,7 @@ flowchart LR
 | 3차(최종) | IBM Granite Docling V2 | ❌ `[숫자] '1,250명'(summary)가 근거에 없음` | ✅ PASS | – | **재작성 1회 후 발행** |
 | 2차 | IBM Granite Docling V2 | ❌ `[숫자] '1,250명'(summary)가 근거에 없음` | ✅ PASS (minor 1건 기록: 일부 기능 누락) | – | 재작성 1회 후 발행 |
 | 1차 | IBM Granite Docling V2 | ❌ `[숫자] '1,250명'가 근거에 없음` | ❌ `[LLM] 인사이트가 "경량 모델 → 포트폴리오에 적합"이라는 근거 밖 인과를 암시` | ✅ PASS | **재작성 2회 후 발행** |
-| GitHub Actions (rules 모드) | 웹케시 경리365 | ❌ `[숫자] '1,250명'가 근거에 없음` | ✅ PASS | – | 재작성 후 발행 ([실행 로그](https://github.com/sorek-charlie/AIFFEL-Quest/actions/runs/50722340780)) |
+| GitHub Actions (rules 모드, 테스트 22개 통과 후 실행) | 웹케시 경리365 | ❌ `[숫자] '1,250명'가 근거에 없음` | ✅ PASS | – | 재작성 후 발행 ([실행 로그](https://github.com/sorek-charlie/AIFFEL-Quest/actions/runs/50723569894)) |
 
 자동 테스트 `python -m pytest -q tests` → **22개 모두 통과** (네트워크 없이 가짜 수집 결과로 `main()`을 끝까지 돌림).
 
