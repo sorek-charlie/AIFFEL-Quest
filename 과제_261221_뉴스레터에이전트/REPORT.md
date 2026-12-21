@@ -96,7 +96,7 @@ flowchart LR
   RES -- 통과 3건 미만이면 투입 --> EV
   V2 -- PASS --> PUB[6 발행 publish<br/>site/index · issues · runs · feed.xml]
   PUB --> GP[git push → GitHub Pages]
-  PUB -. .env에 주소 있으면 .-> WH[Discord / Slack 웹훅]
+  PUB -. 웹훅 주소가 있으면 .-> WH[Discord / Slack 웹훅]
   V1 & V2 -- 시도별 기록 --> L2[(verify_log.json)]
 ```
 
