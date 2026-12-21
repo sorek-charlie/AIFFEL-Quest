@@ -21,11 +21,11 @@
  },
  "collected": 102,
  "preselected": 24,
- "selected": 5,
+ "selected": 4,
  "passed": 4,
- "skipped": 1,
- "llm_calls": 42,
- "elapsed_sec": 145.8,
+ "skipped": 0,
+ "llm_calls": 34,
+ "elapsed_sec": 109.4,
  "inject_fault": true,
  "webhooks": []
 }

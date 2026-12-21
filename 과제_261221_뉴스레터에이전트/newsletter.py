@@ -504,9 +504,13 @@ def code_checks(s: dict, evidence: str) -> list[str]:
 
 
 VERIFY_PROMPT = """너는 뉴스레터 사실 검수자다. [근거]와 [요약]을 대조하라.
-- 근거에 없는 사실(수치, 날짜, 회사·제품명, 발표 주체, 인과관계)이 요약/인사이트에 있으면 FAIL.
-- 근거를 과장하거나 반대로 해석했으면 FAIL.
-- 인사이트·행동 제안은 독자를 위한 해석이므로 허용하되, 그 안에 근거와 다른 '사실'이 섞였으면 FAIL.
+major(치명) — 하나라도 있으면 발행 불가:
+- 근거에 없는 사실(수치, 날짜, 회사·제품명, 발표 주체, 인과관계)이 요약/인사이트에 있다.
+- 근거를 과장하거나 반대로 해석했다.
+minor(경미) — 기록만 하고 발행 가능:
+- 맥락 일부 누락, 표현을 조금 줄인 것, 근거에 있는 사실의 자연스러운 바꿔 쓰기.
+인사이트·행동 제안은 독자를 위한 해석이므로 허용하되, 그 안에 근거와 다른 '사실'이 섞였으면 major.
+문제가 없는 항목은 적지 마라.
 [근거]
 {evidence}
 
@@ -516,17 +520,26 @@ VERIFY_PROMPT = """너는 뉴스레터 사실 검수자다. [근거]와 [요약]
 인사이트: {insight}
 행동: {action}
 
-JSON만 출력: {{"verdict": "PASS 또는 FAIL", "issues": ["문제가 있으면 구체적으로, 없으면 빈 배열"]}}"""
+JSON만 출력: {{"issues": [{{"severity": "major 또는 minor", "text": "구체적 문제"}}]}}"""
 
 
-def llm_check(s: dict, evidence: str, llm: LLM) -> list[str]:
+def llm_check(s: dict, evidence: str, llm: LLM, notes: list | None = None) -> list[str]:
+    """major 지적만 실패 사유로 돌려준다. minor 지적은 notes에 남긴다."""
     if llm.backend == "rules":
         return []
     d = llm.json(VERIFY_PROMPT.format(evidence=evidence[:7000], **{k: s.get(k, "") for k in
                                                                     ("headline", "summary", "insight", "action")}))
-    if str(d.get("verdict", "")).upper().startswith("PASS"):
-        return []
-    return [f"[LLM] {x}" for x in (d.get("issues") or ["근거와 맞지 않음(사유 미기재)"])]
+    major = []
+    for x in d.get("issues") or []:
+        if isinstance(x, str):
+            x = {"severity": "major", "text": x}
+        sev = str(x.get("severity", "major")).lower()
+        if sev.startswith("minor"):
+            if notes is not None:
+                notes.append(f"[LLM-경미] {x.get('text', '')}")
+        else:
+            major.append(f"[LLM] {x.get('text', '')}")
+    return major
 
 
 def inject_fault(s: dict) -> dict:
@@ -545,11 +558,12 @@ def process_item(it: Item, llm: LLM, fault: bool) -> dict:
         s = summarize(it, ev, llm, feedback)
         if fault and n == 0:
             s = inject_fault(s)
+        notes: list[str] = []
         issues = code_checks(s, ev["text"])
         if not issues:  # 코드 검수를 통과한 것만 LLM 검수 (비용 절약)
-            issues = llm_check(s, ev["text"], llm)
+            issues = llm_check(s, ev["text"], llm, notes)
         attempts.append({"try": n + 1, "injected_fault": bool(fault and n == 0), "summary": s,
-                         "passed": not issues, "issues": issues})
+                         "passed": not issues, "issues": issues, "minor_notes": notes})
         log.info("[검수] %s 시도%d → %s %s", it.title[:30], n + 1, "PASS" if not issues else "FAIL",
                  "; ".join(issues)[:160])
         if not issues:
@@ -641,7 +655,7 @@ def render_run(date: str, items: list[Item], results: list[dict], run: dict) -> 
             vrows.append(f"<tr><td>{E(r['item']['title'][:50])}</td><td>{a['try']}{' (고장 주입)' if a['injected_fault'] else ''}</td>"
                          f"<td>{'<span class=badge ok>PASS</span>' if a['passed'] else '<span class=badge bad>FAIL</span>'}</td>"
                          f"<td>{E(a['summary'].get('headline',''))}<br><small>{E(a['summary'].get('summary',''))}</small></td>"
-                         f"<td>{'<br>'.join(E(x) for x in a['issues']) or '-'}</td></tr>")
+                         f"<td>{'<br>'.join(E(x) for x in a['issues'] + a.get('minor_notes', [])) or '-'}</td></tr>")
         vrows.append(f"<tr><td colspan=5><b>최종 처리: {'발행' if r['status']=='passed' else '건너뜀(재작성 한도 초과) → 예비 후보로 대체'}</b>"
                      f" · 근거 {E(r['evidence_type'])} {r['evidence_chars']}자 {E(r['evidence_note'])}</td></tr>")
     src = "".join(f"<li>{E(k)}: {v['count']}건{' ✅' if v['ok'] else ' ❌ ' + E(v.get('error',''))}</li>" for k, v in run["sources"].items())
@@ -727,6 +741,11 @@ def main(argv=None) -> int:
         load_dotenv(ROOT / ".env")
     except ImportError:
         pass
+    for stream in (sys.stdout, sys.stderr):   # Windows 콘솔(cp949)에서도 로그가 깨지지 않게
+        try:
+            stream.reconfigure(encoding="utf-8", errors="replace")
+        except Exception:
+            pass
     run_dir = ROOT / "runs" / args.date
     run_dir.mkdir(parents=True, exist_ok=True)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s",
