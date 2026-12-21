@@ -32,7 +32,7 @@
 ├── requirements.txt       # 필요한 패키지
 ├── REPORT.md              # 프로젝트 보고서 (6개 항목)
 ├── .env.example           # 키·웹훅 주소 예시 (.env 는 저장소에 올리지 않음)
-├── tests/test_verify.py   # 검수 로직 단위 테스트 (틀린 요약을 넣어 걸러 내는지)
+├── tests/                 # 검수 단위 테스트 + 경계 상황(0건·장애·예비 투입·웹훅·push) 테스트 19개
 ├── site/                  # 발행 채널 = GitHub Pages 웹 뉴스레터 (index, issues/, runs/, archive, feed.xml)
 ├── runs/<날짜>/            # 실행 기록: selection_log.json, verify_log.json, run_summary.json
 └── docs/                  # 구조도(html·png), 화면 캡처
@@ -46,7 +46,7 @@ copy .env.example .env          # OPENAI_API_KEY 등 채우기 (없어도 rules 
 python newsletter.py                  # 전체 실행 → site/ 갱신
 python newsletter.py --inject-fault   # 첫 요약에 틀린 내용을 넣어 검수가 걸러 내는지 시험
 python newsletter.py --push           # 발행 후 git commit/push → GitHub Pages에 게시
-python -m pytest -q tests             # 검수 단위 테스트 6개
+python -m pytest -q tests             # 자동 테스트 19개 (검수·경계 상황)
 ```
 
 LLM 백엔드는 `--llm auto`(기본)일 때 **OpenAI API → Claude Code CLI(`claude -p`) → rules(LLM 없이 규칙 기반)** 순으로 쓸 수 있는 것을 고릅니다. 이번 제출본은 OpenAI 키가 사용 한도(429)에 걸려 Claude Code CLI(본선 haiku, 요약·검수 sonnet)로 실행했습니다.

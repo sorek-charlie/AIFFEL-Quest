@@ -79,6 +79,8 @@ KEYWORDS = {
 }
 NEGATIVE = ["주가", "증시", "코스피", "부고", "인사]", "[인사", "포토", "[사진", "골프", "연예", "날씨"]
 
+PAGES_URL = ("https://sorek-charlie.github.io/AIFFEL-Quest/"
+             "%EA%B3%BC%EC%A0%9C_261221_%EB%89%B4%EC%8A%A4%EB%A0%88%ED%84%B0%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8/site")
 MAX_RETRIES = 2          # 검수 실패 시 재작성 최대 횟수
 PICK_MIN, PICK_MAX = 3, 5
 JUDGE_THRESHOLD = 15     # 본선 합계 점수(25점 만점) 채택 하한
@@ -354,10 +356,13 @@ def judge(items: list[Item], llm: LLM) -> None:
         return it, d
 
     with cf.ThreadPoolExecutor(max_workers=6) as ex:
-        for fut in cf.as_completed([ex.submit(one, it) for it in items]):
+        futs = {ex.submit(one, it): it for it in items}
+        for fut in cf.as_completed(futs):
             try:
                 it, d = fut.result()
             except Exception as e:
+                it = futs[fut]
+                it.status, it.reject_reason = "rejected", f"본선 채점 실패(LLM 오류): {str(e)[:80]}"
                 log.warning("[본선] 채점 실패: %s", e)
                 continue
             it.judge = d
@@ -678,7 +683,7 @@ def write_site(site: Path, date: str, items, results, run) -> None:
     issues = sorted((p.stem for p in (site / "issues").glob("*.html")), reverse=True)
     lis = "".join(f"<li><a href='issues/{d}.html'>{d}</a> · <a href='runs/{d}.html'>실행 기록</a></li>" for d in issues)
     (site / "archive.html").write_text(page("지난 호", f"<div class='card'><h2>지난 호</h2><ul>{lis}</ul></div>"), "utf-8")
-    base = os.getenv("NEWSLETTER_BASE_URL", "").rstrip("/")
+    base = os.getenv("NEWSLETTER_BASE_URL", "").strip().rstrip("/") or PAGES_URL
     entries = []
     for d in issues[:30]:
         dt = datetime.strptime(d, "%Y-%m-%d").replace(hour=7, tzinfo=KST)
