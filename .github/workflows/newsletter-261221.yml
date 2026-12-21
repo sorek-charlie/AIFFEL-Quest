@@ -1,0 +1,42 @@
+# 과제_261221 뉴스레터 에이전트 — 정해진 시각 자동 실행(선택 과제)
+# - 수동 실행(workflow_dispatch)으로 동작을 확인했고, 매일 아침 07:00(KST) 실행은 아래 schedule 주석을 풀면 켜진다.
+# - OPENAI_API_KEY 시크릿이 있으면 LLM으로, 없으면 rules 모드(규칙 채점·근거 발췌·코드 검수)로 끝까지 돈다.
+name: newsletter-261221
+on:
+  workflow_dispatch:
+    inputs:
+      inject_fault:
+        description: "검수 시험용 고장 주입"
+        type: boolean
+        default: false
+  # schedule:
+  #   - cron: "0 22 * * *"   # 매일 07:00 KST
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: 과제_261221_뉴스레터에이전트
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 과제_261221_뉴스레터에이전트
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q tests
+      - name: 수집 → 선별 → 요약 → 검수 → 발행(웹 폴더 생성)
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        run: python newsletter.py --site ci_site ${{ inputs.inject_fault && '--inject-fault' || '' }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: newsletter-${{ github.run_id }}
+          path: |
+            과제_261221_뉴스레터에이전트/ci_site
+            과제_261221_뉴스레터에이전트/runs
