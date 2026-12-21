@@ -1,0 +1,5 @@
+requests>=2.32
+openai>=1.66
+trafilatura>=2.0
+python-dotenv>=1.0
+pytest>=8.0

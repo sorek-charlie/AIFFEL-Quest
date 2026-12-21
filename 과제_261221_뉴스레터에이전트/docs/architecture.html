@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>AI 취준생 브리핑 — 뉴스레터 에이전트 전체 구조도</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f7fb;font-family:'Pretendard','Malgun Gothic',system-ui,sans-serif;color:#1d2433}
+.wrap{width:1400px;padding:30px 36px}
+h1{margin:0 0 4px;font-size:28px}.sub{color:#5b6478;margin:0 0 22px;font-size:15px}
+.row{display:flex;align-items:stretch;gap:0}
+.node{flex:1;background:#fff;border:2px solid #d0d6e6;border-radius:14px;padding:14px 14px 12px;position:relative;min-height:340px}
+.node h2{margin:0 0 2px;font-size:17px}.node .k{font-size:12px;color:#fff;display:inline-block;padding:1px 8px;border-radius:99px;margin-bottom:6px}
+.node ul{margin:6px 0 0;padding-left:17px;font-size:13px;line-height:1.55}
+.node .out{position:absolute;bottom:10px;left:14px;right:14px;font-size:12px;color:#5b6478;border-top:1px dashed #d0d6e6;padding-top:6px}
+.arrow{width:34px;display:flex;align-items:center;justify-content:center;font-size:26px;color:#8a94ad}
+.c1 .k{background:#1971c2}.c2 .k{background:#5f3dc4}.c3 .k{background:#5f3dc4}.c4 .k{background:#0b7285}.c5 .k{background:#c92a2a}.c6 .k{background:#2b8a3e}
+.c5{border-color:#ffa8a8;background:#fffafa}
+.srcs{display:flex;gap:10px;margin-bottom:14px}
+.src{flex:1;background:#e7f5ff;border:1px solid #a5d8ff;border-radius:10px;padding:8px 10px;font-size:13px}
+.src b{display:block;font-size:14px}
+.loop{margin:14px 0 0;display:flex;gap:14px}
+.box{flex:1;background:#fff;border:1px solid #d0d6e6;border-radius:12px;padding:12px 14px;font-size:13px;line-height:1.55}
+.box h3{margin:0 0 6px;font-size:15px}
+.red{color:#c92a2a;font-weight:700}.green{color:#2b8a3e;font-weight:700}
+.reader{background:#fff4e6;border:1px solid #ffd8a8;border-radius:10px;padding:10px 14px;font-size:14px;margin-bottom:14px}
+</style></head><body><div class="wrap">
+<h1>📮 AI 취준생 브리핑 — 뉴스레터 에이전트 전체 구조도</h1>
+<p class="sub">newsletter.py 한 파일 · 노드 6개 · 수집 → 예선 → 본선(LLM 한 건씩 채점) → 요약+인사이트 → 자동 검수(코드+LLM, 재작성 루프) → 발행(GitHub Pages + RSS, 웹훅 선택)</p>
+<div class="reader">🎯 <b>나는</b> AI·데이터 직무 취업을 준비하는 부트캠프 수강생<b>에게</b> 국내외 AI 개발 생태계 소식(모델·도구 출시, 국내 기업 AI 사업·채용·투자, 지원 사업)<b>을</b> 매일 아침 3~5건 보낸다. 독자는 이 소식을 보고 <b>이번 주에 공부할 기술과 관심 기업·지원할 프로그램을 정할 수 있다.</b></div>
+<div class="srcs">
+ <div class="src"><b>GeekNews (Atom)</b>개발자 커뮤니티 큐레이션 · 요약 상세(300자+)</div>
+ <div class="src"><b>전자신문 (RSS)</b>국내 IT 산업 취재 · 요약 잘림 → 원문 보강</div>
+ <div class="src"><b>ZDNet Korea (RSS)</b>국내 기업 AI 사업 취재 · 요약 충분</div>
+ <div class="src"><b>Hacker News (Algolia API)</b>해외 개발자 반응 · 제목만 → 원문 보강</div>
+</div>
+<div class="row">
+ <div class="node c1"><span class="k">1 수집 collect</span><h2>최근 36시간</h2><ul><li>4개 소스 동시 수집 (~100건)</li><li>제목 기준 중복 제거</li><li>소스 하나가 실패해도 계속</li></ul><div class="out">→ Item[] (제목·URL·RSS요약·발행시각)</div></div>
+ <div class="arrow">➜</div>
+ <div class="node c2"><span class="k">2 예선 preselect</span><h2>규칙 점수</h2><ul><li>키워드 가중치(제목×2 + 요약)</li><li>최신성 0~6점</li><li>제외 유형 감점(주가·인사·포토)</li><li>상위 24건 · 소스당 8건</li></ul><div class="out">→ 탈락 사유 전부 selection_log.json</div></div>
+ <div class="arrow">➜</div>
+ <div class="node c3"><span class="k">3 본선 judge</span><h2>LLM 한 건씩 채점</h2><ul><li>관련성×2 + 실행가능성×2 + 신뢰도 (25점)</li><li>15점 이상 · 소스당 2건</li><li>상위 5건 선택, 나머지는 <b>예비</b></li></ul><div class="out">→ 점수·라벨·사유 기록</div></div>
+ <div class="arrow">➜</div>
+ <div class="node c4"><span class="k">4 요약 summarize</span><h2>근거 기반 요약</h2><ul><li>근거 = RSS 요약</li><li>짧거나 잘렸으면 robots.txt 확인 → trafilatura 원문 추가</li><li>칸: 제목·요약·<b>취준생에게 의미</b>·이번 주 할 일·근거 문장</li></ul><div class="out">→ 요약 JSON + 근거 문장(원문 복사)</div></div>
+ <div class="arrow">➜</div>
+ <div class="node c5"><span class="k">5 검수 verify</span><h2>코드 + LLM</h2><ul><li><b>코드</b>: 근거 문장이 원문에 그대로 있나, 숫자가 근거에 있나, 빈 칸</li><li><b>LLM</b>: 근거에 없는 사실·과장·오해석</li><li class="red">FAIL → 지적 사항을 주고 재작성 (최대 2회)</li><li>3회 실패 → 건너뜀, 3건 미만이면 예비 투입</li></ul><div class="out">→ verify_log.json (시도별)</div></div>
+ <div class="arrow">➜</div>
+ <div class="node c6"><span class="k">6 발행 publish</span><h2>웹 뉴스레터</h2><ul><li>site/index.html (최신호)</li><li>issues/날짜.html · archive</li><li>runs/날짜.html (선별·검수 기록)</li><li>feed.xml (RSS 구독 알림)</li><li>git push → GitHub Pages</li><li>Discord/Slack 웹훅(.env 있을 때)</li></ul><div class="out">0건인 날: "오늘은 없음" 안내 발행</div></div>
+</div>
+<div class="loop">
+ <div class="box"><h3>🔁 실패해도 멈추지 않는 장치</h3>소스 실패 → 나머지로 진행 · LLM 호출 실패 → 재시도 2회 · 요약 오류 → 그 기사만 건너뜀 · 검수 3회 실패 → 건너뛰고 예비 후보로 보충 · 통과 0건 → 안내문 발행</div>
+ <div class="box"><h3>🧠 LLM 백엔드 자동 선택</h3>OpenAI API → Claude Code CLI(<code>claude -p</code>, 본선 haiku / 요약·검수 sonnet) → <b>rules</b>(LLM 없이 규칙 채점·근거 발췌·코드 검수만) 순으로 쓸 수 있는 것을 고른다.</div>
+ <div class="box"><h3>🧪 검수 시험</h3><code>--inject-fault</code>: 첫 기사 첫 요약에 <span class="red">"신입 AI 개발자 1,250명 채용"</span>과 "(업계 최초)"를 끼워 넣음 → 코드 검수가 숫자 불일치로 <span class="red">FAIL</span> → 재작성 → <span class="green">PASS</span>. 단위 테스트 6개(pytest).</div>
+</div>
+</div></body></html>
