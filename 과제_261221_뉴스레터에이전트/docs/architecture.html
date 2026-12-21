@@ -6,7 +6,7 @@ body{margin:0;background:#f6f7fb;font-family:'Pretendard','Malgun Gothic',system
 .wrap{width:1400px;padding:30px 36px}
 h1{margin:0 0 4px;font-size:28px}.sub{color:#5b6478;margin:0 0 22px;font-size:15px}
 .row{display:flex;align-items:stretch;gap:0}
-.node{flex:1;background:#fff;border:2px solid #d0d6e6;border-radius:14px;padding:14px 14px 12px;position:relative;min-height:340px}
+.node{flex:1;background:#fff;border:2px solid #d0d6e6;border-radius:14px;padding:14px 14px 12px;position:relative;min-height:370px}
 .node h2{margin:0 0 2px;font-size:17px}.node .k{font-size:12px;color:#fff;display:inline-block;padding:1px 8px;border-radius:99px;margin-bottom:6px}
 .node ul{margin:6px 0 0;padding-left:17px;font-size:13px;line-height:1.55}
 .node .out{position:absolute;bottom:10px;left:14px;right:14px;font-size:12px;color:#5b6478;border-top:1px dashed #d0d6e6;padding-top:6px}
@@ -40,13 +40,13 @@ h1{margin:0 0 4px;font-size:28px}.sub{color:#5b6478;margin:0 0 22px;font-size:15
  <div class="arrow">➜</div>
  <div class="node c4"><span class="k">4 요약 summarize</span><h2>근거 기반 요약</h2><ul><li>근거 = RSS 요약</li><li>짧거나 잘렸으면 robots.txt 확인 → trafilatura 원문 추가</li><li>칸: 제목·요약·<b>취준생에게 의미</b>·이번 주 할 일·근거 문장</li></ul><div class="out">→ 요약 JSON + 근거 문장(원문 복사)</div></div>
  <div class="arrow">➜</div>
- <div class="node c5"><span class="k">5 검수 verify</span><h2>코드 + LLM</h2><ul><li><b>코드</b>: 근거 문장이 원문에 그대로 있나, 숫자가 근거에 있나, 빈 칸</li><li><b>LLM</b>: 근거에 없는 사실·과장·오해석</li><li class="red">FAIL → 지적 사항을 주고 재작성 (최대 2회)</li><li>3회 실패 → 건너뜀, 3건 미만이면 예비 투입</li></ul><div class="out">→ verify_log.json (시도별)</div></div>
+ <div class="node c5"><span class="k">5 검수 verify</span><h2>코드 + LLM</h2><ul><li><b>코드</b>: 근거 문장이 원문에 그대로 있나, 숫자가 근거에 있나, 빈 칸</li><li><b>LLM</b>: 근거에 없는 사실·과장·오해석</li><li class="red">FAIL → 지적 사항을 주고 재작성 (최대 2회)</li><li>minor만 → 1회 다듬기</li><li>3회 실패 → 건너뜀, 3건 미만이면 예비 투입</li></ul><div class="out">→ verify_log.json (시도별)</div></div>
  <div class="arrow">➜</div>
  <div class="node c6"><span class="k">6 발행 publish</span><h2>웹 뉴스레터</h2><ul><li>site/index.html (최신호)</li><li>issues/날짜.html · archive</li><li>runs/날짜.html (선별·검수 기록)</li><li>feed.xml (RSS 구독 알림)</li><li>git push → GitHub Pages</li><li>Discord/Slack 웹훅(.env 있을 때)</li></ul><div class="out">0건인 날: "오늘은 없음" 안내 발행</div></div>
 </div>
 <div class="loop">
  <div class="box"><h3>🔁 실패해도 멈추지 않는 장치</h3>소스 실패 → 나머지로 진행 · LLM 호출 실패 → 재시도 2회 · 요약 오류 → 그 기사만 건너뜀 · 검수 3회 실패 → 건너뛰고 예비 후보로 보충 · 통과 0건 → 안내문 발행</div>
  <div class="box"><h3>🧠 LLM 백엔드 자동 선택</h3>OpenAI API → Claude Code CLI(<code>claude -p</code>, 본선 haiku / 요약·검수 sonnet) → <b>rules</b>(LLM 없이 규칙 채점·근거 발췌·코드 검수만) 순으로 쓸 수 있는 것을 고른다.</div>
- <div class="box"><h3>🧪 검수 시험</h3><code>--inject-fault</code>: 첫 기사 첫 요약에 <span class="red">"신입 AI 개발자 1,250명 채용"</span>과 "(업계 최초)"를 끼워 넣음 → 코드 검수가 숫자 불일치로 <span class="red">FAIL</span> → 재작성 → <span class="green">PASS</span>. 단위 테스트 6개(pytest).</div>
+ <div class="box"><h3>🧪 검수 시험</h3><code>--inject-fault</code>: 첫 기사 첫 요약에 <span class="red">"신입 AI 개발자 1,250명 채용"</span>과 "(업계 최초)"를 끼워 넣음 → 코드 검수가 숫자 불일치로 <span class="red">FAIL</span> → 재작성 → <span class="green">PASS</span>. 자동 테스트 22개(pytest): 0건인 날·소스 장애·LLM 장애·예비 투입·웹훅·push.</div>
 </div>
 </div></body></html>
