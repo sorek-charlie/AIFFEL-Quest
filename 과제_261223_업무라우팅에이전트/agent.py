@@ -4,6 +4,7 @@
                                        └─(애매)→ LLM 투표 5번 ┴→ 넘기기 판단 ─┬→ 범주별 처리 → 결과 검증 ─┬→ 끝
                                                                               │                ↑ 1번 다시 ┘│
                                                                               └→ 확인 필요(사람) ←──────────┘
+- 규칙이 일정·지출로 확정하지 않은 메시지는 먼저 저장된 기록 30건에서 같은 질문을 찾는다(recall, core/memory.py).
 - 범주를 고르는 노드(규칙·LLM)와 넘길지 정하는 노드(handoff_gate)를 나눴다.
   넘기는 기준(τ, 위험 단어, 금액 한도)을 바꿔도 분류 프롬프트는 그대로다.
 - 확신도는 LLM이 스스로 적은 값이 아니라, 같은 질문에 5번 투표시켜 같은 답이 나온 비율이다.
@@ -19,7 +20,7 @@ from typing import Optional, TypedDict
 
 from langgraph.graph import END, StateGraph
 
-from core import config, handlers, rules
+from core import config, handlers, memory, rules
 from core.llm import cost_usd, get_llm
 
 ALIASES = {"설비기술": "설비 기술", "설비": "설비 기술", "범위밖": "범위 밖", "기타": "범위 밖", "지원 사업": "지원사업"}
@@ -100,7 +101,7 @@ def _ms(t0):
 
 
 def _cfg(s, k):
-    defaults = {"rules": config.RULES_VERSION, "prompt": config.ROUTER_PROMPT, "tau": config.TAU}
+    defaults = {"rules": config.RULES_VERSION, "prompt": config.ROUTER_PROMPT, "tau": config.TAU, "memory": True}
     return (s.get("cfg") or {}).get(k, defaults[k])
 
 
@@ -122,6 +123,23 @@ def rule_router(s):
         if len(hits) > 1:
             out["extra"] = f"추가 요청 있음: {' · '.join(hits[1:])} (우선순위가 높은 하나만 처리)"
     return out
+
+
+def recall(s):
+    """저장된 기록에서 같은 질문을 찾는다. 못 찾으면 원래 흐름으로 간다."""
+    costs = list(s["costs"])
+    rec, conf, votes, ms = memory.find(s["masked"], get_llm(), costs)
+    step = {"step": "비슷한 기록 찾기", "ms": ms}
+    if votes:
+        step["votes"] = votes
+    reuse = rec and rec["category"] not in ("일정", "지출")
+    if not rec or conf < (1.0 if reuse else _cfg(s, "tau")):  # 저장된 답은 모든 표가 같을 때만 쓴다
+        return {"costs": costs, "trace": s["trace"] + [dict(step, note="같은 질문 없음")]}
+    out = {"category": rec["category"], "confidence": conf, "source": "memory", "extra": "", "costs": costs}
+    if not reuse:  # 날짜·금액은 새 메시지로 다시 처리한다
+        return dict(out, trace=s["trace"] + [dict(step, note=f"같은 종류: {rec['masked']} — 값은 새로 읽음")])
+    return dict(out, result=dict(rec["result"], from_record=rec["masked"]),
+                trace=s["trace"] + [dict(step, note=f"저장된 답 사용: {rec['masked']}")])
 
 
 def llm_router(s):
@@ -190,7 +208,16 @@ def finish(s):
 
 # ── 갈림길
 def after_rules(s):
-    return "handoff_gate" if s.get("source") == "rule" else "llm_router"
+    fixed = s.get("source") == "rule"
+    if _cfg(s, "memory") and not rules.risk_hit(s["masked"]) and not (fixed and s["category"] in ("일정", "지출")):
+        return "recall"
+    return "handoff_gate" if fixed else "llm_router"
+
+
+def after_recall(s):
+    if s.get("result"):
+        return "finish"
+    return "handoff_gate" if s.get("source") else "llm_router"
 
 
 def after_gate(s):
@@ -207,13 +234,14 @@ def after_verify(s):
 
 def build():
     g = StateGraph(GraphState)
-    for name, fn in [("normalize", normalize), ("rule_router", rule_router), ("llm_router", llm_router),
+    for name, fn in [("normalize", normalize), ("rule_router", rule_router), ("recall", recall), ("llm_router", llm_router),
                      ("handoff_gate", handoff_gate), ("handle", handle), ("verify", verify),
                      ("human_queue", human_queue), ("finish", finish)]:
         g.add_node(name, fn)
     g.set_entry_point("normalize")
     g.add_edge("normalize", "rule_router")
-    g.add_conditional_edges("rule_router", after_rules, {"llm_router": "llm_router", "handoff_gate": "handoff_gate"})
+    g.add_conditional_edges("rule_router", after_rules, {"recall": "recall", "llm_router": "llm_router", "handoff_gate": "handoff_gate"})
+    g.add_conditional_edges("recall", after_recall, {"finish": "finish", "llm_router": "llm_router", "handoff_gate": "handoff_gate"})
     g.add_edge("llm_router", "handoff_gate")
     g.add_conditional_edges("handoff_gate", after_gate, {"human_queue": "human_queue", "handle": "handle"})
     g.add_edge("handle", "verify")

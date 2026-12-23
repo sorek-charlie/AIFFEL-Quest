@@ -275,7 +275,7 @@ def run_pipeline(rows, cfg):
     """고른 설정으로 전체 그래프를 돌린다. τ는 0으로 두고 뒤에서 τ마다 다시 계산한다."""
     out = {}
     for r in rows:
-        s = agent.run(r["text"], dict(cfg, tau=0.0))
+        s = agent.run(r["text"], dict(cfg, tau=0.0, memory=False))
         out[r["id"]] = s
     return out
 

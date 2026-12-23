@@ -7,11 +7,12 @@
 """
 import csv
 import json
+import shutil
 import sqlite3
 import threading
 from datetime import datetime
 
-from .config import DATA, DB_PATH, KST
+from .config import DATA, DB_PATH, KST, SEED_PATH
 
 _lock = threading.Lock()
 SCHEMA = """
@@ -39,6 +40,8 @@ _migrated = False
 def _db():
     global _migrated
     DATA.mkdir(exist_ok=True)
+    if not DB_PATH.exists() and DB_PATH.name == "runs.db" and SEED_PATH.exists():
+        shutil.copyfile(SEED_PATH, DB_PATH)  # 처음 켤 때는 기록 30건으로 시작한다
     con = sqlite3.connect(DB_PATH, timeout=10)
     con.executescript(SCHEMA)
     if not _migrated:
@@ -158,6 +161,8 @@ def summary(category, handoff, reason, res):
     if k == "expense":
         a = res.get("amount")
         return f"{a:,}원 · {res.get('account')} · {res.get('payment')}" if isinstance(a, int) else "금액 없음"
+    if k == "guide":
+        return (res.get("answer") or [""])[0]
     if k == "grant":
         ans = (res.get("answer") or [""])[0]
         return f"{ans} {res.get('cite') or ''}".strip()
@@ -167,15 +172,16 @@ def summary(category, handoff, reason, res):
 
 
 def list_history(limit=20, categories=None):
-    """항목별로 최근 기록 limit개씩."""
+    """항목별로 최근 기록 limit개씩. 같은 문장은 가장 최근 것 하나만 보인다(기록 자체는 모두 남는다)."""
     from .config import LABELS
     out = {}
     with _db() as con:
         con.row_factory = sqlite3.Row
         for c in categories or LABELS:
             rows = con.execute("SELECT id, ts, masked, category, confidence, source, handoff, reason, result_json, total_ms,"
-                               " origin, expected, confirmed FROM runs WHERE category=? ORDER BY id DESC LIMIT ?", (c, limit)).fetchall()
-            total = con.execute("SELECT COUNT(*) FROM runs WHERE category=?", (c,)).fetchone()[0]
+                               " origin, expected, confirmed FROM runs WHERE id IN"
+                               " (SELECT MAX(id) FROM runs GROUP BY masked) AND category=? ORDER BY id DESC LIMIT ?", (c, limit)).fetchall()
+            total = con.execute("SELECT COUNT(*) FROM runs WHERE id IN (SELECT MAX(id) FROM runs GROUP BY masked) AND category=?", (c,)).fetchone()[0]
             items = []
             for r in rows:
                 res = json.loads(r["result_json"] or "null")

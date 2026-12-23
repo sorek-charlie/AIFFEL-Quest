@@ -87,6 +87,21 @@
 
 키 없이 배선만 보려면: `python tests/test_offline.py`, `python evaluate.py --rules-only`, `python evaluate.py --fake`(가짜 모델, 점수로 쓰지 않음).
 
+## 기록 30건과 비슷한 질문
+
+`data/history_seed.db`에 **서로 다른 기록 30건**(항목별 6건)이 들어 있습니다. 처음 켜면 이 30건이 '지난 기록'으로 보이고, 비슷한 메시지가 오면 이 DB를 참고해 답합니다([core/memory.py](core/memory.py)).
+
+| 기록의 항목 | 비슷한 메시지가 오면 |
+|---|---|
+| 지원사업 · 설비 기술 · 범위 밖 | 저장된 답을 돌려줌. 사업 · 설비 이름이 같고 LLM 5표가 모두 같은 기록을 고를 때만 |
+| 일정 · 지출 | 범주만 참고하고 날짜 · 금액은 새 메시지로 다시 처리 |
+
+- 30건 중 22건은 에이전트가 실제로 처리한 결과이고, 8건(견본 공고에 없는 사업 2건, 범위 밖 6건)은 사람이 쓴 안내 답입니다. 모르는 마감일은 지어내지 않고 확인할 곳을 알려 줍니다.
+- 위험 단어와 100만 원 초과 지출은 비슷한 기록이 있어도 사람에게 넘깁니다. 비슷한 기록이 없으면 원래 흐름대로 처리합니다.
+- 근거 문서의 줄이 바뀌면 그 기록의 답은 쓰지 않습니다. 평가(`evaluate.py`)에서는 이 기능을 끕니다.
+- 기록을 바꾸려면 [data/history_seed.csv](data/history_seed.csv)를 고치고 `python tools/build_history.py`를 실행합니다. 지난 기록을 30건으로 되돌리려면 서버를 끄고 `python tools/build_history.py --reset`을 실행합니다(이전 기록은 백업).
+- 확인: `python tools/check_recall.py` (비슷한 문장 · 다른 문장 24건, OpenAI를 부름)
+
 ## 관련 문서
 
 | 문서 | 내용 |
@@ -109,16 +124,20 @@ core/
   llm.py            OpenAI 호출(옵션 자동 맞춤, 토큰·비용·시간 기록), 오프라인 가짜 모델
   rules.py          규칙 필터 v1·v2·v3, 개인정보 가리기, 날짜·시간·금액 읽기
   docs.py           search_docs — 범주에 연결된 문서 폴더만 읽음
+  memory.py         기록 30건에서 비슷한 질문 찾기
   handlers.py       범주별 처리(도구 호출)와 코드 검증
   store.py          data/runs.db (실행 · 넘긴 건 · 비용 · 지난 기록), 확인한 일정·지출 CSV
 prompts/            라우터 v1·v2, 범주별 처리, 채점기 프롬프트
 data/evalset.csv    평가셋 30건 (정답 범주, 넘겨야 하는지, 담을 값, 담으면 안 되는 값, tune/holdout)
 data/judge_calibration.csv  채점기 확인용 모범·나쁜 답안 10건
+data/history_seed.csv · .db  서로 다른 기록 30건 (질문 목록 · 처리 결과 DB)
 data/demo_cases.csv 데모용 케이스: 일정·지출·지원사업·설비 기술·범위 밖 20개씩 (넘김이 맞는 것 포함)
 docs/grants, docs/manual, docs/expense_codes.md   범주별 근거 문서 (견본)
 docs/screens/       README · REPORT에 쓰는 화면 캡처
 web/                데모 화면 (HTML · CSS · JS)
 reports/            채점 결과 (보고서, 혼동 행렬 그림, 실험 기록)
+tools/build_history.py  기록 30건 만들기 · 지난 기록 되돌리기
+tools/check_recall.py   비슷한 질문 찾기 확인
 tools/split_evalset.py  평가셋을 조정용·holdout으로 나눈 코드 (시드 42, 범주별 층화)
 ```
 

@@ -10,7 +10,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from datetime import date  # noqa: E402
 
 import agent  # noqa: E402
-from core import rules  # noqa: E402
+from core import config, memory, rules  # noqa: E402
 
 T = date(2026, 12, 23)
 
@@ -43,7 +43,21 @@ def test_graph():
         assert k in out
 
 
+def test_memory():
+    recs = memory.records()
+    assert len(recs) == 30 and len({r["masked"] for r in recs}) == 30
+    assert {c: sum(r["category"] == c for r in recs) for c in config.LABELS} == dict.fromkeys(config.LABELS, 6)
+    assert all(memory.evidence_ok(r) for r in recs)  # 근거 문서를 고쳤으면 tools/build_history.py를 다시 돌린다
+    s = agent.run("수질개선 지원사업 마감 언제야")  # 저장된 문장과 같음(문장부호만 다름)
+    assert s["source"] == "memory" and not s["handoff"] and s["result"]["kind"] == "guide"
+    assert agent.run("수질개선 지원사업 마감 언제야", {"memory": False})["source"] == "rule"  # 채점할 때는 끈다
+    assert memory.targets("수출 바우처 마감") != memory.targets("스마트공장 마감")
+    s = agent.run("그거 처리해 줘. 연기 나")
+    assert s["handoff"] and "위험" in s["reason"]
+
+
 if __name__ == "__main__":
     test_rules()
     test_graph()
+    test_memory()
     print("오프라인 시험 통과")

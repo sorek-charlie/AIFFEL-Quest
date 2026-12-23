@@ -65,10 +65,19 @@ def _check(name, ok, note=""):
     return {"name": name, "ok": bool(ok), "note": note}
 
 
+def _calendar(today):
+    """'다음 주 목요일' 같은 말을 모델이 세지 않고 찾아 읽도록 날짜표를 준다."""
+    from datetime import timedelta
+    monday = today - timedelta(days=today.weekday())
+    return "\n".join(f"{name}: " + ", ".join(f"{WEEK[i]} {(monday + timedelta(days=w * 7 + i)).isoformat()}" for i in range(7))
+                     for w, name in enumerate(["이번 주", "다음 주"]))
+
+
 # ── 일정
 def schedule(text, llm, costs, feedback=""):
     today = config.today()
     sys = _fill(config.prompt("handle_schedule"), today=today.isoformat(), weekday=WEEK[today.weekday()])
+    sys += "\n\n## 날짜표\n" + _calendar(today)
     msgs = [{"role": "system", "content": sys}, {"role": "user", "content": text + feedback}]
     r = llm.call(model=config.MODEL_SMALL, messages=msgs, tools=[CREATE_EVENT], tool_choice=_force("create_event"), max_tokens=400)
     _record(costs, "일정 처리", r)

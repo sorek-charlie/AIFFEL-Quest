@@ -6,6 +6,8 @@ __pycache__/
 
 # 실제 사용 기록 (가린 문장이라도 올리지 않음)
 data/runs.db
+data/runs_backup*.db
+data/*.tmp.db
 data/candidates.csv
 data/calendar.csv
 data/expenses.csv

@@ -201,6 +201,7 @@
   const callApi = (text) => post('/api/route', { message: text });
 
   // ── 그리기
+  const SOURCE = { rule: '규칙', llm: 'LLM 투표', memory: '비슷한 기록', guide: '안내 답' };
   function ring(conf, hold) {
     const C = 2 * Math.PI * 44, off = C * (1 - conf);
     return `<div class="ring${hold ? ' hold' : ''}" role="img" aria-label="확신도 ${Math.round(conf * 100)}퍼센트"><svg viewBox="0 0 108 108"><circle class="bg" cx="54" cy="54" r="44"/><circle class="fg" cx="54" cy="54" r="44" stroke-dasharray="${C.toFixed(1)}" stroke-dashoffset="${off.toFixed(1)}"/></svg><div><b>${Math.round(conf * 100)}%</b><small>확신도</small></div></div>`;
@@ -222,6 +223,9 @@
         <dl class="kv" style="margin-top:12px"><dt>날짜</dt><dd>${esc(fmtDate(r.date))}</dd><dt>거래처</dt><dd>${esc(r.vendor)}</dd><dt>계정</dt><dd>${esc(r.acct)}</dd><dt>결제</dt><dd>${esc(r.pay)}</dd></dl></div>
         <div class="actions"><button type="button" class="btn fill act" data-confirm="1" data-msg="미리보기만 했습니다. 서버에 연결되면 이 버튼을 누를 때만 지출 기록에 추가합니다.">지출 기록에 추가</button></div><p class="toast" role="status"></p></div>`;
     }
+    if (r.kind === 'guide') {
+      return `<div class="out"><h4>안내 답변</h4><div class="card answer">${r.answer.map((a) => `<p>${esc(a)}</p>`).join('')}</div></div>`;
+    }
     if (r.kind === 'grant') {
       return `<div class="out"><h4>답변 · 근거와 함께</h4><div class="card answer">${r.answer.map((a, i) => `<p>${esc(a)}${i === 0 ? `<span class="cite">${esc(r.cite)}</span>` : ''}</p>`).join('')}<p style="color:var(--sub);font-size:14px;margin:6px 0 0">견본 공고문 기준입니다. 실제 공고의 원문으로 바꿔 씁니다.</p></div></div>`;
     }
@@ -234,6 +238,7 @@
     const searchedOnly = d.handoff && /찾지 못함/.test(d.reason || '');
     if (e && searchedOnly) ev = `<h4>찾아본 부분</h4><div class="evid"><small>${esc(e.file)} · 답이 될 줄이 없어 쓰지 않음</small>${e.lines.map((l) => `<div>${esc(l)}</div>`).join('')}</div>`;
     else if (e) ev = `<h4>근거</h4><div class="evid"><small>${esc(e.file)}</small>${e.lines.map((l, i) => (i === e.mark ? `<div><mark>${esc(l)}</mark></div>` : `<div>${esc(l)}</div>`)).join('')}</div>`;
+    else if (d.result && d.result.kind === 'guide') ev = `<h4>근거</h4><div class="evid"><small>읽은 문서 없음</small>사람이 미리 써 둔 안내 답입니다.</div>`;
     else ev = `<h4>근거</h4><div class="evid"><small>읽은 문서 없음</small>범주를 정하지 못해 어떤 문서도 읽지 않았습니다.</div>`;
     const checks = (d.checks || []).length ? `<h4>결과 검증</h4><ul class="checks">${d.checks.map((c) => `<li class="${c.ok ? 'ok' : 'no'}"><b>${c.ok ? '통과' : '걸림'}</b>${esc(c.name)}<span>${esc(c.note)}</span></li>`).join('')}</ul>` : '';
     const c = d.cost;
@@ -247,7 +252,7 @@
   }
   function render(d) {
     const hold = d.handoff;
-    $('#result').innerHTML = `<div class="r-main">${replayLine(d)}<div class="r-head"><div><span class="r-kicker">${d.source === 'rule' ? '고른 범주 · 규칙' : '고른 범주 · LLM 투표'}</span><div class="r-cat">${esc(hold && d.category === '범위 밖' ? '범위 밖' : d.category)}</div>
+    $('#result').innerHTML = `<div class="r-main">${replayLine(d)}<div class="r-head"><div><span class="r-kicker">고른 범주 · ${SOURCE[d.source] || 'LLM 투표'}</span><div class="r-cat">${esc(hold && d.category === '범위 밖' ? '범위 밖' : d.category)}</div>
       <span class="r-state ${hold ? 'hold' : 'ok'}">${hold ? '확인 필요 · 넘김' : '처리 완료'}</span>${d.extra ? `<div class="r-extra">${esc(d.extra)}</div>` : ''}</div>${ring(d.confidence, hold)}</div>${outHTML(d)}</div>
       <aside class="r-side" aria-label="판단 과정과 근거">${sideHTML(d)}</aside>`;
   }
@@ -316,7 +321,7 @@
       return `<button type="button" class="h-row${histOn === it.id ? ' on' : ''}" data-id="${it.id}">
         <span class="h-time">${esc(fmtTs(it.ts))}</span>
         <span class="h-main"><span class="h-text">${esc(it.masked)}</span><span class="h-sum">${esc(it.summary)}</span></span>
-        <span class="h-meta">${miss}${it.origin === '케이스' ? '<span class="h-tag">케이스</span>' : ''}<span class="h-conf">${Math.round((it.confidence || 0) * 100)}% · ${it.source === 'rule' ? '규칙' : 'LLM'}</span><span class="h-state ${st[0]}">${st[1]}</span></span>
+        <span class="h-meta">${miss}${it.origin === '케이스' ? '<span class="h-tag">케이스</span>' : ''}<span class="h-conf">${Math.round((it.confidence || 0) * 100)}% · ${{ rule: '규칙', memory: '기록', guide: '안내' }[it.source] || 'LLM'}</span><span class="h-state ${st[0]}">${st[1]}</span></span>
       </button>`;
     }).join('');
   }
