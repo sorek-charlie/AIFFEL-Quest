@@ -17,6 +17,7 @@ import re
 import sys
 import time
 from collections import Counter, defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 
 ap = argparse.ArgumentParser(description="업무 메시지 라우터 채점")
@@ -40,6 +41,12 @@ CACHE_PATH = OUTDIR / "cache" / "votes.json"
 TODAY = config.today()
 L = config.LABELS
 SHORT = {"일정": "일정", "지출": "지출", "지원사업": "지원", "설비 기술": "설비", "범위 밖": "밖"}
+
+
+def pmap(fn, items, workers=5):
+    """LLM 호출을 몇 개씩 동시에 한다. 결과 순서와 채점 방법은 차례로 할 때와 같다."""
+    with ThreadPoolExecutor(max_workers=workers) as ex:
+        return list(ex.map(fn, items))
 
 
 # ── 평가셋
@@ -171,8 +178,7 @@ def plot_cm(cm, title, path):
 
 # ── 라우터 변형 (같은 문장, 같은 투표로 비교)
 def run_variants(rows, use_llm=True):
-    out = {}
-    for r in rows:
+    def one(r):
         masked, _ = rules.mask(r["text"])
         rec = {"masked": masked}
         for ver in ("v1", "v2", "v3"):
@@ -182,8 +188,8 @@ def run_variants(rows, use_llm=True):
                 t0 = time.perf_counter()
                 rec[p] = agent.vote(masked, p)
                 rec[p]["wall_ms"] = int((time.perf_counter() - t0) * 1000)
-        out[r["id"]] = rec
-    return out
+        return r["id"], rec
+    return dict(pmap(one, rows))
 
 
 def predict(rec, variant):
@@ -253,11 +259,11 @@ def judge(message, category, result_txt, evidence):
 
 def calibrate_judge():
     rows = list(csv.DictReader((config.DATA / "judge_calibration.csv").open(encoding="utf-8")))
-    out = []
-    for r in rows:
+    def one(r):
         ok, failed, reason, _ = judge(r["message"], r["category"], expand(r["result"]), expand(r["evidence"]))
-        out.append({"id": r["id"], "expected": r["expected"], "got": "pass" if ok else "fail", "match": (r["expected"] == "pass") == ok,
+        return ({"id": r["id"], "expected": r["expected"], "got": "pass" if ok else "fail", "match": (r["expected"] == "pass") == ok,
                     "why": r["why"], "reason": reason})
+    out = pmap(one, rows)
     gold = [o for o in out if o["expected"] == "pass"]
     bad = [o for o in out if o["expected"] == "fail"]
     stat = {"agreement": sum(o["match"] for o in out) / len(out), "golden_pass": sum(o["match"] for o in gold) / len(gold),
@@ -273,11 +279,7 @@ def evidence_text(res):
 
 def run_pipeline(rows, cfg):
     """고른 설정으로 전체 그래프를 돌린다. τ는 0으로 두고 뒤에서 τ마다 다시 계산한다."""
-    out = {}
-    for r in rows:
-        s = agent.run(r["text"], dict(cfg, tau=0.0, memory=False))
-        out[r["id"]] = s
-    return out
+    return dict(pmap(lambda r: (r["id"], agent.run(r["text"], dict(cfg, tau=0.0, memory=False))), rows))
 
 
 def final_handoff(s, tau):
@@ -314,8 +316,7 @@ def tau_table(rows, states, taus):
 
 
 def grade_processing(rows, states, tau, use_judge, judge_ok):
-    items = []
-    for r in rows:
+    def one(r):
         s = states[r["id"]]
         h, why = final_handoff(s, tau)
         it = {"id": r["id"], "text": r["text"], "gold": r["label"], "pred": s["category"], "conf": s["confidence"],
@@ -336,8 +337,8 @@ def grade_processing(rows, states, tau, use_judge, judge_ok):
         elif res:
             it["result"] = check_text(res)
         it["cause"] = cause_of(it, s)
-        items.append(it)
-    return items
+        return it
+    return pmap(one, rows)
 
 
 def cause_of(it, s):

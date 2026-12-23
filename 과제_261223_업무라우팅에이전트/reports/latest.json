@@ -1,0 +1,11 @@
+{
+  "when": "2026-12-23 15:16",
+  "config": "규칙 v3 + LLM router_v2 · τ 0.6",
+  "tune": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "processing_pass": 1.0,
+    "e2e": 1.0,
+    "handoff_rate": 0.38095238095238093
+  }
+}

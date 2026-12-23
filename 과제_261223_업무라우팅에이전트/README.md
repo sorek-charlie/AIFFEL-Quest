@@ -27,7 +27,7 @@
 
 ## 과제 요구사항과 확인할 곳
 
-> ⏳ 표시는 `evaluate.bat`(조정용) · `holdout.bat`(마지막 한 번)을 실행하면 생기는 파일입니다.
+> ⏳ 표시는 `holdout.bat`(마지막 한 번)을 실행하면 생기는 파일입니다. 조정용 채점은 2026-12-23에 마쳤습니다.
 
 ### 필수 구현 6단계
 
@@ -37,7 +37,7 @@
 | 2 | 정답 붙인 입력 20건 이상, 조정용과 holdout 나누기 | 30건(조정용 21 · holdout 9), 넘김이 정답 10건, 단어 함정 3건. 범주별 층화, 시드 42, 라우터를 만들기 전에 나눔 | [evalset.csv](data/evalset.csv) · [나눈 코드](tools/split_evalset.py) · [REPORT 3절](REPORT.md#3-평가셋) |
 | 3 | 라우터, 애매한 입력을 넘기는 기준 | 규칙(v1·v2·v3) → 애매하면 LLM 5번 투표, 확신도 = 같은 답 비율. 넘길지 정하는 노드(`handoff_gate`)를 분류와 따로 둠 | [agent.py](agent.py) · [규칙](core/rules.py) · [프롬프트 v1](prompts/router_v1.md) · [v2](prompts/router_v2.md) |
 | 4 | 고른 범주에 맞는 처리 | 일정 `create_event`, 지출 `append_expense`+계정과목 표, 지원사업·설비 기술 `search_docs`(그 범주 폴더만) | [handlers.py](core/handlers.py) · [docs.py](core/docs.py) · [처리 프롬프트](prompts/) · [공고(견본)](docs/grants/) · [매뉴얼(견본)](docs/manual/) · [계정과목 표](docs/expense_codes.md) |
-| 5 | 조정용으로 고친 뒤 holdout으로 최종 점수, 처리 결과를 미리 정한 기준으로 채점, 틀린 사례 원인 기록 | 라우터 7가지 비교(정확도 · macro F1 · 혼동 행렬), τ 표, must_include/must_not_include 코드 채점 + 검증한 LLM 채점기, 실패 원인 분류, holdout 봉인 | [evaluate.py](evaluate.py) · [조정용 보고서 ⏳](reports/tune_report.md) · [holdout 보고서 ⏳](reports/holdout_report.md) · [실험 기록 ⏳](reports/experiments.csv) · [실패 목록 ⏳](reports/failures_tune.csv) · [REPORT 4절](REPORT.md#4-측정-결과) |
+| 5 | 조정용으로 고친 뒤 holdout으로 최종 점수, 처리 결과를 미리 정한 기준으로 채점, 틀린 사례 원인 기록 | 라우터 7가지 비교(정확도 · macro F1 · 혼동 행렬), τ 표, must_include/must_not_include 코드 채점 + 검증한 LLM 채점기, 실패 원인 분류, holdout 봉인 | [evaluate.py](evaluate.py) · [조정용 보고서](reports/tune_report.md) · [holdout 보고서 ⏳](reports/holdout_report.md) · [실험 기록](reports/experiments.csv) · [실패 목록](reports/failures_tune.csv) · [REPORT 4절](REPORT.md#4-측정-결과) |
 | 6 | 입력해 보는 화면, 결과와 함께 범주 · 확신도 · 넘기기 여부 | HTML 화면 + FastAPI 서버. 판단 과정, 근거 줄, 검증, 비용, 항목별 지난 기록 | [web/](web/) · [app.py](app.py) · [위 화면 캡처](#데모-화면) · [REPORT 6절](REPORT.md#6-데모-화면) |
 | 선택 | 결과 검증(근거에 없는 숫자 · 내용) | 금액 · 날짜 · 시간 · 숫자를 코드로 입력·근거와 대조 → 1번 다시 → 또 걸리면 넘김 | [verify 노드](agent.py) · [검사 항목](core/handlers.py) |
 
@@ -70,7 +70,7 @@
 |---|---|---|
 | 엔드투엔드 구동 및 제출물 완결성 | 화면에 입력 → 분류부터 처리 결과까지 한 번에, 범주 · 확신도 · 넘기기 여부 표시. REPORT에 화면 캡처, 범주별 처리 예시, 넘긴 예시. 저장소에 전체 코드와 REPORT | [데모 화면](#데모-화면) · [REPORT 5절](REPORT.md#5-전체-구조도) · [REPORT 6절](REPORT.md#6-데모-화면) · [실행 방법](#실행-windows) |
 | 범주 설계 및 범주별 처리의 타당성 | 범주 기준이 타당, 범위 밖 범주 따로, 범주별 근거 · 처리 방식 표, 고른 범주의 근거와 처리만 프롬프트와 실행 경로에 | [REPORT 2절](REPORT.md#2-범주-설계) · [범주별 폴더 고정(`SCOPES`)](core/docs.py) · [범주별 처리 함수](core/handlers.py) |
-| 성능 검증 및 실패 분석 | holdout을 따로 두고 정확도 · macro F1 · 혼동 행렬, 처리 결과를 미리 정한 기준으로 채점, 모범 답안으로 채점 기준 확인, 실패 사례를 읽고 원인 기록 | [조정용 보고서 ⏳](reports/tune_report.md) · [holdout 보고서 ⏳](reports/holdout_report.md) · [채점기 확인 답안](data/judge_calibration.csv) · [REPORT 4절](REPORT.md#4-측정-결과) |
+| 성능 검증 및 실패 분석 | holdout을 따로 두고 정확도 · macro F1 · 혼동 행렬, 처리 결과를 미리 정한 기준으로 채점, 모범 답안으로 채점 기준 확인, 실패 사례를 읽고 원인 기록 | [조정용 보고서](reports/tune_report.md) · [holdout 보고서 ⏳](reports/holdout_report.md) · [채점기 확인 답안](data/judge_calibration.csv) · [REPORT 4절](REPORT.md#4-측정-결과) |
 | (주의) API 키를 저장소에 올리지 않기 | `.env`는 올리지 않고 `.env.example`만 | [.gitignore](.gitignore) · [.env.example](.env.example) |
 
 ## 실행 (Windows)
