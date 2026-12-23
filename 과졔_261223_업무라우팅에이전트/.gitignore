@@ -1,0 +1,21 @@
+# 비밀 · 실행 환경
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# 실제 사용 기록 (가린 문장이라도 올리지 않음)
+data/runs.db
+data/candidates.csv
+data/calendar.csv
+data/expenses.csv
+
+# 채점 캐시 · 오프라인 시험 결과
+reports/cache/
+reports/fake/
+
+# 큰 파일 · 수업 자료 (저장소에 올리지 않음)
+/*.mp4
+/*.pdf
+docs/*.mp4
+docs/\[실습\]*
