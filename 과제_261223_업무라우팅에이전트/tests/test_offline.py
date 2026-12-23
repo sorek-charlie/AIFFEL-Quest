@@ -21,6 +21,7 @@ def test_rules():
     assert rules.mask("오늘 오후 4시 반 이사님 보고")[0] == "오늘 오후 4시 반 이사님 보고"  # '반'은 이름이 아님
     assert rules.mask("거래처 사장님 저녁 접대")[0] == "거래처 사장님 저녁 접대"
     assert rules.mask("김철수 부장님, 박과장님")[0] == "[이름] 부장님, [이름]과장님"
+    assert rules.mask("공용 주차장 이용료")[0] == "공용 주차장 이용료" and rules.mask("주차장님")[0] == "[이름]차장님"
     assert rules.amount_of("3만5천원") == 35000 and rules.amount_of("84,000원") == 84000 and rules.amount_of("380만 원") == 3800000
     assert rules.parse_date("다음 주 화요일", T) == date(2026, 12, 29)
     assert rules.parse_date("12/30", T) == date(2026, 12, 30) and rules.parse_date("1월 7일", T) == date(2027, 1, 7)
@@ -43,15 +44,28 @@ def test_graph():
         assert k in out
 
 
+def test_other_program():
+    from core.handlers import _other_program
+    smart, voucher = {"doc": "2027 스마트공장 구축 지원사업 공고"}, {"doc": "2027 경기도 수출 바우처 공고"}
+    assert _other_program("청년 일자리 지원사업", smart) and _other_program("R&D 지원사업", smart) and _other_program("스마트공장", voucher)
+    assert not _other_program("경기도 스마트공장 지원사업", smart) and not _other_program("바우처", voucher) and not _other_program("", smart)
+
+
 def test_memory():
     recs = memory.records()
-    assert len(recs) == 30 and len({r["masked"] for r in recs}) == 30
-    assert {c: sum(r["category"] == c for r in recs) for c in config.LABELS} == dict.fromkeys(config.LABELS, 6)
+    assert len(recs) == 100 and len({r["masked"] for r in recs}) == 100
+    assert {c: sum(r["category"] == c for r in recs) for c in config.LABELS} == dict.fromkeys(config.LABELS, 20)
     assert all(memory.evidence_ok(r) for r in recs)  # 근거 문서를 고쳤으면 tools/build_history.py를 다시 돌린다
     s = agent.run("수질개선 지원사업 마감 언제야")  # 저장된 문장과 같음(문장부호만 다름)
     assert s["source"] == "memory" and not s["handoff"] and s["result"]["kind"] == "guide"
     assert agent.run("수질개선 지원사업 마감 언제야", {"memory": False})["source"] == "rule"  # 채점할 때는 끈다
     assert memory.targets("수출 바우처 마감") != memory.targets("스마트공장 마감")
+    for r in recs:  # 똑같이 물으면 LLM 없이 똑같은 답 (날짜가 달라진 일정 · 지출은 다시 처리)
+        if memory.date_ok(r, r["masked"]):
+            s = agent.run(r["masked"])
+            res = {k: v for k, v in s["result"].items() if k != "from_record"}
+            assert res == r["result"] and s["category"] == r["category"] and not s["costs"], r["masked"]
+    assert memory.norm("1.5만원") != memory.norm("15만원") and memory.norm("48,000원 결제.") == memory.norm("48000원결제")
     s = agent.run("그거 처리해 줘. 연기 나")
     assert s["handoff"] and "위험" in s["reason"]
 
@@ -59,5 +73,6 @@ def test_memory():
 if __name__ == "__main__":
     test_rules()
     test_graph()
+    test_other_program()
     test_memory()
     print("오프라인 시험 통과")

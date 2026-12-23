@@ -33,7 +33,7 @@ def mask(text: str):
     for rx in (_NAME_ATTACHED, _NAME_SPACED):
         def name(m):
             nonlocal n
-            if m.group(0) in NOT_NAMES:
+            if m.group(0) in NOT_NAMES or (m.group(0).endswith("주") and re.match(r"차장(?!님)", m.string[m.end():])):  # 주차장
                 return m.group(0)
             n += 1
             return "[이름]"

@@ -38,7 +38,7 @@
 | 3 | 라우터, 애매한 입력을 넘기는 기준 | 규칙(v1·v2·v3) → 애매하면 LLM 5번 투표, 확신도 = 같은 답 비율. 넘길지 정하는 노드(`handoff_gate`)를 분류와 따로 둠 | [agent.py](agent.py) · [규칙](core/rules.py) · [프롬프트 v1](prompts/router_v1.md) · [v2](prompts/router_v2.md) |
 | 4 | 고른 범주에 맞는 처리 | 일정 `create_event`, 지출 `append_expense`+계정과목 표, 지원사업·설비 기술 `search_docs`(그 범주 폴더만) | [handlers.py](core/handlers.py) · [docs.py](core/docs.py) · [처리 프롬프트](prompts/) · [공고(견본)](docs/grants/) · [매뉴얼(견본)](docs/manual/) · [계정과목 표](docs/expense_codes.md) |
 | 5 | 조정용으로 고친 뒤 holdout으로 최종 점수, 처리 결과를 미리 정한 기준으로 채점, 틀린 사례 원인 기록 | 라우터 7가지 비교(정확도 · macro F1 · 혼동 행렬), τ 표, must_include/must_not_include 코드 채점 + 검증한 LLM 채점기, 실패 원인 분류, holdout 봉인 | [evaluate.py](evaluate.py) · [조정용 보고서 ⏳](reports/tune_report.md) · [holdout 보고서 ⏳](reports/holdout_report.md) · [실험 기록 ⏳](reports/experiments.csv) · [실패 목록 ⏳](reports/failures_tune.csv) · [REPORT 4절](REPORT.md#4-측정-결과) |
-| 6 | 입력해 보는 화면, 결과와 함께 범주 · 확신도 · 넘기기 여부 | HTML 화면 + FastAPI 서버. 판단 과정, 근거 줄, 검증, 비용, 항목별 지난 기록 20개 | [web/](web/) · [app.py](app.py) · [위 화면 캡처](#데모-화면) · [REPORT 6절](REPORT.md#6-데모-화면) |
+| 6 | 입력해 보는 화면, 결과와 함께 범주 · 확신도 · 넘기기 여부 | HTML 화면 + FastAPI 서버. 판단 과정, 근거 줄, 검증, 비용, 항목별 지난 기록 | [web/](web/) · [app.py](app.py) · [위 화면 캡처](#데모-화면) · [REPORT 6절](REPORT.md#6-데모-화면) |
 | 선택 | 결과 검증(근거에 없는 숫자 · 내용) | 금액 · 날짜 · 시간 · 숫자를 코드로 입력·근거와 대조 → 1번 다시 → 또 걸리면 넘김 | [verify 노드](agent.py) · [검사 항목](core/handlers.py) |
 
 ### 제출물 (과제의 예시 구조와 대응)
@@ -87,20 +87,22 @@
 
 키 없이 배선만 보려면: `python tests/test_offline.py`, `python evaluate.py --rules-only`, `python evaluate.py --fake`(가짜 모델, 점수로 쓰지 않음).
 
-## 기록 30건과 비슷한 질문
+## 기록 100건과 비슷한 질문
 
-`data/history_seed.db`에 **서로 다른 기록 30건**(항목별 6건)이 들어 있습니다. 처음 켜면 이 30건이 '지난 기록'으로 보이고, 비슷한 메시지가 오면 이 DB를 참고해 답합니다([core/memory.py](core/memory.py)).
+`data/history_seed.db`에 **서로 다른 기록 100건**(항목별 20건)이 들어 있습니다. 처음 켜면 이 100건이 '지난 기록'으로 보이고, 비슷한 메시지가 오면 이 DB를 참고해 답합니다([core/memory.py](core/memory.py)).
 
-| 기록의 항목 | 비슷한 메시지가 오면 |
+**똑같은 질문**에는 LLM을 부르지 않고 저장된 결과를 그대로 돌려줍니다(띄어쓰기 · 끝 문장부호는 무시). 새로 처리해 지난 기록에 쌓인 질문도 같습니다. 단, "내일 3시"처럼 가리키는 날짜가 달라진 일정 · 지출은 새 날짜로 다시 처리합니다.
+
+| 기록의 항목 | **비슷한** 메시지가 오면 |
 |---|---|
-| 지원사업 · 설비 기술 · 범위 밖 | 저장된 답을 돌려줌. 사업 · 설비 이름이 같고 LLM 5표가 모두 같은 기록을 고를 때만 |
+| 지원사업 · 설비 기술 · 범위 밖 | 저장된 답을 돌려줌. 사업 · 설비 이름이 같고 LLM 5표 중 4표 이상이 같은 기록을 고를 때만 |
 | 일정 · 지출 | 범주만 참고하고 날짜 · 금액은 새 메시지로 다시 처리 |
 
-- 30건 중 22건은 에이전트가 실제로 처리한 결과이고, 8건(견본 공고에 없는 사업 2건, 범위 밖 6건)은 사람이 쓴 안내 답입니다. 모르는 마감일은 지어내지 않고 확인할 곳을 알려 줍니다.
+- 100건 중 78건은 에이전트가 실제로 처리한 결과이고, 22건(견본 공고에 없는 사업 2건, 범위 밖 20건)은 사람이 쓴 안내 답입니다. 모르는 마감일은 지어내지 않고 확인할 곳을 알려 줍니다.
 - 위험 단어와 100만 원 초과 지출은 비슷한 기록이 있어도 사람에게 넘깁니다. 비슷한 기록이 없으면 원래 흐름대로 처리합니다.
 - 근거 문서의 줄이 바뀌면 그 기록의 답은 쓰지 않습니다. 평가(`evaluate.py`)에서는 이 기능을 끕니다.
-- 기록을 바꾸려면 [data/history_seed.csv](data/history_seed.csv)를 고치고 `python tools/build_history.py`를 실행합니다. 지난 기록을 30건으로 되돌리려면 서버를 끄고 `python tools/build_history.py --reset`을 실행합니다(이전 기록은 백업).
-- 확인: `python tools/check_recall.py` (비슷한 문장 · 다른 문장 24건, OpenAI를 부름)
+- 기록을 바꾸려면 [data/history_seed.csv](data/history_seed.csv)를 고치고 `python tools/build_history.py`를 실행합니다. 지난 기록을 100건으로 되돌리려면 서버를 끄고 `python tools/build_history.py --reset`을 실행합니다(이전 기록은 백업).
+- 확인: `python tools/check_recall.py` (비슷한 문장 · 다른 문장 41건, OpenAI를 부름)
 
 ## 관련 문서
 
@@ -124,19 +126,19 @@ core/
   llm.py            OpenAI 호출(옵션 자동 맞춤, 토큰·비용·시간 기록), 오프라인 가짜 모델
   rules.py          규칙 필터 v1·v2·v3, 개인정보 가리기, 날짜·시간·금액 읽기
   docs.py           search_docs — 범주에 연결된 문서 폴더만 읽음
-  memory.py         기록 30건에서 비슷한 질문 찾기
+  memory.py         기록 100건에서 비슷한 질문 찾기
   handlers.py       범주별 처리(도구 호출)와 코드 검증
   store.py          data/runs.db (실행 · 넘긴 건 · 비용 · 지난 기록), 확인한 일정·지출 CSV
 prompts/            라우터 v1·v2, 범주별 처리, 채점기 프롬프트
 data/evalset.csv    평가셋 30건 (정답 범주, 넘겨야 하는지, 담을 값, 담으면 안 되는 값, tune/holdout)
 data/judge_calibration.csv  채점기 확인용 모범·나쁜 답안 10건
-data/history_seed.csv · .db  서로 다른 기록 30건 (질문 목록 · 처리 결과 DB)
+data/history_seed.csv · .db  서로 다른 기록 100건 (질문 목록 · 처리 결과 DB)
 data/demo_cases.csv 데모용 케이스: 일정·지출·지원사업·설비 기술·범위 밖 20개씩 (넘김이 맞는 것 포함)
 docs/grants, docs/manual, docs/expense_codes.md   범주별 근거 문서 (견본)
 docs/screens/       README · REPORT에 쓰는 화면 캡처
 web/                데모 화면 (HTML · CSS · JS)
 reports/            채점 결과 (보고서, 혼동 행렬 그림, 실험 기록)
-tools/build_history.py  기록 30건 만들기 · 지난 기록 되돌리기
+tools/build_history.py  기록 100건 만들기 · 지난 기록 되돌리기
 tools/check_recall.py   비슷한 질문 찾기 확인
 tools/split_evalset.py  평가셋을 조정용·holdout으로 나눈 코드 (시드 42, 범주별 층화)
 ```

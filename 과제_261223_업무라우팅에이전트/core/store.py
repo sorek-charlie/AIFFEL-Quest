@@ -41,7 +41,7 @@ def _db():
     global _migrated
     DATA.mkdir(exist_ok=True)
     if not DB_PATH.exists() and DB_PATH.name == "runs.db" and SEED_PATH.exists():
-        shutil.copyfile(SEED_PATH, DB_PATH)  # 처음 켤 때는 기록 30건으로 시작한다
+        shutil.copyfile(SEED_PATH, DB_PATH)  # 처음 켤 때는 기록 100건으로 시작한다
     con = sqlite3.connect(DB_PATH, timeout=10)
     con.executescript(SCHEMA)
     if not _migrated:

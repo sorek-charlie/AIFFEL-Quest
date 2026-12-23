@@ -294,12 +294,12 @@
     $('#modeNote').hidden = live;
   }
 
-  // ── 지난 기록 (항목별 최근 20개)
+  // ── 지난 기록 (항목별 최근 100개)
   let HIST = null, histCat = '일정', histOn = null;
   const fmtTs = (ts) => { const m = String(ts || '').match(/^\d{4}-(\d{2})-(\d{2})T(\d{2}):(\d{2})/); return m ? `${+m[1]}.${+m[2]} ${m[3]}:${m[4]}` : ''; };
   async function loadHistory(focus) {
     try {
-      const r = await fetch('/api/history?limit=20'); if (!r.ok) return;
+      const r = await fetch('/api/history?limit=100'); if (!r.ok) return;
       HIST = await r.json();
       if (focus && HIST[focus]) histCat = focus;
       renderHist();
@@ -313,7 +313,7 @@
     const box = $('#histList');
     if (!HIST) { box.innerHTML = `<p class="h-empty">서버에 연결하면 실행한 결과가 항목별로 여기에 쌓입니다. 지금은 견본 모드라 저장하지 않습니다.</p>`; return; }
     const g = HIST[histCat] || { total: 0, items: [] };
-    $('#histNote').textContent = g.total > g.items.length ? `${histCat} 전체 ${g.total}개 중 최근 ${g.items.length}개입니다. 줄을 누르면 위 결과 칸에 다시 보여 줍니다.` : '항목마다 최근 20개입니다. 줄을 누르면 위 결과 칸에 그때 결과를 다시 보여 줍니다.';
+    $('#histNote').textContent = g.total > g.items.length ? `${histCat} 전체 ${g.total}개 중 최근 ${g.items.length}개입니다. 줄을 누르면 위 결과 칸에 다시 보여 줍니다.` : '항목마다 최근 100개까지 보입니다. 줄을 누르면 위 결과 칸에 그때 결과를 다시 보여 줍니다.';
     if (!g.items.length) { box.innerHTML = `<p class="h-empty">${esc(histCat)} 기록이 아직 없습니다. 위에서 메시지를 넣거나 cases.bat 으로 케이스를 돌리면 쌓입니다.</p>`; return; }
     box.innerHTML = g.items.map((it) => {
       const st = it.handoff ? ['hold', '넘김'] : it.confirmed ? ['done', '기록함'] : ['ok', '처리'];

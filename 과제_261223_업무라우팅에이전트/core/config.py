@@ -12,7 +12,7 @@ DOCS = ROOT / "docs"
 PROMPTS = ROOT / "prompts"
 REPORTS = ROOT / "reports"
 DB_PATH = DATA / "runs.db"
-SEED_PATH = DATA / "history_seed.db"  # 서로 다른 기록 30건. 처음 켤 때의 지난 기록이자 비슷한 질문의 답
+SEED_PATH = DATA / "history_seed.db"  # 서로 다른 기록 100건. 처음 켤 때의 지난 기록이자 비슷한 질문의 답
 
 # 범주 (1단계 표와 같은 이름)
 CATS = ["일정", "지출", "지원사업", "설비 기술"]

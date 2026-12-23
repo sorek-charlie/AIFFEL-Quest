@@ -209,6 +209,12 @@ def _number_check(answer_text, found, text):
     return _check("답의 숫자가 근거에 있음", not extra, "근거에 없는 숫자: " + ", ".join(extra) if extra else "모두 있음")
 
 
+def _other_program(program, cited):
+    """질문에 나온 사업 이름이 근거 공고의 이름과 한 조각도 겹치지 않으면 다른 사업이다."""
+    name = re.sub(r"경기도|정부|올해|내년|지원|사업|공고|신청|자금|\d+년?|\s", "", program or "")
+    return bool(cited and len(name) >= 2 and not docs._grams(name) & docs._grams(cited["doc"]))
+
+
 def grant(text, llm, costs, feedback=""):
     a, found, query, model = _doc_answer(text, "지원사업", llm, costs, feedback)
     answer = [s for s in (a.get("answer") or []) if isinstance(s, str) and s.strip()]
@@ -219,6 +225,8 @@ def grant(text, llm, costs, feedback=""):
     res["evidence"] = _evidence(found, cited, " ".join(answer))
     if not answer or "근거 없음" in (a.get("section") or ""):
         return res, [], "공고 문서에서 답을 찾지 못함 — 짐작하지 않음"
+    if _other_program(a.get("program"), cited):
+        return dict(res, answer=[]), [], f"등록된 공고에서 '{a['program']}'을(를) 찾지 못함 — 짐작하지 않음"
     checks = [_check("근거 조항이 검색 결과에 있음", cited, a.get("section", "")), _number_check(" ".join(answer), found, text)]
     return res, checks, None
 
