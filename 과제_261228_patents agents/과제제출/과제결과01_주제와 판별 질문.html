@@ -1,0 +1,75 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>과제결과01 주제와 판별 질문 · 침출수 처리 특허 매트릭스 에이전트 팀</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<style>
+:root{--ink:#191919;--ink2:#5f5f66;--line:#d8d8de;--hair:#ececf0;--bg:#fff;--bg2:#f6f6f8;--accent:#0a66d0;--team:#257de0;--single:#f47230;
+--ok:#1d7d3f;--okbg:#e7f5ec;--bad:#b3261e;--badbg:#fdecea;--warn:#8a5a00;--warnbg:#fff4dc;
+--font:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg2);color:var(--ink);font:15.5px/1.7 var(--font);letter-spacing:-.01em;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--accent)}
+nav.pages{position:sticky;top:0;z-index:3;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--hair);padding:8px 20px;display:flex;gap:4px;flex-wrap:wrap;font-size:13px}
+nav.pages a{padding:4px 10px;border-radius:999px;text-decoration:none;color:var(--ink2);font-weight:600}
+nav.pages a.on{background:var(--ink);color:#fff}
+main{max-width:1180px;margin:0 auto;padding:28px 22px 60px}
+header.doc h1{font-size:30px;line-height:1.3;margin:0 0 4px;letter-spacing:-.03em}
+header.doc p{margin:0;color:var(--ink2)}
+.banner{background:var(--warnbg);color:var(--warn);border:1px solid #f0d9a8;border-radius:12px;padding:12px 16px;margin:16px 0;font-weight:600}
+.banner.real{background:var(--okbg);color:var(--ok);border-color:#bfe3cb}
+section{background:#fff;border-radius:16px;padding:20px 24px;margin:16px 0}
+h2{font-size:21px;margin:0 0 10px;letter-spacing:-.02em}
+h3{font-size:16.5px;margin:18px 0 6px}
+p{margin:6px 0}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0}
+th,td{border-bottom:1px solid var(--hair);padding:7px 9px;text-align:left;vertical-align:top}
+thead th{background:var(--bg2);font-size:13px;color:var(--ink2)}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+td.win{background:var(--okbg);font-weight:700}
+.wrap{overflow:auto;max-height:640px;border:1px solid var(--hair);border-radius:10px}
+.wide table{min-width:1500px}.inputs td:nth-child(-n+4){white-space:nowrap}.inputs td:nth-child(5){min-width:340px}.wide td:nth-child(-n+3),.wide th:nth-child(-n+3){white-space:nowrap}
+th{white-space:nowrap}
+.wrap table{margin:0}.wrap thead th{position:sticky;top:0}
+.box{background:var(--bg2);border-radius:12px;padding:12px 14px;margin:8px 0}
+.quote{border-left:4px solid var(--accent);background:var(--bg2);padding:10px 14px;border-radius:0 10px 10px 0;margin:8px 0;white-space:pre-wrap}
+.tag{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:1px 9px;background:var(--hair);color:var(--ink2);margin-right:4px}
+.tag.ok{background:var(--okbg);color:var(--ok)}.tag.bad{background:var(--badbg);color:var(--bad)}.tag.warn{background:var(--warnbg);color:var(--warn)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:10px 0}
+.kpi{background:var(--bg2);border-radius:12px;padding:12px 14px}
+.kpi b{display:block;font-size:24px;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.kpi span{color:var(--ink2);font-size:13px}
+.legend{display:flex;gap:16px;font-size:13px;color:var(--ink2);margin:6px 0}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px}
+.chart{border:1px solid var(--hair);border-radius:12px;padding:10px 12px}
+.chart h4{margin:0 0 4px;font-size:14px}.chart p{font-size:12.5px;color:var(--ink2);margin:0 0 6px}
+.bars{display:grid;grid-template-columns:44px 1fr;gap:4px 8px;align-items:center;font-size:12.5px}
+.bars .g{color:var(--ink2)}
+.pair{display:flex;flex-direction:column;gap:2px}
+.bar{position:relative;height:14px;display:flex;align-items:center}
+.bar i{display:block;height:12px;border-radius:0 4px 4px 0;min-width:2px}
+.bar span{margin-left:6px;color:var(--ink);font-variant-numeric:tabular-nums}
+.bar.t i{background:var(--team)}.bar.s i{background:var(--single)}
+.tl{display:grid;grid-template-columns:90px 1fr 60px;gap:6px;align-items:center;font-size:12.5px;margin:2px 0}
+.tl .b{position:relative;height:14px;background:var(--bg2);border-radius:5px}
+.tl .b i{position:absolute;top:0;bottom:0;border-radius:5px;background:var(--team)}
+.tl.c .b i{background:#191919}.tl.r .b i{background:#c77700}
+figure{margin:12px 0}figure img{width:100%;border:1px solid var(--hair);border-radius:12px}
+figcaption{font-size:13px;color:var(--ink2);margin-top:4px}
+.mermaid{background:#fff;border:1px solid var(--hair);border-radius:12px;padding:10px}
+ul{margin:6px 0;padding-left:22px}li{margin:3px 0}
+footer{color:var(--ink2);font-size:12.5px;text-align:center;margin-top:24px}
+@media print{nav.pages{display:none}body{background:#fff}section{padding:8px 0}}
+</style></head><body>
+<nav class="pages" aria-label="과제결과 쪽"><a href="과제결과00_목차와 채점 기준.html" class="">00 목차와 채점 기준</a><a href="과제결과01_주제와 판별 질문.html" class="on">01 주제와 판별 질문</a><a href="과제결과02_분업 구조 표.html" class="">02 분업 구조 표</a><a href="과제결과03_에이전트 팀 구조.html" class="">03 에이전트 팀 구조</a><a href="과제결과04_점검과 종합.html" class="">04 점검과 종합</a><a href="과제결과05_단일 에이전트 비교 평가.html" class="">05 단일 에이전트 비교 평가</a><a href="과제결과06_데모 화면.html" class="">06 데모 화면</a><a href="과제결과07_회고.html" class="">07 회고</a></nav>
+<main><header class="doc"><p>Leachate Treatment Patent Matrix Builder — 오케스트레이터-워커 에이전트 팀</p><h1>과제결과01 · 주제와 판별 질문</h1></header><div class="banner">규칙 모드(MOCK) 시험 결과입니다. LLM을 쓰지 않고 규칙으로 흉내 내 그래프·상한·점검·화면이 끝까지 도는지만 확인한 값이라, 비교 수치는 실제 성능이 아닙니다. 올바른 OPENAI_API_KEY 로 실행_비교.bat 을 돌리면 이 쪽이 실제 결과로 다시 만들어집니다.</div><section><h2>주제</h2>
+<div class="quote">나는 (침출수 처리 시설을 설계·운영하는 환경 엔지니어)의 (침출수 처리 특허 조사)를 에이전트 팀에 맡긴다.
+코디네이터는 이 일을 (처리 방식 — 전해·고도산화·막분리·생물·감시 제어 등)을 기준으로 나누고, 워커는 각자 (맡은 특허들의 운전 조건·제거율 표 행)을 만든다.</div>
+<p>결과물은 보고서가 아니라 <b>특허별 운전 조건 매트릭스(표)</b>와, 원문 숫자로 확인된 <b>운전 조건 범위</b>, 그리고 표에 있는 숫자만 쓴 짧은 답이다. 침출수 저감 시뮬레이터에 넣을 전압·전류밀도·체류시간·pH 후보를 찾는 데 쓴다.</p></section>
+<section><h2>데이터: 가지고 있는 문서의 분량을 먼저 셌다</h2>
+<div class=""><table><thead><tr><th class="">항목</th><th class="">값</th></tr></thead><tbody><tr><td class="">특허 공보</td><td class="">1,000건 (등록공보 671 · 공개공보 329)</td></tr><tr><td class="">쪽수</td><td class="">11,392쪽</td></tr><tr><td class="">글자 수 (공백 제외)</td><td class="">10,317,754자 ≈ 약 737만 토큰 — 모델 하나의 컨텍스트에 들어가지 않는다</td></tr><tr><td class="">부분을 찾은 특허</td><td class="">청구항 1,000 · 효과 895 · 실시예 595 · 도면 설명 933</td></tr><tr><td class="">운전 조건 숫자 문장이 있는 특허</td><td class="">609건</td></tr><tr><td class="">출처와 무결성</td><td class="">KIPRIS 검색 결과에서 선별, PDF는 Google Patents 535 · KIPRIS Plus 465. CSV의 SHA256과 PDF 1,000개 모두 일치</td></tr></tbody></table></div>
+<p>글자 수가 컨텍스트를 크게 넘으므로 '나눠 읽을 이유'가 분명하다. 공보 PDF는 LLM 없이 코드(build_corpus.py)로 청구항·효과·실시예·도면 설명·운전 조건 문장으로 미리 나눠 두었다.</p></section>
+<section><h2>판별 질문 세 개</h2><div class=""><table><thead><tr><th class="">판별 질문</th><th class="">답</th><th class="">입력으로 본 근거</th></tr></thead><tbody><tr><td class=""><b>나눌 일의 개수와 내용이 입력마다 달라지나요?</b></td><td class=""><span class="tag ok">예</span></td><td class="">코디네이터가 만든 과제 수가 입력마다 다르다: MBR+전기산화 장치 한 건 1개, 자외선 조사 처리 한 건 1개, 누출탐지 매립지 구조 한 건 1개, 가축 매몰지 특허 두 건 비교 1개, 펜톤 산화 4개, 오존 산화 5개, 전기응집·전극 5개, 암모니아 스트리핑 6개. 특허 한두 건짜리 작은 입력은 과제 1개로 끝난다. 나누는 기준도 산화 방식·막 종류·측정 장치처럼 질문에 따라 바뀐다.</td></tr><tr><td class=""><b>나눈 일끼리 서로의 결과를 보지 않고 할 수 있나요?</b></td><td class=""><span class="tag ok">예</span></td><td class="">워커는 맡은 특허 묶음만 읽는다(read_patents가 맡지 않은 번호는 거절). 다른 워커가 맡은 범위는 제목만 받는다. 맡지 않은 특허를 행으로 낸 경우: 0건.</td></tr><tr><td class=""><b>워커의 결과를 점검하고 하나로 묶는 단계가 따로 필요한가요?</b></td><td class=""><span class="tag ok">예</span></td><td class="">근거 문장·숫자를 원문과 대조해야 하고(다시 맡긴 과제 22건), 같은 특허가 두 워커에서 나오면 하나로 합쳐야 하며(겹친 행 151건), 운전 조건 범위는 여러 워커의 행을 모아야 계산된다.</td></tr></tbody></table></div></section>
+<section><h2>넣어 본 입력 24개와 사람이 나눠 본 분업</h2>
+<p>핵심 입력 4개는 2회씩, 추가 데모 입력 20개는 1회씩 돌렸다. 작은 입력(특허 한두 건)은 나누지 않아도 되는 경우로 일부러 넣었다. 참조 집합은 청구항·요약 키워드로 코드가 미리 만든 '관련 특허' 목록이다.</p>
+<div class="wrap inputs"><table><thead><tr><th class="">id</th><th class="">이름</th><th class="">크기</th><th class="">구분</th><th class="">질문</th><th class="n">참조 집합</th><th class="">사람이 나눈 분업</th></tr></thead><tbody><tr><td class="">oxidation</td><td class="">전해·고도산화 운전 조건</td><td class="">큼</td><td class="">핵심</td><td class="">전기분해·전기화학 산화와 오존·자외선·펜톤 같은 고도산화로 침출수의 난분해성 COD와 암모니아성 질소를 줄이는 특허를 모아, 처리 방식별 운전 조건(전압·전류밀도·체류시간·pH·주입량)과 제거율을 표로 정리해 줘.</td><td class="n">121</td><td class="">전해 산화: 전극 재질과 전류밀도 / 오존 산화: 주입량과 접촉 시간 / 자외선·광촉매: 조사 세기와 시간 / 펜톤·과산화수소: pH와 약품 주입비 / 여러 산화를 묶은 복합 공정</td></tr><tr><td class="">membrane</td><td class="">막분리 공정과 막 오염</td><td class="">중간</td><td class="">핵심</td><td class="">역삼투(RO)·나노여과·MBR 같은 막분리로 침출수를 처리하는 특허에서 막 앞뒤 공정 순서, 운전 압력·회수율·플럭스, 막 오염을 줄이는 방법과 농축수 처리 방법을 표로 정리해 줘.</td><td class="n">42</td><td class="">RO 단독·다단 RO / MBR(생물 반응조 + 막) / 전처리(응집·여과) + 막 결합 / 농축수 처리(증발 농축·재순환)</td></tr><tr><td class="">monitoring</td><td class="">누출 감시와 자동 제어</td><td class="">큼</td><td class="">핵심</td><td class="">매립지와 침출수 처리시설의 누출 감시, 수위·수질 측정, 자동 제어(센서·PLC·원격 감시) 특허에서 측정 항목, 센서 종류, 제어 대상과 기준값을 표로 정리해 줘.</td><td class="n">150</td><td class="">차수막 누출 탐지(전기·광섬유·관측정) / 수위·유량 감시와 펌프 제어 / 수질 계측과 약품 자동 주입 / 원격 감시·예측 시스템</td></tr><tr><td class="">one_patent</td><td class="">특허 한 건 (작은 입력)</td><td class="">작음</td><td class="">핵심</td><td class="">KR101324274B1 가축 매몰지 오염 침출수 처리장치의 처리 단계와 단계별 구성 요소를 표로 정리해 줘.</td><td class="n">1</td><td class="">나눌 필요 없음 — 특허 한 건을 한 사람이 읽으면 된다</td></tr><tr><td class="">d01</td><td class="">MBR+전기산화 장치 한 건</td><td class="">작음</td><td class="">추가</td><td class="">KR100621650B1 MBR 및 전기산화공정을 이용한 침출수 처리 장치의 공정 순서와 반응조별 운전 조건(체류시간·전류·pH)을 표로 정리해 줘.</td><td class="n">1</td><td class="">나눌 필요 없음 — 특허 한 건</td></tr><tr><td class="">d02</td><td class="">자외선 조사 처리 한 건</td><td class="">작음</td><td class="">추가</td><td class="">KR100384390B1 자외선 조사를 동반하는 침출수 처리방법의 처리 단계와 자외선·약품 조건, 제거율을 표로 정리해 줘.</td><td class="n">1</td><td class="">나눌 필요 없음 — 특허 한 건</td></tr><tr><td class="">d03</td><td class="">누출탐지 매립지 구조 한 건</td><td class="">작음</td><td class="">추가</td><td class="">KR100355434B1 침출수 누출탐지 및 회수 시스템이 구비된 폐기물매립지의 층 구성과 누출 침출수 회수 경로를 표로 정리해 줘.</td><td class="n">1</td><td class="">나눌 필요 없음 — 특허 한 건</td></tr><tr><td class="">d04</td><td class="">가축 매몰지 특허 두 건 비교</td><td class="">작음</td><td class="">추가</td><td class="">KR101881018B1과 KR101324274B1 두 가축 매몰지 침출수 처리 특허의 처리 단계, 구성 요소, 가스 처리 여부를 나란히 표로 비교해 줘.</td><td class="n">2</td><td class="">나눌 필요 없음 — 특허 두 건을 한 사람이 나란히 읽으면 된다</td></tr><tr><td class="">d05</td><td class="">펜톤 산화</td><td class="">중간</td><td class="">추가</td><td class="">펜톤·과산화수소 산화로 침출수의 COD와 색도를 줄이는 특허에서 pH, 과산화수소와 철 주입량(비), 반응 시간, 제거율을 표로 정리해 줘.</td><td class="n">32</td><td class="">단독 펜톤 / 광-펜톤·전기-펜톤 / 펜톤 + 응집·생물 결합</td></tr><tr><td class="">d06</td><td class="">오존 산화</td><td class="">중간</td><td class="">추가</td><td class="">오존으로 침출수의 난분해성 유기물을 처리하는 특허에서 오존 주입량, 접촉 시간, 촉매나 과산화수소 병용 여부, 제거율을 표로 정리해 줘.</td><td class="n">31</td><td class="">오존 단독 / 오존 + 촉매·과산화수소 / 오존 + 생물·막 결합</td></tr><tr><td class="">d07</td><td class="">전기응집·전극</td><td class="">중간</td><td class="">추가</td><td class="">전기응집이나 전해 전극으로 침출수를 처리하는 특허에서 전극 재질, 전극 간격, 전압·전류밀도, 처리 시간과 제거율을 표로 정리해 줘.</td><td class="n">31</td><td class="">전기응집(철·알루미늄 전극) / 불용성 전극 산화 / 전극 구조·배치</td></tr><tr><td class="">d08</td><td class="">암모니아 스트리핑</td><td class="">중간</td><td class="">추가</td><td class="">침출수의 암모니아성 질소를 스트리핑(탈기)으로 제거하는 특허에서 pH 조정, 공기량, 온도, 회수 방법과 제거율을 표로 정리해 줘.</td><td class="n">25</td><td class="">공기 스트리핑 / 증기·진공 탈기 / 회수(황산 흡수 등)</td></tr><tr><td class="">d09</td><td class="">인공습지·자연정화</td><td class="">중간</td><td class="">추가</td><td class="">인공습지나 식생 등 자연정화 방식으로 침출수를 처리하는 특허에서 습지 구성, 식물 종류, 체류 시간, 처리 효율을 표로 정리해 줘.</td><td class="n">32</td><td class="">수평·수직 흐름 습지 / 식생 정화 장치 / 전처리 + 습지 결합</td></tr><tr><td class="">d10</td><td class="">침출수 재순환·바이오리액터 매립</td><td class="">중간</td><td class="">추가</td><td class="">침출수를 매립지로 다시 돌려 안정화를 앞당기는 재순환·바이오리액터 매립 특허에서 주입 방식, 주입량, 공기 주입 여부, 효과를 표로 정리해 줘.</td><td class="n">42</td><td class="">혐기성 재순환 / 호기성·준호기성 매립 / 주입 설비(수평·수직관)</td></tr><tr><td class="">d11</td><td class="">이동식·컨테이너형 처리장치</td><td class="">중간</td><td class="">추가</td><td class="">이동식이나 컨테이너형 침출수 처리장치 특허에서 탑재 공정 구성, 처리 용량, 전원·설치 조건을 표로 정리해 줘.</td><td class="n">35</td><td class="">차량 탑재형 / 컨테이너·모듈형 / 매몰지 현장용</td></tr><tr><td class="">d12</td><td class="">소각재 매립지 침출수</td><td class="">중간</td><td class="">추가</td><td class="">소각재(비산재·바닥재) 매립지 침출수 특허에서 대상 오염물(염류·중금속), 처리 공정, 운전 조건을 표로 정리해 줘.</td><td class="n">15</td><td class="">중금속 고정화 / 염류 제거 / 소각재 재활용 시 침출 저감</td></tr><tr><td class="">d13</td><td class="">미생물 제제·고정화</td><td class="">중간</td><td class="">추가</td><td class="">미생물 제제나 고정화 담체로 침출수를 처리하는 특허에서 균주·담체 종류, 투입량, 처리 조건과 제거율을 표로 정리해 줘.</td><td class="n">24</td><td class="">균주 개발 / 고정화 담체 / 제제 투입 공정</td></tr><tr><td class="">d14</td><td class="">질산화·탈질</td><td class="">큼</td><td class="">추가</td><td class="">질산화·탈질(SBR, 연속 회분식 등)로 침출수의 질소를 제거하는 특허에서 반응조 구성, 체류 시간, 반송비, 탄소원 주입과 질소 제거율을 표로 정리해 줘.</td><td class="n">71</td><td class="">SBR·회분식 / MLE·A2O 계열 연속식 / 외부 탄소원·부분 아질산화</td></tr><tr><td class="">d15</td><td class="">응집·침전 전처리</td><td class="">큼</td><td class="">추가</td><td class="">응집·침전으로 침출수를 전처리하는 특허에서 응집제 종류와 주입량, pH, 침전 시간, 제거율을 표로 정리해 줘.</td><td class="n">68</td><td class="">무기 응집제 / 고분자 응집제 / 응집 + 산화·막 결합</td></tr><tr><td class="">d16</td><td class="">활성탄·흡착</td><td class="">큼</td><td class="">추가</td><td class="">활성탄이나 흡착제로 침출수를 처리하는 특허에서 흡착제 종류, 충전량, 접촉 시간, 재생 방법과 제거율을 표로 정리해 줘.</td><td class="n">144</td><td class="">활성탄 / 제올라이트·점토 흡착제 / 흡착 + 생물(BAC) 결합</td></tr><tr><td class="">d17</td><td class="">증발 농축·농축수 처리</td><td class="">큼</td><td class="">추가</td><td class="">침출수나 막 농축수를 증발·농축·건조로 처리하는 특허에서 증발 방식, 온도·압력, 열원, 잔류물 처리를 표로 정리해 줘.</td><td class="n">229</td><td class="">증발 농축기 / 농축수 건조·고화 / 폐열 이용</td></tr><tr><td class="">d18</td><td class="">차수막·차수층 구조</td><td class="">큼</td><td class="">추가</td><td class="">매립지 차수막·차수층 특허에서 재질(HDPE·벤토나이트 등), 두께, 층 구성, 손상 감지 방법을 표로 정리해 줘.</td><td class="n">133</td><td class="">합성 차수막 / 점토·벤토나이트 차수층 / 복합 차수 구조와 손상 감지</td></tr><tr><td class="">d19</td><td class="">음식물 탈리액(음폐수)</td><td class="">큼</td><td class="">추가</td><td class="">음식물쓰레기 탈리액(음폐수) 처리 특허에서 전처리, 혐기 소화·생물 처리, 운전 조건과 COD 제거율을 표로 정리해 줘.</td><td class="n">241</td><td class="">전처리(고액 분리) / 혐기 소화 / 호기·막 후처리</td></tr><tr><td class="">d20</td><td class="">광산·중금속 침출수</td><td class="">큼</td><td class="">추가</td><td class="">광산 배수나 중금속이 든 침출수를 처리하는 특허에서 대상 금속, 처리 방식(중화·흡착·생물), pH와 약품 조건, 제거율을 표로 정리해 줘.</td><td class="n">74</td><td class="">중화·침전 / 흡착·이온교환 / 생물·자연형 처리</td></tr></tbody></table></div></section>
+<footer>모두의강의 · 에이전트 팀 꾸리기 노드05 [프로젝트] 나만의 에이전트 팀 만들기 · make_report.py 로 실행 기록에서 자동 생성</footer></main></body></html>

@@ -128,17 +128,38 @@ def report():
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--runs", type=int, default=2)
+    ap.add_argument("--runs", type=int, default=2, help="핵심 입력(set=core)마다 실행 횟수")
+    ap.add_argument("--demo-runs", type=int, default=1, help="추가 데모 입력(set=demo)마다 실행 횟수")
+    ap.add_argument("--set", default="all", choices=["all", "core", "demo"])
     ap.add_argument("--only", default="")
     ap.add_argument("--report", action="store_true")
+    ap.add_argument("--redo", action="store_true", help="이미 있는 실행 기록도 다시 돌린다")
     ap.add_argument("--start", type=int, default=1, help="실행 번호 시작 (이어서 돌릴 때)")
     a = ap.parse_args()
+    if not a.report and not C.MOCK and C.RUNS.exists():
+        # 규칙 모드(MOCK) 기록은 실제 실행과 섞이지 않게 옆으로 옮긴다
+        moved = 0
+        for f in C.RUNS.glob("*.json"):
+            try:
+                if json.loads(f.read_text(encoding="utf-8")).get("mock"):
+                    (C.OUTPUT / "mock_runs").mkdir(exist_ok=True)
+                    f.replace(C.OUTPUT / "mock_runs" / f.name); moved += 1
+            except Exception:
+                pass
+        if moved:
+            print(f"규칙 모드 기록 {moved}개를 output/mock_runs 로 옮겼습니다.", flush=True)
     if not a.report:
         print(f"모델: 코디네이터 {C.BIG_MODEL}, 워커 {C.SMALL_MODEL}, 단일 {C.BASELINE_MODEL} · API 키 출처: {C.KEY_SOURCE}", flush=True)
-        todo = [i for i in INPUTS if not a.only or i["id"] in a.only.split(",")]
-        todo.sort(key=lambda i: {"작음": 0, "중간": 1, "큼": 2}.get(i["size"], 3))   # 싼 입력부터: 처음 몇 분 안에 API 연결 문제를 알 수 있다
+        todo = [i for i in INPUTS if (not a.only or i["id"] in a.only.split(",")) and (a.set == "all" or i.get("set", "core") == a.set)]
+        # 핵심 입력 먼저, 그 안에서는 싼 입력부터: 처음 몇 분 안에 API 연결 문제를 알 수 있다
+        todo.sort(key=lambda i: (i.get("set", "core") != "core", {"작음": 0, "중간": 1, "큼": 2}.get(i["size"], 3)))
         for inp in todo:
-            for r in range(a.start, a.start + a.runs):
+            n = a.runs if inp.get("set", "core") == "core" else a.demo_runs
+            for r in range(a.start, a.start + n):
+                done = [C.RUNS / f"{inp['id']}_{x}_{r}.json" for x in ("team", "single")]
+                if not a.redo and all(f.exists() and json.loads(f.read_text(encoding="utf-8")).get("mock") == C.MOCK for f in done):
+                    print(f"=== {inp['id']} #{r} 이미 있음, 건너뜀 (--redo 로 다시)", flush=True)
+                    continue
                 print(f"\n=== {inp['id']} #{r} 팀 ===", flush=True)
                 try:
                     team = run_team(inp["question"], run_id=f"{inp['id']}-team-{r}")
@@ -159,6 +180,11 @@ def main():
                 print(json.dumps({k: e[k] for k in ("relevant", "evidence_ok", "number_ok", "tokens", "seconds", "tool_calls")}, ensure_ascii=False), flush=True)
     out = report()
     print("\n비교표:", C.OUTPUT / "compare.md")
+    try:
+        import make_report
+        make_report.main()
+    except Exception as e:  # 보고서 쪽 오류가 실행 기록을 망치지 않게
+        print("과제제출 HTML 만들기 실패:", C.safe_error(e))
     return 0
 
 

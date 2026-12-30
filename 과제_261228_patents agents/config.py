@@ -43,6 +43,12 @@ PRICE = {
 
 
 def chat(model: str):
+    if model.startswith("claude"):     # 선택 과제: 다른 회사 모델 (langchain-anthropic, ANTHROPIC_API_KEY)
+        from langchain_anthropic import ChatAnthropic
+        key = os.getenv("ANTHROPIC_API_KEY")
+        if not key:
+            raise RuntimeError("ANTHROPIC_API_KEY 가 없습니다. 이 폴더의 .env 에 넣어 주세요.")
+        return ChatAnthropic(model=model, api_key=key, timeout=180, max_retries=2, max_tokens=8000)
     from langchain_openai import ChatOpenAI
     key = os.getenv("OPENAI_API_KEY")
     if not key:

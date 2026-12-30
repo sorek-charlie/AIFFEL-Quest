@@ -21,19 +21,20 @@
 | `checks.py` | 점검과 종합의 코드 계산: 대조, 다시 맡길지 판정, 운전 조건 범위, 요약 숫자 대조 |
 | `graph.py` | 기획·워커·점검·종합 노드 (LangGraph `Send`로 워커 동시 실행) |
 | `baseline.py` | 같은 도구·호출 예산의 단일 에이전트 |
-| `compare.py` | 입력 4개 × 2회 실행, 지표 계산 → `output/compare.json`, `output/compare.md` |
+| `compare.py` | 핵심 입력 4개 × 2회 + 추가 데모 입력 20개 × 1회 실행, 지표 계산 → `output/compare.json`, `output/compare.md` |
+| `make_report.py` | 실행 기록 → `과제제출/과제결과00~07_*.html`, `REPORT.md` |
 | `app.py`, `web/` | 데모 화면 (FastAPI + HTML) |
-| `data/inputs.json` | 넣어 본 입력과 입력마다 사람이 나눠 본 분업 |
+| `data/inputs.json` | 넣어 본 입력 24개(핵심 4 + 데모 20)와 입력마다 사람이 나눠 본 분업 |
 | `config.py` | 모델과 코드로 막는 상한 |
 | `tests/` | 가짜 모델로 create_agent·ToolCallLimitMiddleware·구조화 출력 연결 시험 |
 
 ## 실행 (Windows)
 
 1. 이 폴더에 `.env`를 만들고 `OPENAI_API_KEY=`를 넣습니다 (`.env.example` 참고). 같은 강의 폴더의 `학습데모\딥리서치_웹앱\.env`가 있으면 그 키를 대신 읽습니다. 키는 저장소에 올리지 않습니다.
-2. `실행_비교.bat` — 처음 한 번 `.venv`를 만들고, 팀과 단일 에이전트를 입력 4개 × 2회 돌려 `output/`에 기록합니다.
+2. `실행_비교.bat` — 처음 한 번 `.venv`를 만들고, 팀과 단일 에이전트를 핵심 4개 × 2회 + 데모 20개 × 1회 돌려 `output/`에 기록한 뒤 `과제제출/` HTML을 다시 만듭니다. 중간에 멈춰도 다시 실행하면 끝난 실행은 건너뜁니다.
 3. `실행_데모.bat` — http://127.0.0.1:8765 데모 화면. 저장된 실행을 불러오거나 새 질문을 넣어 실행합니다.
 
 말뭉치(`data/corpus.jsonl`)와 공보 PDF는 저장소에 올리지 않았습니다. `침출수_데이터셋_1000건/`(metadata.jsonl + PDF/)를 이 폴더에 두고 `python build_corpus.py`를 돌리면 다시 만들어집니다.
 LLM 없이 구조만 시험하려면 `MOCK_LLM=1`을 켜고 `python compare.py --runs 1` 또는 `python -m pytest -q tests`.
 
-결과와 판단은 [REPORT.md](REPORT.md)에 있습니다.
+결과와 판단은 [REPORT.md](REPORT.md)와 `과제제출/과제결과00_목차와 채점 기준.html`부터 시작하는 HTML 8쪽에 있습니다.

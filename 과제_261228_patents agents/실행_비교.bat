@@ -11,12 +11,12 @@ python -m venv .venv || goto fail
 :run
 if not exist "data\corpus.jsonl" "%PY%" build_corpus.py || goto fail
 echo.
-echo Runs the agent team and the single agent on 4 inputs x 2 times with the OpenAI API.
-echo Estimated: about 1 hour and 10-30 USD of OpenAI usage. The small input runs first.
-echo Results go to output\runs and output\compare.md. You can stop and resume with: compare.py --only ... --start N
+echo Runs the agent team and the single agent with the OpenAI API: 4 core inputs x 2 runs + 20 demo inputs x 1 run.
+echo Estimated: about 2 hours and 20-60 USD of OpenAI usage. Small inputs run first; finished runs are skipped if restarted.
+echo Results: output\runs, output\compare.md and the HTML pages in the submission folder.
 echo Close this window to cancel, or
 pause
-"%PY%" compare.py --runs 2 %*
+"%PY%" compare.py --runs 2 --demo-runs 1 %*
 pause
 exit /b
 :fail
