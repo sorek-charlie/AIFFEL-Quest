@@ -10,7 +10,7 @@ async function init() {
   const info = await j("/api/info");
   const c = info.corpus || {};
   $("#corpus").textContent = c.patents ? `특허 ${num(c.patents)}건 · ${num(c.pages)}쪽 · ${num(Math.round(c.chars_no_space / 1e4))}만 자` : "";
-  $("#models").textContent = `코디네이터 ${info.models.coordinator} · 워커 ${info.models.worker} · 단일 ${info.models.single}${info.mock ? " · MOCK" : ""}${info.key || info.mock ? "" : " · API 키 없음"}`;
+  $("#models").textContent = `코디네이터 ${info.models.coordinator} · 워커 ${info.models.worker} · 단일 ${info.models.single}${info.mock ? " · MOCK" : ""}${info.mock ? "" : info.key ? " · 키: " + info.key_source : " · API 키 없음"}`;
   INPUTS = await j("/api/inputs");
   $("#presets").innerHTML = INPUTS.map((x, i) => `<button data-i="${i}" title="${esc(x.question)}">${esc(x.label)}<small>${esc(x.size)}</small></button>`).join("");
   $("#presets").onclick = e => { const b = e.target.closest("[data-i]"); if (b) $("#q").value = INPUTS[+b.dataset.i].question; };

@@ -134,12 +134,21 @@ def main():
     ap.add_argument("--start", type=int, default=1, help="실행 번호 시작 (이어서 돌릴 때)")
     a = ap.parse_args()
     if not a.report:
+        print(f"모델: 코디네이터 {C.BIG_MODEL}, 워커 {C.SMALL_MODEL}, 단일 {C.BASELINE_MODEL} · API 키 출처: {C.KEY_SOURCE}", flush=True)
         todo = [i for i in INPUTS if not a.only or i["id"] in a.only.split(",")]
         todo.sort(key=lambda i: {"작음": 0, "중간": 1, "큼": 2}.get(i["size"], 3))   # 싼 입력부터: 처음 몇 분 안에 API 연결 문제를 알 수 있다
         for inp in todo:
             for r in range(a.start, a.start + a.runs):
                 print(f"\n=== {inp['id']} #{r} 팀 ===", flush=True)
-                team = run_team(inp["question"], run_id=f"{inp['id']}-team-{r}")
+                try:
+                    team = run_team(inp["question"], run_id=f"{inp['id']}-team-{r}")
+                except Exception as e:
+                    msg = C.safe_error(e)
+                    if "Authentication" in msg or "401" in msg:
+                        print("API 키가 거절되었습니다(401). 이 폴더의 .env 에 올바른 OPENAI_API_KEY 를 넣고 다시 실행하세요.", flush=True)
+                    else:
+                        print("팀 실행 오류:", msg, flush=True)
+                    return 1
                 save(team, f"{inp['id']}_team_{r}")
                 e = evaluate(team, inp)
                 print(json.dumps({k: e[k] for k in ("relevant", "evidence_ok", "number_ok", "tokens", "seconds", "tool_calls", "redo")}, ensure_ascii=False), flush=True)

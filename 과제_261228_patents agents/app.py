@@ -39,7 +39,7 @@ def index():
 def info():
     stats = C.DATA / "corpus_stats.json"
     return {"models": {"coordinator": C.BIG_MODEL, "worker": C.SMALL_MODEL, "single": C.BASELINE_MODEL},
-            "mock": C.MOCK, "key": bool(os.getenv("OPENAI_API_KEY")),
+            "mock": C.MOCK, "key": bool(os.getenv("OPENAI_API_KEY")), "key_source": C.KEY_SOURCE,
             "limits": {"MAX_TASKS": C.MAX_TASKS, "MAX_PATENTS_PER_TASK": C.MAX_PATENTS_PER_TASK,
                        "WORKER_READ_LIMIT": C.WORKER_READ_LIMIT, "READ_BATCH": C.READ_BATCH, "MAX_REDO": C.MAX_REDO},
             "corpus": json.loads(stats.read_text(encoding="utf-8")) if stats.exists() else {}}
@@ -95,7 +95,7 @@ def _job(job_id: str, question: str, system: str):
             JOBS[job_id]["files"].append(f"live_{job_id}_single")
         JOBS[job_id]["status"] = "done"
     except Exception as e:
-        JOBS[job_id].update(status="error", error=f"{type(e).__name__}: {e}")
+        JOBS[job_id].update(status="error", error=C.safe_error(e))
 
 
 @app.post("/api/run")

@@ -2,18 +2,21 @@
 import os
 from pathlib import Path
 
-from dotenv import load_dotenv
+from dotenv import dotenv_values, load_dotenv
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
 OUTPUT = ROOT / "output"
 RUNS = OUTPUT / "runs"
 
-# API 키는 이 폴더의 .env 에서 읽고, 없으면 같은 강의 폴더의 딥리서치 웹앱 .env 를 쓴다. 키는 저장소에 올리지 않는다.
-load_dotenv(ROOT / ".env")
-for _p in [ROOT.parent / "학습데모" / "딥리서치_웹앱" / ".env"]:
-    if not os.getenv("OPENAI_API_KEY") and _p.exists():
-        load_dotenv(_p)
+# API 키 우선순위: 이 폴더의 .env → 같은 강의 폴더의 딥리서치 웹앱 .env → Windows 환경 변수.
+# 파일에 키가 있으면 환경 변수에 남아 있는 옛 키보다 파일을 먼저 쓴다. 키는 저장소에 올리지 않는다.
+KEY_SOURCE = "Windows 환경 변수" if os.getenv("OPENAI_API_KEY") else "없음"
+for _p in [ROOT / ".env", ROOT.parent / "학습데모" / "딥리서치_웹앱" / ".env"]:
+    if _p.exists() and (dotenv_values(_p).get("OPENAI_API_KEY") or "").strip():
+        load_dotenv(_p, override=True)
+        KEY_SOURCE = str(_p.relative_to(ROOT.parent)) if _p.parent != ROOT else ".env (이 폴더)"
+        break
 
 MOCK = os.getenv("MOCK_LLM") == "1"          # 1이면 LLM 없이 규칙으로 흉내 낸다(구조 시험용)
 BIG_MODEL = os.getenv("COORDINATOR_MODEL") or "gpt-5.6-terra"   # 코디네이터: 판단(나누기·종합)
@@ -45,6 +48,12 @@ def chat(model: str):
     if not key:
         raise RuntimeError("OPENAI_API_KEY 가 없습니다. 이 폴더의 .env 에 넣어 주세요 (.env.example 참고).")
     return ChatOpenAI(model=model, api_key=key, timeout=180, max_retries=2, use_responses_api=True)
+
+
+def safe_error(e: Exception) -> str:
+    """오류 문장에 섞인 키 조각을 가린다."""
+    import re
+    return re.sub(r"sk-[\w*\-]+", "sk-***", f"{type(e).__name__}: {e}")[:300]
 
 
 def cost(model: str, tin: int, tout: int) -> float:

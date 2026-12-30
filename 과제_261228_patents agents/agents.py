@@ -267,7 +267,7 @@ def run_worker(question: str, task: dict, others: list[str], attempt: int, feedb
         rows = [r.model_dump() for r in out.rows]
         note = out.note
     except Exception as e:  # 한 워커가 실패해도 나머지 결과는 그대로 쓴다. 점검 단계가 한 번 더 맡긴다.
-        err, rows, note = f"{type(e).__name__}: {str(e)[:300]}", [], ""
+        err, rows, note = C.safe_error(e), [], ""
     end = time.time()
     log(run_id, kind="end", who=who, rows=len(rows), error=err)
     return {"tid": task["tid"], "title": task["title"], "attempt": attempt, "instruction": task["instruction"],
@@ -321,7 +321,7 @@ def run_single(question: str, search_budget: int, read_budget: int, run_id="") -
                 raise RuntimeError("단일 에이전트가 표를 돌려주지 않았다")
         rows, summary = [r.model_dump() for r in out.rows], out.summary
     except Exception as e:
-        err, rows, summary = f"{type(e).__name__}: {str(e)[:300]}", [], ""
+        err, rows, summary = C.safe_error(e), [], ""
     end = time.time()
     log(run_id, kind="end", who=who, rows=len(rows), error=err)
     return {"rows": rows, "summary": summary, "error": err, "search_calls": counter.get("search", 0),
