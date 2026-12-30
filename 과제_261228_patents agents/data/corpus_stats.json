@@ -1,0 +1,16 @@
+{
+  "patents": 1000,
+  "pages": 11392,
+  "chars_no_space": 10317754,
+  "with_conditions": 609,
+  "sections_found": {
+    "claims": 1000,
+    "field": 959,
+    "problem": 896,
+    "solution": 897,
+    "effects": 895,
+    "embodiment": 595,
+    "drawings": 933
+  },
+  "seconds": 27.5
+}

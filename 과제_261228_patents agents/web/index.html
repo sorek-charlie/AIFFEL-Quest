@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>침출수 특허 에이전트 팀</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<link rel="stylesheet" href="/web/app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><b>침출수 특허 에이전트 팀</b><span id="corpus"></span></div>
+  <nav class="seg" role="tablist" aria-label="화면">
+    <button role="tab" id="tabRun" aria-selected="true">실행 결과</button>
+    <button role="tab" id="tabCmp" aria-selected="false">팀 vs 단일 비교</button>
+  </nav>
+  <span id="models" class="models"></span>
+</header>
+
+<main>
+<section id="runView">
+  <div class="ask card">
+    <label for="q" class="lbl">질문</label>
+    <textarea id="q" rows="2" placeholder="예: 전기분해로 침출수의 암모니아성 질소를 줄이는 특허의 운전 조건과 제거율을 표로 정리해 줘."></textarea>
+    <div class="row">
+      <div id="presets" class="presets"></div>
+      <div class="sys" role="radiogroup" aria-label="실행 구조">
+        <label><input type="radio" name="sys" value="team" checked> 팀</label>
+        <label><input type="radio" name="sys" value="single"> 단일</label>
+        <label><input type="radio" name="sys" value="both"> 둘 다</label>
+      </div>
+      <button id="go" class="primary">실행</button>
+    </div>
+    <div class="row sub">
+      <label for="saved">저장된 실행</label>
+      <select id="saved"><option value="">불러올 기록 고르기</option></select>
+      <span id="status" class="status" aria-live="polite"></span>
+    </div>
+  </div>
+
+  <div id="empty" class="empty">위에서 질문을 넣고 실행하거나, 저장된 실행을 불러오세요. 결과 옆에 코디네이터가 나눈 과제, 워커마다 받은 지시와 돌려준 결과, 다시 맡긴 일, 시간 막대가 함께 나옵니다.</div>
+
+  <div id="result" hidden>
+    <div class="grid">
+      <article class="card final">
+        <div class="head"><h2>최종 결과</h2><span id="sumCheck" class="badge"></span><span id="runMeta" class="meta"></span></div>
+        <div id="summary" class="summary"></div>
+        <h3>운전 조건 범위 <small>원문 숫자와 대조된 값만, 코드가 계산</small></h3>
+        <div class="scroll short"><table id="ranges"></table></div>
+        <h3>특허 표 <small id="matrixNote"></small></h3>
+        <div class="scroll"><table id="matrix"></table></div>
+      </article>
+      <div class="side">
+        <article class="card">
+          <div class="head"><h2 id="planTitle">코디네이터가 나눈 과제</h2></div>
+          <div id="plan"></div>
+        </article>
+        <article class="card">
+          <div class="head"><h2>시간 막대</h2><small>워커가 동시에 출발했는지, 누가 오래 걸렸는지</small></div>
+          <div id="timeline" class="timeline"></div>
+        </article>
+      </div>
+    </div>
+    <h2 class="sec">워커마다 받은 일과 돌려준 결과</h2>
+    <div id="workers" class="workers"></div>
+  </div>
+</section>
+
+<section id="cmpView" hidden>
+  <div id="cmpHead" class="cmphead"></div>
+  <div id="cmp"></div>
+</section>
+</main>
+<script src="/web/app.js"></script>
+</body>
+</html>

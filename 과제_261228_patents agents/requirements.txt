@@ -1,0 +1,10 @@
+langgraph==1.3.6
+langchain==1.7.1
+langchain-core==1.9.8
+langchain-openai==1.8.11
+fastapi==0.170.1
+uvicorn==0.58.0
+python-dotenv==1.2.5
+pydantic==2.14.4
+pypdf
+pytest

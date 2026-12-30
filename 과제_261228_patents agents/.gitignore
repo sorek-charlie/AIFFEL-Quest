@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+# 특허 공보 원문(PDF 690MB)과 거기서 뽑은 전문 말뭉치(56MB)는 올리지 않는다. build_corpus.py 로 다시 만든다.
+침출수_데이터셋_1000건/
+data/corpus.jsonl
+# 데모 화면에서 즉석으로 돌린 기록
+output/runs/live_*.json
+# 강의 자료
+노드05-2*
+*.url
