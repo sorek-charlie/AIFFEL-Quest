@@ -1,0 +1,855 @@
+{
+ "run_id": "monitoring-single-2",
+ "system": "single",
+ "question": "매립지와 침출수 처리시설의 누출 감시, 수위·수질 측정, 자동 제어(센서·PLC·원격 감시) 특허에서 측정 항목, 센서 종류, 제어 대상과 기준값을 표로 정리해 줘.",
+ "started": 1798597578.7875273,
+ "seconds": 49.2,
+ "models": {
+  "single": "gpt-5.6-terra"
+ },
+ "mock": false,
+ "budget": {
+  "search": 4,
+  "read": 27
+ },
+ "single": {
+  "summary": "누출 감시는 전위·온도·수분·영상, 처리시설은 수위·압력·수질을 측정해 경보·펌프정지·재유입량·밸브를 제어하는 구성이 확인된다.\n\n기술 묶음별 핵심\n- 전위 누출검지: 12 V, 10mA～100mA.\n- 광섬유 온도 누출감지: 수치 기준값 없음.\n- PLC 수질관리: 0.8 cm, 4.2 % 중량, 68.3 %, pH7.4.\n- 재주입 원격제어: 1~20 ㎥/h.\n- AI 정화조 감시: 32 ℃ 이상.\n- 토양수분·온도 원격감시: 5~25 %, ±0.1 ℃ 이내, ±1.1 ℃ 이내, 36.6 ~ 37.7 ℃.\n- 영상 수위감시: 3 내지 3.5 초, 2 내지 2.5 초.\n\n시뮬레이터에 넣을 운전 조건 후보\n- 입력전압 12 V, 출력 전류 10mA～100mA.\n- 주입밸브 유량조절 범위 1~20 ㎥/h.\n- 고형 폐기물 입자 크기 0.8 cm, 총 고체 4.2 % 중량, 휘발성 고체 68.3 %, pH7.4.\n- 콘크리트 온도차 32 ℃ 이상.\n- 중량 함수비 5~25 %, 온도센서 오차범위 ±0.1 ℃ 이내, 온/습도 겸용센서 오차범위 ±1.1 ℃ 이내.\n\n근거가 부족한 점\n- 다수 특허는 수위·수질·전위·온도 측정과 기준값 비교를 기재하지만, 수위·탁도·COD·ORP·MLSS·pH·전위차의 실제 경보·제어 임계값은 제시하지 않는다.\n- AI 안전데이터, 침출수 재유입량 기준, 누출 판정기준과 센서 설치간격은 수치가 없다.",
+  "error": null,
+  "search_calls": 4,
+  "read_calls": 10,
+  "read_ids": [
+   "KR100797984B1",
+   "KR100820100B1",
+   "KR100827647B1",
+   "KR100978383B1",
+   "KR20020019306A",
+   "KR20020081165A",
+   "KR20070111107A",
+   "KR20100036457A",
+   "KR20150024203A",
+   "KR20180083620A",
+   "KR20210157593A",
+   "KR20240045620A"
+  ],
+  "usage": {
+   "in": 47636,
+   "out": 4333,
+   "by_model": {
+    "gpt-5.6-terra": {
+     "in": 47636,
+     "out": 4333
+    }
+   }
+  },
+  "cost": 0.1841,
+  "start": 0.0,
+  "end": 49.16
+ },
+ "final": {
+  "summary": "누출 감시는 전위·온도·수분·영상, 처리시설은 수위·압력·수질을 측정해 경보·펌프정지·재유입량·밸브를 제어하는 구성이 확인된다.\n\n기술 묶음별 핵심\n- 전위 누출검지: 12 V, 10mA～100mA.\n- 광섬유 온도 누출감지: 수치 기준값 없음.\n- PLC 수질관리: 0.8 cm, 4.2 % 중량, 68.3 %, pH7.4.\n- 재주입 원격제어: 1~20 ㎥/h.\n- AI 정화조 감시: 32 ℃ 이상.\n- 토양수분·온도 원격감시: 5~25 %, ±0.1 ℃ 이내, ±1.1 ℃ 이내, 36.6 ~ 37.7 ℃.\n- 영상 수위감시: 3 내지 3.5 초, 2 내지 2.5 초.\n\n시뮬레이터에 넣을 운전 조건 후보\n- 입력전압 12 V, 출력 전류 10mA～100mA.\n- 주입밸브 유량조절 범위 1~20 ㎥/h.\n- 고형 폐기물 입자 크기 0.8 cm, 총 고체 4.2 % 중량, 휘발성 고체 68.3 %, pH7.4.\n- 콘크리트 온도차 32 ℃ 이상.\n- 중량 함수비 5~25 %, 온도센서 오차범위 ±0.1 ℃ 이내, 온/습도 겸용센서 오차범위 ±1.1 ℃ 이내.\n\n근거가 부족한 점\n- 다수 특허는 수위·수질·전위·온도 측정과 기준값 비교를 기재하지만, 수위·탁도·COD·ORP·MLSS·pH·전위차의 실제 경보·제어 임계값은 제시하지 않는다.\n- AI 안전데이터, 침출수 재유입량 기준, 누출 판정기준과 센서 설치간격은 수치가 없다.",
+  "summary_check": {
+   "numbers": 34,
+   "unmatched": [],
+   "ok_ratio": 1.0
+  },
+  "matrix": [
+   {
+    "patent_id": "KR20180083620A",
+    "relevant": true,
+    "method": "침출수조 수위·지하수 오염·매립가스를 통합 원격관제하고 경보·예측",
+    "process": "매립가스/침출수조/관정 센서 → 통합관제·변화예측 → 경보",
+    "conditions": [],
+    "targets": [
+     {
+      "substance": "침출수조 수위변동",
+      "result": "관제"
+     },
+     {
+      "substance": "지하수 오염물질",
+      "result": "모니터링"
+     },
+     {
+      "substance": "매립가스",
+      "result": "모니터링"
+     }
+    ],
+    "evidence": "매립가스, 침출수위, 지하수 오염 정보를 통합 관리하여 상황인식에 따른 프로세스를 처리한다.",
+    "evidence_section": "embodiment",
+    "missing": [
+     "개별 센서 종류",
+     "수위·수질 경보기준값",
+     "제어 구동기 및 설정값"
+    ],
+    "title": "매립지 원격 감시 및 변화 예측 시스템 및 방법",
+    "source": "single",
+    "quote_ok": true,
+    "num_ok": 0,
+    "num_total": 0
+   },
+   {
+    "patent_id": "KR20210157593A",
+    "relevant": true,
+    "method": "수질센서 측정값을 PLC 제어신호로 변환하여 침출 반응공정을 자동 제어·모니터링",
+    "process": "침출 베드 반응기 → 침출수 탱크 → 상향류 혐기성 슬러지 블랭킷 → PLC",
+    "conditions": [
+     {
+      "name": "고형 폐기물 입자 크기",
+      "value": "0.8",
+      "unit": "cm",
+      "ok": true
+     },
+     {
+      "name": "총 고체",
+      "value": "4.2",
+      "unit": "% 중량",
+      "ok": true
+     },
+     {
+      "name": "휘발성 고체",
+      "value": "68.3",
+      "unit": "%",
+      "ok": true
+     },
+     {
+      "name": "pH",
+      "value": "7.4",
+      "unit": "",
+      "ok": true
+     }
+    ],
+    "targets": [
+     {
+      "substance": "탁도",
+      "result": "측정"
+     },
+     {
+      "substance": "부유물질",
+      "result": "측정"
+     },
+     {
+      "substance": "용존산소",
+      "result": "측정"
+     },
+     {
+      "substance": "COD",
+      "result": "측정"
+     }
+    ],
+    "evidence": "상기 침출 반응 원자로는, 일측에 설치되어 침출수의 탁도, 부유물질, 용존산소 및 COD를 측정하는 센서부를 더 포함하는 것을 특징으로 하는",
+    "evidence_section": "claims",
+    "missing": [
+     "탁도·부유물질·용존산소·COD 센서 형식",
+     "각 수질 항목의 제어기준값",
+     "PLC가 제어하는 구동기"
+    ],
+    "title": "매립지 침출수 관리 시스템 및 방법",
+    "source": "single",
+    "quote_ok": true,
+    "num_ok": 4,
+    "num_total": 4
+   },
+   {
+    "patent_id": "KR20100036457A",
+    "relevant": true,
+    "method": "솔레노이드 주입밸브·조절밸브·펌프를 원격 제어하여 재주입 유량·압력·이동 제어",
+    "process": "저장조 공급펌프 → 주배관 조절밸브 → 지선 주입밸브 → 재주입",
+    "conditions": [
+     {
+      "name": "주입밸브 유량조절 범위",
+      "value": "1~20",
+      "unit": "㎥/h",
+      "ok": true
+     }
+    ],
+    "targets": [
+     {
+      "substance": "침출수 주입량",
+      "result": "조절"
+     },
+     {
+      "substance": "유량 및 압력",
+      "result": "조절"
+     }
+    ],
+    "evidence": "유량 및 압력조절과 원격 및 수동제어가 가능한 솔레노이드밸브(Solenoid Valve)를 설치하며 유량조절의 범위는 1~20㎥/h의 성능을",
+    "evidence_section": "conditions",
+    "missing": [
+     "유량 측정센서",
+     "압력 측정센서",
+     "자동 제어 기준값"
+    ],
+    "title": "침출수 재주입관 제어 시스템",
+    "source": "single",
+    "quote_ok": true,
+    "num_ok": 1,
+    "num_total": 1
+   },
+   {
+    "patent_id": "KR20020081165A",
+    "relevant": true,
+    "method": "차수시트 하부 격자형 전위센서로 누출을 검지하고 컴퓨터·통신모듈로 자동경보",
+    "process": "정전류 공급 → 격자 센서 전위 검지 → 콘트롤박스/A-D → 호스트 컴퓨터·휴대단말 경보",
+    "conditions": [
+     {
+      "name": "입력전압",
+      "value": "12",
+      "unit": "V",
+      "ok": true
+     },
+     {
+      "name": "출력 전류",
+      "value": "10mA～100mA",
+      "unit": "",
+      "ok": true
+     }
+    ],
+    "targets": [
+     {
+      "substance": "차수시트 또는 차수층 손상·침출수 누출",
+      "result": "검지"
+     },
+     {
+      "substance": "전위차",
+      "result": "측정"
+     }
+    ],
+    "evidence": "상기 복수개의 센서(6)들의 전위를 체크하는 콘트롤 박스(4);와 상기 콘트롤 박스(4)로부터 A/D로 변환된 신호를",
+    "evidence_section": "claims",
+    "missing": [
+     "누출 판정 전위·전위차 기준값",
+     "경보 임계값",
+     "센서 간격"
+    ],
+    "title": "폐기물 매립장의 차수시트 또는 차수층의 손상위치 및누수검지 시스템과 이에 따르는 보수 방법",
+    "source": "single",
+    "quote_ok": true,
+    "num_ok": 2,
+    "num_total": 2
+   },
+   {
+    "patent_id": "KR100978383B1",
+    "relevant": true,
+    "method": "차수막 하부 FBG 온도센서로 침출수 유입에 따른 온도변화를 계측",
+    "process": "중공 튜브·FBG 온도센서 → 광섬유 케이블 → 계측장치",
+    "conditions": [],
+    "targets": [
+     {
+      "substance": "침출수 누출",
+      "result": "탐지"
+     },
+     {
+      "substance": "온도 변화",
+      "result": "검출"
+     },
+     {
+      "substance": "사면 거동",
+      "result": "감시"
+     }
+    ],
+    "evidence": "침출수 유입에 따른 온도변화를 이용하여 차수막의 손상 및 이로 인한 침출수 누출을 탐지할 수 있는 기술적 특징을 제시한다.",
+    "evidence_section": "embodiment",
+    "missing": [
+     "온도 누출 판정기준값",
+     "자동 제어 대상",
+     "원격 통신·경보 기준"
+    ],
+    "title": "광섬유 센서를 이용한 쓰레기 매립지용 침출수 누출 및 안전감시 시스템",
+    "source": "single",
+    "quote_ok": true,
+    "num_ok": 0,
+    "num_total": 0
+   },
+   {
+    "patent_id": "KR20240045620A",
+    "relevant": true,
+    "method": "레이저·유압·레벨·수질센서 데이터를 안전데이터와 비교해 AI 진단하고 고수위 때 펌프 정지",
+    "process": "정화조 센서 → AI 제어부·안전데이터 비교 → 가압펌프부 정지/진단",
+    "conditions": [
+     {
+      "name": "콘크리트 온도차",
+      "value": "32",
+      "unit": "℃ 이상",
+      "ok": true
+     }
+    ],
+    "targets": [
+     {
+      "substance": "정화조 높이값",
+      "result": "측정"
+     },
+     {
+      "substance": "침출수 압력값",
+      "result": "측정"
+     },
+     {
+      "substance": "침출수 높이값",
+      "result": "측정"
+     },
+     {
+      "substance": "ORP, MLSS, 점도, pH농도",
+      "result": "측정"
+     }
+    ],
+    "evidence": "상기 높이값이 상기 안전데이터를 초과하는 경우 상기 가압펌프부(30)의 구동을 정지함으로써 상기 침출수가 상기 정화조(10)를 넘치지 않도록",
+    "evidence_section": "claims",
+    "missing": [
+     "안전데이터의 수위 수치",
+     "압력·ORP·MLSS·점도·pH농도 기준값",
+     "AI 이상판정 임계값"
+    ],
+    "title": "인공지능 알고리즘을 통한 침출수 처리장 모니터링 시스템",
+    "source": "single",
+    "quote_ok": true,
+    "num_ok": 1,
+    "num_total": 1
+   },
+   {
+    "patent_id": "KR100820100B1",
+    "relevant": true,
+    "method": "각 매립단의 온도·수분 센서값을 기준값과 비교해 침출수 재유입량 결정",
+    "process": "상·중앙·하부 매립단 센서 → 제어부 → 침출수 재유입량 결정",
+    "conditions": [
+     {
+      "name": "센서 1조 구성",
+      "value": "3",
+      "unit": "개",
+      "ok": true
+     }
+    ],
+    "targets": [
+     {
+      "substance": "매립지 내부 온도",
+      "result": "검출"
+     },
+     {
+      "substance": "매립지 내부 수분",
+      "result": "검출"
+     },
+     {
+      "substance": "침출수 재유입량",
+      "result": "결정"
+     }
+    ],
+    "evidence": "상기 검출부의 검출 값과 기 설정된 기준 값을 비교하여 침출수의 재유입량을 결정하고 검출 값을 데이터화 하는 제어부;",
+    "evidence_section": "claims",
+    "missing": [
+     "온도·수분 기준값",
+     "재유입량 수치",
+     "센서 형식"
+    ],
+    "title": "매립지 내부의 수분 및 온도 변화 모니터링 시스템",
+    "source": "single",
+    "quote_ok": true,
+    "num_ok": 1,
+    "num_total": 1
+   },
+   {
+    "patent_id": "KR20020019306A",
+    "relevant": true,
+    "method": "차수막 하부 전도성 감지기의 전위차를 컴퓨터로 처리해 손상 위치를 2차원·3차원 검지",
+    "process": "전원전극 → 전도성 감지기 → 전위차·A/D → 컴퓨터 도식화",
+    "conditions": [],
+    "targets": [
+     {
+      "substance": "전위차",
+      "result": "측정"
+     },
+     {
+      "substance": "차수막 또는 차수재 파손위치",
+      "result": "검지"
+     }
+    ],
+    "evidence": "상기 각각의 전도성 감지기(18) 사이에서 측정된 전위차 신호를 분할기판 (28)으로 전송하여 주는 감지선(30)과,",
+    "evidence_section": "claims",
+    "missing": [
+     "인가 전압",
+     "누출 판정 전위차 기준값",
+     "원격감시·자동 제어 대상"
+    ],
+    "title": "매립지 침출수 누출 검지장치",
+    "source": "single",
+    "quote_ok": true,
+    "num_ok": 0,
+    "num_total": 0
+   },
+   {
+    "patent_id": "KR20070111107A",
+    "relevant": true,
+    "method": "스마트·전기·광섬유·수질 센서로 누수 및 환경항목을 다기능 감지",
+    "process": "차수층·차수막 접촉면 센서 → 누수·수질·구조 데이터 측정",
+    "conditions": [],
+    "targets": [
+     {
+      "substance": "누수·누출",
+      "result": "감지"
+     },
+     {
+      "substance": "pH, ORP, 전기전도도, 전기비저항, 오염농도",
+      "result": "측정"
+     },
+     {
+      "substance": "압력, 변형, 습도, 수압, 유량",
+      "result": "측정"
+     }
+    ],
+    "evidence": "전기센서, 전도성플라스틱센서, 인공지능센서, 광섬유센서, 화이바센서, 온도센서, pH센서, ORP센서, 전기전도도센서, 전기비저항센서,",
+    "evidence_section": "claims",
+    "missing": [
+     "각 측정항목의 수치 기준값",
+     "제어기·구동기",
+     "원격 통신 방식"
+    ],
+    "title": "폐기물매립장, 침출수저류조, 골프장폰드, 인공호수, 저장탱크의 누출감시를 위한 인공지능형 스마트감지센서 장착 다기능감지시스템",
+    "source": "single",
+    "quote_ok": true,
+    "num_ok": 0,
+    "num_total": 0
+   },
+   {
+    "patent_id": "KR100827647B1",
+    "relevant": true,
+    "method": "토양수분·온도·매립가스를 실시간 측정·분석해 누수·안정화 평가 및 원격 전송",
+    "process": "수분·온도·가스 측정부 → 제어부 분석·저장·표시 → 유무선 단말",
+    "conditions": [
+     {
+      "name": "중량 함수비 보정 범위",
+      "value": "5~25",
+      "unit": "%",
+      "ok": true
+     },
+     {
+      "name": "온도센서 오차범위",
+      "value": "±0.1",
+      "unit": "℃ 이내",
+      "ok": true
+     },
+     {
+      "name": "온/습도 겸용센서 오차범위",
+      "value": "±1.1",
+      "unit": "℃ 이내",
+      "ok": true
+     },
+     {
+      "name": "외기 온도",
+      "value": "36.6 ~ 37.7",
+      "unit": "℃",
+      "ok": true
+     }
+    ],
+    "targets": [
+     {
+      "substance": "토양수분함량",
+      "result": "실시간 측정"
+     },
+     {
+      "substance": "온도",
+      "result": "실시간 측정"
+     },
+     {
+      "substance": "매립가스",
+      "result": "실시간 측정"
+     }
+    ],
+    "evidence": "상기 외부 토양수분센서의 간격은, 상기 폐기물 매립지의 강우량 및 대상부지 토질의 누수영향 인자를 분석에 근거하여 결정되며,",
+    "evidence_section": "claims",
+    "missing": [
+     "누수·안정화 평가 기준값",
+     "매립가스 측정센서 종류",
+     "자동 구동 제어 대상"
+    ],
+    "title": "폐기물 매립지 관리 장치",
+    "source": "single",
+    "quote_ok": true,
+    "num_ok": 4,
+    "num_total": 4
+   },
+   {
+    "patent_id": "KR20150024203A",
+    "relevant": true,
+    "method": "침출수 수위용 네트워크 카메라 영상을 모바일·무선랜으로 수신하고 PTZ를 원격 제어",
+    "process": "제2 네트워크 카메라 → 중계단말 → 모바일 기기/관제서버 → PTZ 제어신호",
+    "conditions": [
+     {
+      "name": "제1 네트워크 카메라 영상 지연시간",
+      "value": "3 내지 3.5",
+      "unit": "초",
+      "ok": true
+     },
+     {
+      "name": "제2 네트워크 카메라 영상 지연시간",
+      "value": "2 내지 2.5",
+      "unit": "초",
+      "ok": true
+     }
+    ],
+    "targets": [
+     {
+      "substance": "침출수 수위",
+      "result": "감시"
+     },
+     {
+      "substance": "매립지 전경",
+      "result": "감시"
+     }
+    ],
+    "evidence": "상기 네트워크 카메라는 매립지 전경을 감시하도록 회전(Pan), 기울기(Tilt), 줌(Zoom) 기능을 원격으로 조정 가능한",
+    "evidence_section": "claims",
+    "missing": [
+     "영상 수위 판정기준값",
+     "수위계 종류",
+     "펌프·밸브 자동 제어 대상"
+    ],
+    "title": "모바일 애플리케이션을 이용한 매립지 환경 감시 장치 및 방법",
+    "source": "single",
+    "quote_ok": true,
+    "num_ok": 2,
+    "num_total": 2
+   }
+  ],
+  "ranges": [
+   {
+    "param": "pH",
+    "unit": "",
+    "min": 7.4,
+    "max": 7.4,
+    "n_values": 1,
+    "n_patents": 1,
+    "patents": [
+     "KR20210157593A"
+    ]
+   },
+   {
+    "param": "고형 폐기물 입자 크기",
+    "unit": "cm",
+    "min": 0.8,
+    "max": 0.8,
+    "n_values": 1,
+    "n_patents": 1,
+    "patents": [
+     "KR20210157593A"
+    ]
+   },
+   {
+    "param": "센서 1조 구성",
+    "unit": "개",
+    "min": 3.0,
+    "max": 3.0,
+    "n_values": 1,
+    "n_patents": 1,
+    "patents": [
+     "KR100820100B1"
+    ]
+   },
+   {
+    "param": "온/습도 겸용센서 오차",
+    "unit": "℃ 이내",
+    "min": 1.1,
+    "max": 1.1,
+    "n_values": 1,
+    "n_patents": 1,
+    "patents": [
+     "KR100827647B1"
+    ]
+   },
+   {
+    "param": "온도",
+    "unit": "℃ 이상",
+    "min": 32.0,
+    "max": 32.0,
+    "n_values": 1,
+    "n_patents": 1,
+    "patents": [
+     "KR20240045620A"
+    ]
+   },
+   {
+    "param": "온도",
+    "unit": "℃ 이내",
+    "min": 0.1,
+    "max": 0.1,
+    "n_values": 1,
+    "n_patents": 1,
+    "patents": [
+     "KR100827647B1"
+    ]
+   },
+   {
+    "param": "온도",
+    "unit": "℃",
+    "min": 36.6,
+    "max": 37.7,
+    "n_values": 2,
+    "n_patents": 1,
+    "patents": [
+     "KR100827647B1"
+    ]
+   },
+   {
+    "param": "유량·유속",
+    "unit": "㎥/h",
+    "min": 1.0,
+    "max": 20.0,
+    "n_values": 2,
+    "n_patents": 1,
+    "patents": [
+     "KR20100036457A"
+    ]
+   },
+   {
+    "param": "전류",
+    "unit": "",
+    "min": 10.0,
+    "max": 100.0,
+    "n_values": 2,
+    "n_patents": 1,
+    "patents": [
+     "KR20020081165A"
+    ]
+   },
+   {
+    "param": "전압",
+    "unit": "V",
+    "min": 12.0,
+    "max": 12.0,
+    "n_values": 1,
+    "n_patents": 1,
+    "patents": [
+     "KR20020081165A"
+    ]
+   },
+   {
+    "param": "중량 함수비 보정 범위",
+    "unit": "%",
+    "min": 5.0,
+    "max": 25.0,
+    "n_values": 2,
+    "n_patents": 1,
+    "patents": [
+     "KR100827647B1"
+    ]
+   },
+   {
+    "param": "체류·반응 시간",
+    "unit": "초",
+    "min": 2.0,
+    "max": 3.5,
+    "n_values": 4,
+    "n_patents": 1,
+    "patents": [
+     "KR20150024203A"
+    ]
+   },
+   {
+    "param": "총 고체",
+    "unit": "% 중량",
+    "min": 4.2,
+    "max": 4.2,
+    "n_values": 1,
+    "n_patents": 1,
+    "patents": [
+     "KR20210157593A"
+    ]
+   },
+   {
+    "param": "휘발성 고체",
+    "unit": "%",
+    "min": 68.3,
+    "max": 68.3,
+    "n_values": 1,
+    "n_patents": 1,
+    "patents": [
+     "KR20210157593A"
+    ]
+   }
+  ],
+  "ranges_note": "운전 조건 범위는 천 단위 쉼표(1,000)를 하나의 수로 읽도록 checks.param_ranges를 고친 뒤 표에서 다시 계산했다."
+ },
+ "tool_calls": {
+  "search": 4,
+  "read": 10
+ },
+ "tokens": {
+  "in": 47636,
+  "out": 4333
+ },
+ "cost": 0.1841,
+ "events": [
+  {
+   "t": 1798597578.788,
+   "kind": "run",
+   "who": "single",
+   "question": "매립지와 침출수 처리시설의 누출 감시, 수위·수질 측정, 자동 제어(센서·PLC·원격 감시) 특허에서 측정 항목, 센서 종류, 제어 대상과 기준값을 표로 정리해 줘."
+  },
+  {
+   "t": 1798597578.788,
+   "kind": "start",
+   "who": "single",
+   "title": "단일 에이전트"
+  },
+  {
+   "t": 1798597582.053,
+   "kind": "tool",
+   "who": "single",
+   "tool": "search_patents",
+   "query": "매립지 침출수 누출 감시 센서 PLC 원격 감시 수위 수질 자동 제어"
+  },
+  {
+   "t": 1798597582.069,
+   "kind": "tool",
+   "who": "single",
+   "tool": "search_patents",
+   "query": "침출수 처리시설 수위 센서 수질 센서 PLC 자동제어"
+  },
+  {
+   "t": 1798597582.078,
+   "kind": "tool",
+   "who": "single",
+   "tool": "search_patents",
+   "query": "매립지 누출 감지 수위 측정 원격 모니터링 특허"
+  },
+  {
+   "t": 1798597582.094,
+   "kind": "tool",
+   "who": "single",
+   "tool": "search_patents",
+   "query": "침출수 원격감시 제어 pH 센서 유량계 수위계"
+  },
+  {
+   "t": 1798597587.44,
+   "kind": "tool",
+   "who": "single",
+   "tool": "read_patents",
+   "section": "claims",
+   "ids": [
+    "KR20180083620A",
+    "KR20210157593A",
+    "KR20100036457A",
+    "KR20020081165A"
+   ]
+  },
+  {
+   "t": 1798597587.442,
+   "kind": "tool",
+   "who": "single",
+   "tool": "read_patents",
+   "section": "claims",
+   "ids": [
+    "KR100978383B1",
+    "KR20240045620A",
+    "KR100820100B1",
+    "KR20020019306A"
+   ]
+  },
+  {
+   "t": 1798597587.443,
+   "kind": "tool",
+   "who": "single",
+   "tool": "read_patents",
+   "section": "claims",
+   "ids": [
+    "KR20070111107A",
+    "KR100797984B1",
+    "KR100827647B1",
+    "KR20150024203A"
+   ]
+  },
+  {
+   "t": 1798597587.444,
+   "kind": "tool",
+   "who": "single",
+   "tool": "read_patents",
+   "section": "conditions",
+   "ids": [
+    "KR20180083620A",
+    "KR20210157593A",
+    "KR20100036457A",
+    "KR20020081165A"
+   ]
+  },
+  {
+   "t": 1798597587.447,
+   "kind": "tool",
+   "who": "single",
+   "tool": "read_patents",
+   "section": "conditions",
+   "ids": [
+    "KR100978383B1",
+    "KR20240045620A",
+    "KR100820100B1",
+    "KR20020019306A"
+   ]
+  },
+  {
+   "t": 1798597587.448,
+   "kind": "tool",
+   "who": "single",
+   "tool": "read_patents",
+   "section": "conditions",
+   "ids": [
+    "KR20070111107A",
+    "KR100797984B1",
+    "KR100827647B1",
+    "KR20150024203A"
+   ]
+  },
+  {
+   "t": 1798597592.024,
+   "kind": "tool",
+   "who": "single",
+   "tool": "read_patents",
+   "section": "embodiment",
+   "ids": [
+    "KR20180083620A",
+    "KR20240045620A",
+    "KR100820100B1",
+    "KR20210157593A"
+   ]
+  },
+  {
+   "t": 1798597592.025,
+   "kind": "tool",
+   "who": "single",
+   "tool": "read_patents",
+   "section": "embodiment",
+   "ids": [
+    "KR20020081165A",
+    "KR20020019306A",
+    "KR100978383B1",
+    "KR20070111107A"
+   ]
+  },
+  {
+   "t": 1798597592.027,
+   "kind": "tool",
+   "who": "single",
+   "tool": "read_patents",
+   "section": "embodiment",
+   "ids": [
+    "KR100797984B1",
+    "KR100827647B1",
+    "KR20150024203A",
+    "KR20100036457A"
+   ]
+  },
+  {
+   "t": 1798597592.029,
+   "kind": "tool",
+   "who": "single",
+   "tool": "read_patents",
+   "section": "effects",
+   "ids": [
+    "KR20180083620A",
+    "KR20240045620A",
+    "KR100820100B1",
+    "KR100827647B1"
+   ]
+  },
+  {
+   "t": 1798597627.95,
+   "kind": "end",
+   "who": "single",
+   "rows": 11,
+   "error": null
+  }
+ ]
+}

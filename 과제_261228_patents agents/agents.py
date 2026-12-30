@@ -184,8 +184,7 @@ def coordinator_plan(question: str, run_id="") -> dict:
         u = {"in": 0, "out": 0, "by_model": {}}
     else:
         h = _handler()
-        llm = C.chat(C.BIG_MODEL)
-        queries = llm.with_structured_output(Queries).invoke(
+        queries = C.chat(C.BIG_MODEL).with_structured_output(Queries).with_retry(stop_after_attempt=2).invoke(
             [("system", QUERY_SYS), ("user", question)], config={"callbacks": [h]}).queries[:4]
     cp = get_corpus()
     cand: list[str] = []
@@ -206,7 +205,7 @@ def coordinator_plan(question: str, run_id="") -> dict:
     if C.MOCK:
         plan = _mock_plan(question, cand)
     else:
-        plan = llm.with_structured_output(Plan).invoke(
+        plan = C.chat(C.BIG_MODEL).with_structured_output(Plan).with_retry(stop_after_attempt=2).invoke(
             [("system", PLAN_SYS), ("user", f"질문: {question}\n\n후보 특허 {len(cand)}건\n{listing}")],
             config={"callbacks": [h]})
         u = _usage(h)

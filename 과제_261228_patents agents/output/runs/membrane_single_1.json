@@ -1,0 +1,909 @@
+{
+ "run_id": "membrane-single-1",
+ "system": "single",
+ "question": "역삼투(RO)·나노여과·MBR 같은 막분리로 침출수를 처리하는 특허에서 막 앞뒤 공정 순서, 운전 압력·회수율·플럭스, 막 오염을 줄이는 방법과 농축수 처리 방법을 표로 정리해 줘.",
+ "started": 1798596477.3751576,
+ "seconds": 46.0,
+ "models": {
+  "single": "gpt-5.6-terra"
+ },
+ "mock": false,
+ "budget": {
+  "search": 4,
+  "read": 13
+ },
+ "single": {
+  "summary": "침출수 막분리 특허는 MBR·MF/UF/NF 등으로 고형물·생물학적 부하를 먼저 낮춘 뒤 RO 또는 후단 산화로 마감하며, 확인된 막 압력은 0.1-0.25 bar, 0.1 내지 0.4 kgf/cm2, 30 - 50bar(최대60bar)이고, RO 회수·농축 운전 수치는 50-80%, 20-50%, 66.7%, 80 (유입수 100, 처리수 80, 농축수 20), 15∼20%이다.\n\n기술 묶음별 핵심\n- MBR→RO: 침지형 분리막 생물반응기 뒤 RO를 적용하고, RO 농축수는 증발농축·고형화하거나 매립지 회송·살포한다.\n- 순환 RO: 모래여과·카트리지 필터 뒤 1-6개 나선형 RO를 두고, 스케일 방지제와 농축수 재순환으로 스케일을 억제한다.\n- 회전막/NF 전처리→2단 RO: 100㎛ 스크린, 회전 MF·UF·NF, 1-10㎛ 정밀여과를 거쳐 2단 RO와 폴리싱을 적용하며 회전체가 오염물 축적·흡착을 막는다.\n- MBR 후단 산화: 무산소조→MBR(UF)→전기산화→숙성조로 구성하며, 과산화수소 10~50mg/L를 쓴다.\n\n시뮬레이터에 넣을 운전 조건 후보\n- RO 공급 압력: 30 - 50bar(최대60bar).\n- UF 압력: 0.1-0.25bar; 침지 중공사막 압력: 0.1 내지 0.4 kgf/cm2.\n- RO 처리수·농축수 분율: 50-80%, 20-50%; 별도 순환 사례 회수율: 66.7%; 농축비: 80 (유입수 100, 처리수 80, 농축수 20).\n- MBR 체류시간: 5-10일; 미생물 농도: 8,000-15,000mg/L, 10,000-15,000mg/ℓ, 10,000 내지 20,000mg/ℓ.\n- 막오염 제어 주기: 30분 운전-2분 역세, 또는 30분 내지 6시간 가동 뒤 30초 내지 5분 정지·공기/수역세.\n\n근거가 부족한 점\n- 검토 특허에는 막 플럭스 수치가 없다.\n- 다수 MBR 특허에는 회수율과 농축수 외부 처분 조건이 없다.\n- NF 단독 운전 압력·회수율·플럭스와 RO 세정약품 농도는 확인되지 않았다.",
+  "error": null,
+  "search_calls": 4,
+  "read_calls": 8,
+  "read_ids": [
+   "KR100294075B1",
+   "KR100340098B1",
+   "KR100381298B1",
+   "KR100388937B1",
+   "KR100515849B1",
+   "KR100621650B1",
+   "KR102965586B1",
+   "KR20010065008A"
+  ],
+  "usage": {
+   "in": 45536,
+   "out": 4033,
+   "by_model": {
+    "gpt-5.6-terra": {
+     "in": 45536,
+     "out": 4033
+    }
+   }
+  },
+  "cost": 0.1743,
+  "start": 0.0,
+  "end": 46.03
+ },
+ "final": {
+  "summary": "침출수 막분리 특허는 MBR·MF/UF/NF 등으로 고형물·생물학적 부하를 먼저 낮춘 뒤 RO 또는 후단 산화로 마감하며, 확인된 막 압력은 0.1-0.25 bar, 0.1 내지 0.4 kgf/cm2, 30 - 50bar(최대60bar)이고, RO 회수·농축 운전 수치는 50-80%, 20-50%, 66.7%, 80 (유입수 100, 처리수 80, 농축수 20), 15∼20%이다.\n\n기술 묶음별 핵심\n- MBR→RO: 침지형 분리막 생물반응기 뒤 RO를 적용하고, RO 농축수는 증발농축·고형화하거나 매립지 회송·살포한다.\n- 순환 RO: 모래여과·카트리지 필터 뒤 1-6개 나선형 RO를 두고, 스케일 방지제와 농축수 재순환으로 스케일을 억제한다.\n- 회전막/NF 전처리→2단 RO: 100㎛ 스크린, 회전 MF·UF·NF, 1-10㎛ 정밀여과를 거쳐 2단 RO와 폴리싱을 적용하며 회전체가 오염물 축적·흡착을 막는다.\n- MBR 후단 산화: 무산소조→MBR(UF)→전기산화→숙성조로 구성하며, 과산화수소 10~50mg/L를 쓴다.\n\n시뮬레이터에 넣을 운전 조건 후보\n- RO 공급 압력: 30 - 50bar(최대60bar).\n- UF 압력: 0.1-0.25bar; 침지 중공사막 압력: 0.1 내지 0.4 kgf/cm2.\n- RO 처리수·농축수 분율: 50-80%, 20-50%; 별도 순환 사례 회수율: 66.7%; 농축비: 80 (유입수 100, 처리수 80, 농축수 20).\n- MBR 체류시간: 5-10일; 미생물 농도: 8,000-15,000mg/L, 10,000-15,000mg/ℓ, 10,000 내지 20,000mg/ℓ.\n- 막오염 제어 주기: 30분 운전-2분 역세, 또는 30분 내지 6시간 가동 뒤 30초 내지 5분 정지·공기/수역세.\n\n근거가 부족한 점\n- 검토 특허에는 막 플럭스 수치가 없다.\n- 다수 MBR 특허에는 회수율과 농축수 외부 처분 조건이 없다.\n- NF 단독 운전 압력·회수율·플럭스와 RO 세정약품 농도는 확인되지 않았다.",
+  "summary_check": {
+   "numbers": 65,
+   "unmatched": [],
+   "ok_ratio": 1.0
+  },
+  "matrix": [
+   {
+    "patent_id": "KR20010065008A",
+    "relevant": true,
+    "method": "침지형 MBR 전처리와 RO·증발농축",
+    "process": "침지형 분리막 생물반응기 → RO → 투과수 배출/재활용, 농축수 증발농축 → 응축수 배출·잔류물 고형화",
+    "conditions": [
+     {
+      "name": "침지막 세공 직경",
+      "value": "0.01-0.2",
+      "unit": "㎛",
+      "ok": true
+     },
+     {
+      "name": "RO 투과수",
+      "value": "50-80",
+      "unit": "%",
+      "ok": true
+     },
+     {
+      "name": "RO 농축수",
+      "value": "20-50",
+      "unit": "%",
+      "ok": true
+     },
+     {
+      "name": "MBR 체류시간",
+      "value": "5-10",
+      "unit": "일",
+      "ok": true
+     },
+     {
+      "name": "미생물 농도(MISS)",
+      "value": "10,000-15,000",
+      "unit": "mg/ℓ",
+      "ok": true
+     },
+     {
+      "name": "역세 운전",
+      "value": "30분 운전-2분 역세",
+      "unit": "",
+      "ok": true
+     },
+     {
+      "name": "시스템 회수율",
+      "value": "66.7",
+      "unit": "%",
+      "ok": true
+     }
+    ],
+    "targets": [
+     {
+      "substance": "총 질소, 암모니아성 질소 및 용존 고형물질",
+      "result": "고농도 농축수"
+     },
+     {
+      "substance": "증발잔류물",
+      "result": "케이크 형태로 배출"
+     }
+    ],
+    "evidence": "이와 같이 침 출수 전처리수를 역삼투 시스템으로 처리하면 투과수 50-80%는 대부분의 불순물이 제거되고 일정한 수질을 유지하므 로 그대로 방류되거나 재활용할 수 있다",
+    "evidence_section": "conditions",
+    "missing": [
+     "RO 운전 압력",
+     "플럭스"
+    ],
+    "title": "역삼투시스템 및 증발농축법을 이용한 매립장 침출수처리방법",
+    "source": "single",
+    "quote_ok": true,
+    "num_ok": 7,
+    "num_total": 7
+   },
+   {
+    "patent_id": "KR100388937B1",
+    "relevant": true,
+    "method": "전여과·스케일방지제·다단 순환 RO",
+    "process": "저류조 → 모래여과기·카트리지 필터 → 1-6개 나선형 RO → 처리수조; 농축수 일부 RO 재순환·일부 다음단 RO·마지막 농축수 배출",
+    "conditions": [
+     {
+      "name": "RO 공급 압력",
+      "value": "30 - 50(최대60)",
+      "unit": "bar",
+      "ok": true
+     },
+     {
+      "name": "연속 설치 RO 수",
+      "value": "1-6",
+      "unit": "개",
+      "ok": true
+     }
+    ],
+    "targets": [
+     {
+      "substance": "역삼투막 스케일",
+      "result": "스케일 방지제 첨가 및 농축수 재순환으로 억제"
+     }
+    ],
+    "evidence": "상기 역삼투막에 공급되는 유입수는 고압펌프(6)를 통해 30 - 50bar(최대60bar)의 압력으로 압력도관(pressure ve ssel)에 공급토록 되며",
+    "evidence_section": "conditions",
+    "missing": [
+     "회수율",
+     "플럭스",
+     "최종 농축수 후처리 방식"
+    ],
+    "title": "순환형 역삼투법에 의한 침출수 처리방법",
+    "source": "single",
+    "quote_ok": true,
+    "num_ok": 2,
+    "num_total": 2
+   },
+   {
+    "patent_id": "KR100515849B1",
+    "relevant": true,
+    "method": "회전 MF·UF·NF 전처리와 2단 RO·폴리싱",
+    "process": "집수조 → 100㎛ 스크린 → 회전막(MF/UF/NF) → 전처리수조 → 1-10㎛ 정밀여과 → 고압펌프 → 1차 RO → 2차 RO → 폴리싱(미생물 제거·이온교환)",
+    "conditions": [
+     {
+      "name": "스크린 필터",
+      "value": "100",
+      "unit": "㎛",
+      "ok": true
+     },
+     {
+      "name": "정밀여과기",
+      "value": "1-10",
+      "unit": "㎛",
+      "ok": true
+     },
+     {
+      "name": "SDI 측정 압력",
+      "value": "2.5",
+      "unit": "㎏/㎠",
+      "ok": true
+     },
+     {
+      "name": "SDI 목표",
+      "value": "5 이하",
+      "unit": "",
+      "ok": true
+     },
+     {
+      "name": "원수 염농도",
+      "value": "10,000∼25,000",
+      "unit": "㎎/ℓ",
+      "ok": true
+     },
+     {
+      "name": "농축수 유출",
+      "value": "15∼20",
+      "unit": "%",
+      "ok": true
+     }
+    ],
+    "targets": [
+     {
+      "substance": "막 표면 오염물질",
+      "result": "회전체로 쌓임·흡착 방지"
+     },
+     {
+      "substance": "농축수",
+      "result": "1차 농축수는 조건별 2차 RO 또는 유출, 2차 농축수는 전처리수조"
+     }
+    ],
+    "evidence": "상기 회전막분리장치는 정밀여과, 한외여과 그리고 나노여과막을 원형으로 하여 원판의 지지층 위에 배 수원판을 두고 그 위에 처리하고자 하는 원형막을 장착하고",
+    "evidence_section": "claims",
+    "missing": [
+     "RO 운전 압력",
+     "플럭스",
+     "최종 농축수 처분 방식"
+    ],
+    "title": "막분리를 이용한 하수 및 침출수의 순수화 재이용 방법",
+    "source": "single",
+    "quote_ok": true,
+    "num_ok": 6,
+    "num_total": 6
+   },
+   {
+    "patent_id": "KR100340098B1",
+    "relevant": true,
+    "method": "혐기·변형호기·고액분리·모래여과 후 RO",
+    "process": "혐기조 → 변형호기조/호기조 → 원심력식 고액분리 → 침전조 → 모래여과조 → RO → 농축수 매립지 살포·회송",
+    "conditions": [
+     {
+      "name": "RO 농축비",
+      "value": "80 (유입수 100, 처리수 80, 농축수 20)",
+      "unit": "%",
+      "ok": true
+     },
+     {
+      "name": "혐기조 HRT",
+      "value": "4",
+      "unit": "일",
+      "ok": true
+     },
+     {
+      "name": "변형호기조 HRT",
+      "value": "8",
+      "unit": "일",
+      "ok": true
+     }
+    ],
+    "targets": [
+     {
+      "substance": "CODcr, NO3-N, BOD",
+      "result": "각각 5, 10, 0.1 mg/L 이하 처리수질"
+     },
+     {
+      "substance": "잉여 질산염·난분해성 COD 농축수",
+      "result": "매립지 살포·회송 후 혐기적 탈질·분해"
+     }
+    ],
+    "evidence": "실험결과 역삼투여과 유입수의 CODcr 이 평균 560 mg/L, NO 3 -N 이 1,200 mg/L BOD 5 가 1 mg/L 이하를 유지하는 경우 농축비를 80%",
+    "evidence_section": "conditions",
+    "missing": [
+     "RO 운전 압력",
+     "플럭스",
+     "막 세정 조건"
+    ],
+    "title": "매립지 침출수의 고도처리방법",
+    "source": "single",
+    "quote_ok": true,
+    "num_ok": 3,
+    "num_total": 3
+   },
+   {
+    "patent_id": "KR100621650B1",
+    "relevant": true,
+    "method": "무산소 MBR(UF) 뒤 전기산화·숙성",
+    "process": "외부 탄소원 → 무산소조 → MBR(UF) → 과산화수소 주입·전기산화 → 폭기 숙성조",
+    "conditions": [
+     {
+      "name": "과산화수소",
+      "value": "10~50",
+      "unit": "mg/L",
+      "ok": true
+     },
+     {
+      "name": "숙성조 체류시간",
+      "value": "10~40",
+      "unit": "분",
+      "ok": true
+     },
+     {
+      "name": "MLSS",
+      "value": "8,000-15,000",
+      "unit": "mg/L",
+      "ok": true
+     },
+     {
+      "name": "UF 운전 압력",
+      "value": "0.1-0.25",
+      "unit": "bar",
+      "ok": true
+     },
+     {
+      "name": "UF 공칭 공경",
+      "value": "0.04",
+      "unit": "um",
+      "ok": true
+     }
+    ],
+    "targets": [
+     {
+      "substance": "SS",
+      "result": "1mg/L이하"
+     },
+     {
+      "substance": "암모니아성 질소",
+      "result": "1mg/L 이하, 99.9%이상"
+     },
+     {
+      "substance": "난분해성 유기물·색도",
+      "result": "전기산화로 제거"
+     }
+    ],
+    "evidence": "부유물질(SS)는 공칭 공경 0.04um의 중공사 한외 여과막(UF)을 통하여 완벽한 고액 분리가 이루어졌고 후속 공정인 전기분해 산화조에서도 추가적인 SS생성이 없으므로",
+    "evidence_section": "conditions",
+    "missing": [
+     "회수율",
+     "플럭스",
+     "농축 미생물 혼합액 외부 처분 방식"
+    ],
+    "title": "MBR 및 전기산화공정을 이용한 침출수 처리 장치",
+    "source": "single",
+    "quote_ok": true,
+    "num_ok": 5,
+    "num_total": 5
+   },
+   {
+    "patent_id": "KR100381298B1",
+    "relevant": true,
+    "method": "전해부상·무산소/호기·침지식 MBR",
+    "process": "제1전해부상조 → 제1무산소조 → 호기조 → 제2무산소조 → 침지식 막분리조 → 제2전해부상조; 슬러지·내부반송",
+    "conditions": [],
+    "targets": [
+     {
+      "substance": "고농도 유기물질·질소·인",
+      "result": "고효율 제거"
+     }
+    ],
+    "evidence": "침출수가 유입되는 제 1전해부상조(10)와, 제 1무산소조(20)와, 호기조(30)와, 제 2무산소조(40)와, 침지식 분리막 을 통하여",
+    "evidence_section": "claims",
+    "missing": [
+     "운전 압력",
+     "회수율",
+     "플럭스",
+     "막오염 저감 운전조건",
+     "농축수 처리 방법"
+    ],
+    "title": "막분리 공정을 포함한 고농도 질소함유 폐수(매립장 침출수)처리장치",
+    "source": "single",
+    "quote_ok": true,
+    "num_ok": 0,
+    "num_total": 0
+   },
+   {
+    "patent_id": "KR102965586B1",
+    "relevant": true,
+    "method": "고정상 담체·고효율 산기 결합 MBR",
+    "process": "무산소조 → 고정상 담체 폭기조·고효율 산기 → MBR 처리조 → 방류조",
+    "conditions": [],
+    "targets": [
+     {
+      "substance": "질산성 질소·유기물질",
+      "result": "질산화·탈질화 및 분해"
+     },
+     {
+      "substance": "고도 처리 방류수",
+      "result": "MBR 막분리"
+     }
+    ],
+    "evidence": "생물학 반응기를 통해 폭기조로부터 유입되는 하·폐수를 막 분리하여 고도 처리하는 MBR 처리조를 포함하여 구 성하고, 상기 고효율 산기 처리구는,",
+    "evidence_section": "claims",
+    "missing": [
+     "운전 압력",
+     "회수율",
+     "플럭스",
+     "막오염 저감 세정 조건",
+     "농축수 처리 방법"
+    ],
+    "title": "고효율 산기관을 통해 미생물 활성도를 향상시킨 고정상 담체 및 MBR 혼성형 매립장 침출수 처리장치",
+    "source": "single",
+    "quote_ok": true,
+    "num_ok": 0,
+    "num_total": 0
+   },
+   {
+    "patent_id": "KR100294075B1",
+    "relevant": true,
+    "method": "담체 생물처리·침지 중공사막 후 RO",
+    "process": "담체 포함 생물학적 처리조 → 침지형 중공사막 → 저류조 → RO → 최종 처리수",
+    "conditions": [
+     {
+      "name": "침지 중공사막 압력",
+      "value": "0.1 내지 0.4",
+      "unit": "kgf/cm2",
+      "ok": true
+     },
+     {
+      "name": "미생물 농도",
+      "value": "10,000 내지 20,000",
+      "unit": "mg/ℓ",
+      "ok": true
+     },
+     {
+      "name": "막 공극크기",
+      "value": "0.005 내지 0.5",
+      "unit": "㎛",
+      "ok": true
+     },
+     {
+      "name": "펌프 가동",
+      "value": "30분 내지 6시간",
+      "unit": "",
+      "ok": true
+     },
+     {
+      "name": "펌프 정지·역세",
+      "value": "30초 내지 5분",
+      "unit": "",
+      "ok": true
+     },
+     {
+      "name": "RO 공급량 저류",
+      "value": "30분 내지 1시간 분량",
+      "unit": "",
+      "ok": true
+     }
+    ],
+    "targets": [
+     {
+      "substance": "부유 고형물",
+      "result": "침지형 중공사막으로 제거"
+     },
+     {
+      "substance": "막 투과성능",
+      "result": "공기 또는 역세수 주입으로 회복"
+     }
+    ],
+    "evidence": "펌프(23)는 30분 내지 6시간동안 가동시켜 투과수(7)를 배출하고, 30초 내지 5분 간 펌프가동을 중단시키고, 이때 막 내부로 역세를 위한",
+    "evidence_section": "conditions",
+    "missing": [
+     "RO 운전 압력",
+     "회수율",
+     "플럭스",
+     "RO 농축수 처리 방법"
+    ],
+    "title": "침출수처리방법및장치",
+    "source": "single",
+    "quote_ok": true,
+    "num_ok": 6,
+    "num_total": 6
+   }
+  ],
+  "ranges": [
+   {
+    "param": "압력",
+    "unit": "bar",
+    "min": 0.1,
+    "max": 60.0,
+    "n_values": 5,
+    "n_patents": 2,
+    "patents": [
+     "KR100388937B1",
+     "KR100621650B1"
+    ]
+   },
+   {
+    "param": "주입량·농도",
+    "unit": "mg/ℓ",
+    "min": 10000.0,
+    "max": 20000.0,
+    "n_values": 4,
+    "n_patents": 2,
+    "patents": [
+     "KR100294075B1",
+     "KR20010065008A"
+    ]
+   },
+   {
+    "param": "체류·반응 시간",
+    "unit": "일",
+    "min": 4.0,
+    "max": 10.0,
+    "n_values": 4,
+    "n_patents": 2,
+    "patents": [
+     "KR100340098B1",
+     "KR20010065008A"
+    ]
+   },
+   {
+    "param": "MLSS",
+    "unit": "mg/L",
+    "min": 8000.0,
+    "max": 15000.0,
+    "n_values": 2,
+    "n_patents": 1,
+    "patents": [
+     "KR100621650B1"
+    ]
+   },
+   {
+    "param": "RO 농축비",
+    "unit": "%",
+    "min": 20.0,
+    "max": 100.0,
+    "n_values": 4,
+    "n_patents": 1,
+    "patents": [
+     "KR100340098B1"
+    ]
+   },
+   {
+    "param": "RO 농축수",
+    "unit": "%",
+    "min": 20.0,
+    "max": 50.0,
+    "n_values": 2,
+    "n_patents": 1,
+    "patents": [
+     "KR20010065008A"
+    ]
+   },
+   {
+    "param": "RO 투과수",
+    "unit": "%",
+    "min": 50.0,
+    "max": 80.0,
+    "n_values": 2,
+    "n_patents": 1,
+    "patents": [
+     "KR20010065008A"
+    ]
+   },
+   {
+    "param": "SDI 목표",
+    "unit": "",
+    "min": 5.0,
+    "max": 5.0,
+    "n_values": 1,
+    "n_patents": 1,
+    "patents": [
+     "KR100515849B1"
+    ]
+   },
+   {
+    "param": "UF 공칭 공경",
+    "unit": "um",
+    "min": 0.04,
+    "max": 0.04,
+    "n_values": 1,
+    "n_patents": 1,
+    "patents": [
+     "KR100621650B1"
+    ]
+   },
+   {
+    "param": "과산화수소",
+    "unit": "mg/L",
+    "min": 10.0,
+    "max": 50.0,
+    "n_values": 2,
+    "n_patents": 1,
+    "patents": [
+     "KR100621650B1"
+    ]
+   },
+   {
+    "param": "농축수 유출",
+    "unit": "%",
+    "min": 15.0,
+    "max": 20.0,
+    "n_values": 2,
+    "n_patents": 1,
+    "patents": [
+     "KR100515849B1"
+    ]
+   },
+   {
+    "param": "막 공극크기",
+    "unit": "㎛",
+    "min": 0.005,
+    "max": 0.5,
+    "n_values": 2,
+    "n_patents": 1,
+    "patents": [
+     "KR100294075B1"
+    ]
+   },
+   {
+    "param": "스크린 필터",
+    "unit": "㎛",
+    "min": 100.0,
+    "max": 100.0,
+    "n_values": 1,
+    "n_patents": 1,
+    "patents": [
+     "KR100515849B1"
+    ]
+   },
+   {
+    "param": "시스템 회수율",
+    "unit": "%",
+    "min": 66.7,
+    "max": 66.7,
+    "n_values": 1,
+    "n_patents": 1,
+    "patents": [
+     "KR20010065008A"
+    ]
+   },
+   {
+    "param": "압력",
+    "unit": "㎏/㎠",
+    "min": 2.5,
+    "max": 2.5,
+    "n_values": 1,
+    "n_patents": 1,
+    "patents": [
+     "KR100515849B1"
+    ]
+   },
+   {
+    "param": "압력",
+    "unit": "kgf/cm2",
+    "min": 0.1,
+    "max": 0.4,
+    "n_values": 2,
+    "n_patents": 1,
+    "patents": [
+     "KR100294075B1"
+    ]
+   },
+   {
+    "param": "역세 운전",
+    "unit": "",
+    "min": 2.0,
+    "max": 30.0,
+    "n_values": 2,
+    "n_patents": 1,
+    "patents": [
+     "KR20010065008A"
+    ]
+   },
+   {
+    "param": "연속 설치 RO 수",
+    "unit": "개",
+    "min": 1.0,
+    "max": 6.0,
+    "n_values": 2,
+    "n_patents": 1,
+    "patents": [
+     "KR100388937B1"
+    ]
+   },
+   {
+    "param": "유량·유속",
+    "unit": "",
+    "min": 1.0,
+    "max": 30.0,
+    "n_values": 2,
+    "n_patents": 1,
+    "patents": [
+     "KR100294075B1"
+    ]
+   },
+   {
+    "param": "정밀여과기",
+    "unit": "㎛",
+    "min": 1.0,
+    "max": 10.0,
+    "n_values": 2,
+    "n_patents": 1,
+    "patents": [
+     "KR100515849B1"
+    ]
+   },
+   {
+    "param": "주입량·농도",
+    "unit": "㎎/ℓ",
+    "min": 10000.0,
+    "max": 25000.0,
+    "n_values": 2,
+    "n_patents": 1,
+    "patents": [
+     "KR100515849B1"
+    ]
+   },
+   {
+    "param": "체류·반응 시간",
+    "unit": "분",
+    "min": 10.0,
+    "max": 40.0,
+    "n_values": 2,
+    "n_patents": 1,
+    "patents": [
+     "KR100621650B1"
+    ]
+   },
+   {
+    "param": "침지막 세공 직경",
+    "unit": "㎛",
+    "min": 0.01,
+    "max": 0.2,
+    "n_values": 2,
+    "n_patents": 1,
+    "patents": [
+     "KR20010065008A"
+    ]
+   },
+   {
+    "param": "펌프 가동",
+    "unit": "",
+    "min": 6.0,
+    "max": 30.0,
+    "n_values": 2,
+    "n_patents": 1,
+    "patents": [
+     "KR100294075B1"
+    ]
+   },
+   {
+    "param": "펌프 정지·역세",
+    "unit": "",
+    "min": 5.0,
+    "max": 30.0,
+    "n_values": 2,
+    "n_patents": 1,
+    "patents": [
+     "KR100294075B1"
+    ]
+   }
+  ],
+  "ranges_note": "운전 조건 범위는 천 단위 쉼표(1,000)를 하나의 수로 읽도록 checks.param_ranges를 고친 뒤 표에서 다시 계산했다."
+ },
+ "tool_calls": {
+  "search": 4,
+  "read": 8
+ },
+ "tokens": {
+  "in": 45536,
+  "out": 4033
+ },
+ "cost": 0.1743,
+ "events": [
+  {
+   "t": 1798596477.375,
+   "kind": "run",
+   "who": "single",
+   "question": "역삼투(RO)·나노여과·MBR 같은 막분리로 침출수를 처리하는 특허에서 막 앞뒤 공정 순서, 운전 압력·회수율·플럭스, 막 오염을 줄이는 방법과 농축수 처리 방법을 표로 정리해 줘."
+  },
+  {
+   "t": 1798596477.375,
+   "kind": "start",
+   "who": "single",
+   "title": "단일 에이전트"
+  },
+  {
+   "t": 1798596480.708,
+   "kind": "tool",
+   "who": "single",
+   "tool": "search_patents",
+   "query": "침출수 역삼투 RO 막분리 운전 압력 회수율 농축수 처리"
+  },
+  {
+   "t": 1798596480.718,
+   "kind": "tool",
+   "who": "single",
+   "tool": "search_patents",
+   "query": "침출수 나노여과 NF 막 오염 플럭스 농축수"
+  },
+  {
+   "t": 1798596480.726,
+   "kind": "tool",
+   "who": "single",
+   "tool": "search_patents",
+   "query": "침출수 MBR 막분리 공정 운전 조건 막세정"
+  },
+  {
+   "t": 1798596480.734,
+   "kind": "tool",
+   "who": "single",
+   "tool": "search_patents",
+   "query": "매립지 침출수 RO 전처리 농축수 처리 특허"
+  },
+  {
+   "t": 1798596485.775,
+   "kind": "tool",
+   "who": "single",
+   "tool": "read_patents",
+   "section": "claims",
+   "ids": [
+    "KR20010065008A",
+    "KR100388937B1",
+    "KR100515849B1",
+    "KR100340098B1"
+   ]
+  },
+  {
+   "t": 1798596485.777,
+   "kind": "tool",
+   "who": "single",
+   "tool": "read_patents",
+   "section": "conditions",
+   "ids": [
+    "KR20010065008A",
+    "KR100388937B1",
+    "KR100515849B1",
+    "KR100340098B1"
+   ]
+  },
+  {
+   "t": 1798596485.78,
+   "kind": "tool",
+   "who": "single",
+   "tool": "read_patents",
+   "section": "effects",
+   "ids": [
+    "KR20010065008A",
+    "KR100388937B1",
+    "KR100515849B1",
+    "KR100340098B1"
+   ]
+  },
+  {
+   "t": 1798596485.781,
+   "kind": "tool",
+   "who": "single",
+   "tool": "read_patents",
+   "section": "embodiment",
+   "ids": [
+    "KR20010065008A",
+    "KR100388937B1",
+    "KR100515849B1",
+    "KR100340098B1"
+   ]
+  },
+  {
+   "t": 1798596491.663,
+   "kind": "tool",
+   "who": "single",
+   "tool": "read_patents",
+   "section": "claims",
+   "ids": [
+    "KR100621650B1",
+    "KR100381298B1",
+    "KR102965586B1",
+    "KR100294075B1"
+   ]
+  },
+  {
+   "t": 1798596491.664,
+   "kind": "tool",
+   "who": "single",
+   "tool": "read_patents",
+   "section": "conditions",
+   "ids": [
+    "KR100621650B1",
+    "KR100381298B1",
+    "KR102965586B1",
+    "KR100294075B1"
+   ]
+  },
+  {
+   "t": 1798596491.666,
+   "kind": "tool",
+   "who": "single",
+   "tool": "read_patents",
+   "section": "effects",
+   "ids": [
+    "KR100621650B1",
+    "KR100381298B1",
+    "KR102965586B1",
+    "KR100294075B1"
+   ]
+  },
+  {
+   "t": 1798596491.668,
+   "kind": "tool",
+   "who": "single",
+   "tool": "read_patents",
+   "section": "abstract",
+   "ids": [
+    "KR100621650B1",
+    "KR100381298B1",
+    "KR102965586B1",
+    "KR100294075B1"
+   ]
+  },
+  {
+   "t": 1798596523.403,
+   "kind": "end",
+   "who": "single",
+   "rows": 8,
+   "error": null
+  }
+ ]
+}

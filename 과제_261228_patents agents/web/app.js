@@ -1,5 +1,28 @@
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+// 값에 단위가 이미 붙어 있거나 숫자가 없는 값(예: "기재 없음")이면 단위를 또 붙이지 않는다
+const vu = c => { const v = String(c.value ?? ""), u = String(c.unit ?? "").trim(); return (!u || v.includes(u) || !/\d/.test(v)) ? v : v + u; };
+// 최종 답의 마크다운(제목·표·목록·굵게)을 화면용으로 바꾼다. 먼저 이스케이프하므로 HTML은 들어가지 않는다
+const inl = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+function md(src) {
+  const L = String(src ?? "").split(/\r?\n/), out = [];
+  const isRow = l => /^\s*\|.*\|\s*$/.test(l), isSep = l => /^\s*\|[\s:|-]+\|\s*$/.test(l);
+  const cells = r => r.trim().replace(/^\||\|$/g, "").split("|").map(c => inl(c.trim()));
+  for (let i = 0; i < L.length;) {
+    if (isRow(L[i])) {
+      const rows = []; while (i < L.length && isRow(L[i])) rows.push(L[i++]);
+      const [h, ...rest] = rows.filter(r => !isSep(r));
+      out.push(`<table class="md"><thead><tr>${cells(h).map(c => `<th>${c}</th>`).join("")}</tr></thead><tbody>${rest.map(r => `<tr>${cells(r).map(c => `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table>`);
+      continue;
+    }
+    const l = L[i++]; let m;
+    if ((m = l.match(/^#{1,4}\s+(.*)$/))) out.push(`<b class="h">${inl(m[1])}</b>`);
+    else if ((m = l.match(/^\s*[-*]\s+(.*)$/))) out.push(`<div class="li">${inl(m[1])}</div>`);
+    else if (!l.trim()) out.push('<div class="sp"></div>');
+    else out.push(`<div>${inl(l)}</div>`);
+  }
+  return out.join("");
+}
 const num = n => (n ?? 0).toLocaleString("ko-KR");
 const pct = x => x == null ? "—" : Math.round(x * 100) + "%";
 let INPUTS = [], polling = null;
@@ -72,7 +95,7 @@ function show(run) {
   $("#sumCheck").textContent = `요약 숫자 대조 ${sc.numbers - (sc.unmatched || []).length}/${sc.numbers}`;
   $("#sumCheck").title = (sc.unmatched || []).length ? "표에 없는 숫자: " + sc.unmatched.join(", ") : "요약의 숫자가 모두 표나 범위에 있습니다";
   $("#runMeta").textContent = `${run.system === "team" ? "에이전트 팀" : "단일 에이전트"} · ${run.seconds}초 · 토큰 ${num(run.tokens.in + run.tokens.out)} · 약 $${run.cost} · 검색 ${run.tool_calls.search} · 읽기 ${run.tool_calls.read}${run.mock ? " · MOCK" : ""}`;
-  $("#summary").innerHTML = esc(f.summary || "(요약 없음)").replace(/^## (.*)$/gm, '<b class="h">$1</b>');
+  $("#summary").innerHTML = md(f.summary || "(요약 없음)");
   $("#ranges").innerHTML = "<thead><tr><th>항목</th><th>단위</th><th>최소</th><th>최대</th><th>특허 수</th><th>예</th></tr></thead><tbody>" +
     ((f.ranges || []).map(g => `<tr><td>${esc(g.param)}</td><td>${esc(g.unit)}</td><td>${g.min}</td><td>${g.max}</td><td>${g.n_patents}</td><td class="ev">${esc(g.patents.slice(0, 3).join(", "))}</td></tr>`).join("") || `<tr><td colspan="6">원문 숫자와 대조된 조건이 없습니다</td></tr>`) + "</tbody>";
   const rows = (f.matrix || []);
@@ -81,7 +104,7 @@ function show(run) {
   $("#matrix").innerHTML = "<thead><tr><th>특허</th><th>처리 방식 · 공정</th><th>운전 조건 (원문 대조)</th><th>대상 · 결과</th><th>근거 문장</th><th>워커</th></tr></thead><tbody>" +
     rows.map(r => `<tr${r.relevant ? "" : ' style="opacity:.5"'}><td class="id">${esc(r.patent_id)}<small>${esc(r.title)}</small></td>
       <td>${esc(r.method)}${r.process ? `<div class="ev">${esc(r.process)}</div>` : ""}</td>
-      <td>${r.conditions.map(c => `${esc(c.name)} ${esc(c.value)}${esc(c.unit)} ${c.ok === true ? '<span class="ck ok">✓</span>' : c.ok === false ? '<span class="ck bad">✗</span>' : ""}`).join("<br>") || '<span class="ev">—</span>'}</td>
+      <td>${r.conditions.map(c => `${esc(c.name)} ${esc(vu(c))} ${c.ok === true ? '<span class="ck ok">✓</span>' : c.ok === false ? '<span class="ck bad">✗</span>' : ""}`).join("<br>") || '<span class="ev">—</span>'}</td>
       <td>${(r.targets || []).map(t => `${esc(t.substance)} ${esc(t.result)}`).join("<br>")}</td>
       <td class="ev"><span class="ck ${r.quote_ok ? "ok" : "bad"}">${r.quote_ok ? "✓" : "✗"}</span> ${esc(r.evidence)}</td>
       <td class="ev">${esc(r.source)}</td></tr>`).join("") + "</tbody>";
@@ -112,7 +135,7 @@ function workers(run) {
       ${w.feedback ? `<div class="fb"><b>다시 맡긴 이유</b>\n${esc(w.feedback)}</div>` : ""}
       ${w.error ? `<div class="err">${esc(w.error)}</div>` : ""}
       <div class="scroll"><table><thead><tr><th>특허</th><th>돌려준 결과</th><th>근거</th></tr></thead><tbody>
-      ${w.rows.map(r => `<tr><td class="id">${esc(r.patent_id)}</td><td>${esc(r.method)}<div class="ev">${r.conditions.map(c => esc(c.name + " " + c.value + c.unit)).join(" · ")}</div></td><td class="ev">${esc(r.evidence)}</td></tr>`).join("")}
+      ${w.rows.map(r => `<tr><td class="id">${esc(r.patent_id)}</td><td>${esc(r.method)}<div class="ev">${r.conditions.map(c => esc(c.name + " " + vu(c))).join(" · ")}</div></td><td class="ev">${esc(r.evidence)}</td></tr>`).join("")}
       </tbody></table></div>
       ${w.note ? `<p class="kv" style="margin-top:8px">워커 메모: ${esc(w.note)}</p>` : ""}
     </article>`;

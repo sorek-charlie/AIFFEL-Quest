@@ -31,6 +31,7 @@ th{white-space:nowrap}
 .wrap table{margin:0}.wrap thead th{position:sticky;top:0}
 .box{background:var(--bg2);border-radius:12px;padding:12px 14px;margin:8px 0}
 .quote{border-left:4px solid var(--accent);background:var(--bg2);padding:10px 14px;border-radius:0 10px 10px 0;margin:8px 0;white-space:pre-wrap}
+.quote.md{white-space:normal}.quote.md h4{margin:14px 0 4px;font-size:15px}.quote.md p{margin:4px 0}.quote.md table{margin:6px 0 10px;font-size:13px;background:#fff}.quote.md .li{margin:2px 0}
 .tag{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:1px 9px;background:var(--hair);color:var(--ink2);margin-right:4px}
 .tag.ok{background:var(--okbg);color:var(--ok)}.tag.bad{background:var(--badbg);color:var(--bad)}.tag.warn{background:var(--warnbg);color:var(--warn)}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:10px 0}
@@ -61,7 +62,7 @@ footer{color:var(--ink2);font-size:12.5px;text-align:center;margin-top:24px}
 @media print{nav.pages{display:none}body{background:#fff}section{padding:8px 0}}
 </style></head><body>
 <nav class="pages" aria-label="과제결과 쪽"><a href="과제결과00_목차와 채점 기준.html" class="">00 목차와 채점 기준</a><a href="과제결과01_주제와 판별 질문.html" class="">01 주제와 판별 질문</a><a href="과제결과02_분업 구조 표.html" class="">02 분업 구조 표</a><a href="과제결과03_에이전트 팀 구조.html" class="">03 에이전트 팀 구조</a><a href="과제결과04_점검과 종합.html" class="">04 점검과 종합</a><a href="과제결과05_단일 에이전트 비교 평가.html" class="">05 단일 에이전트 비교 평가</a><a href="과제결과06_데모 화면.html" class="on">06 데모 화면</a><a href="과제결과07_회고.html" class="">07 회고</a></nav>
-<main><header class="doc"><p>Leachate Treatment Patent Matrix Builder — 오케스트레이터-워커 에이전트 팀</p><h1>과제결과06 · 데모 화면</h1></header><div class="banner">규칙 모드(MOCK) 시험 결과입니다. LLM을 쓰지 않고 규칙으로 흉내 내 그래프·상한·점검·화면이 끝까지 도는지만 확인한 값이라, 비교 수치는 실제 성능이 아닙니다. 올바른 OPENAI_API_KEY 로 실행_비교.bat 을 돌리면 이 쪽이 실제 결과로 다시 만들어집니다.</div><section><h2>실행 방법</h2><ol>
+<main><header class="doc"><p>Leachate Treatment Patent Matrix Builder — 오케스트레이터-워커 에이전트 팀</p><h1>과제결과06 · 데모 화면</h1></header><div class="banner real">실제 LLM(OpenAI API) 실행 기록으로 만든 쪽입니다.</div><section><h2>실행 방법</h2><ol>
 <li>폴더에 <code>.env</code>를 만들고 <code>OPENAI_API_KEY=</code>를 넣는다(.env.example 참고). 키는 저장소와 화면 코드에 넣지 않는다.</li>
 <li><code>실행_데모.bat</code> → http://127.0.0.1:8765 (FastAPI 서버가 에이전트 팀을 돌리고, 페이지는 서버를 부른다)</li>
 <li>질문을 넣거나 위의 예시 버튼을 누르고 팀·단일·둘 다 가운데 골라 실행. 실행 중에는 시간 막대와 도구 호출 기록이 0.7초마다 채워진다.</li>
@@ -71,5 +72,5 @@ footer{color:var(--ink2);font-size:12.5px;text-align:center;margin-top:24px}
 <li>워커마다 받은 지시와 돌려준 결과(행), 읽기 횟수·토큰·시간, 점검 결과(근거 불일치율·커버율)와 다시 맡긴 이유</li>
 <li>워커가 언제 출발하고 돌아왔는지 시간 막대 — 동시에 일했는지, 누가 오래 걸렸는지, 다시 맡긴 시도가 언제였는지</li>
 <li>결과가 이상할 때: 특허 표의 '워커' 칸이 그 행을 낸 과제(T2#1 등)를 가리키므로 어느 워커에서 생긴 문제인지 화면만 보고 찾을 수 있다</li></ul></section>
-<section><h2>화면 캡처</h2><figure><img src="img/demo_compare.png" alt="팀 vs 단일 비교 탭"><figcaption>팀 vs 단일 비교 탭</figcaption></figure><figure><img src="img/demo_single.png" alt="같은 입력의 단일 에이전트 결과"><figcaption>같은 입력의 단일 에이전트 결과</figcaption></figure><figure><img src="img/demo_team_plan.png" alt="코디네이터가 나눈 과제 목록과 시간 막대"><figcaption>코디네이터가 나눈 과제 목록과 시간 막대</figcaption></figure><figure><img src="img/demo_team_result.png" alt="팀 실행 결과: 최종 답, 운전 조건 범위, 특허 표(원문 대조 ✓/✗)"><figcaption>팀 실행 결과: 최종 답, 운전 조건 범위, 특허 표(원문 대조 ✓/✗)</figcaption></figure><figure><img src="img/demo_team_workers.png" alt="워커마다 받은 지시, 돌려준 결과, 점검 결과, 다시 맡긴 이유"><figcaption>워커마다 받은 지시, 돌려준 결과, 점검 결과, 다시 맡긴 이유</figcaption></figure></section>
+<section><h2>화면 캡처</h2><figure><img src="img/demo_team_result.png" alt="팀 실행 결과: 최종 답, 운전 조건 범위, 특허 표(원문 대조 ✓/✗)"><figcaption>팀 실행 결과: 최종 답, 운전 조건 범위, 특허 표(원문 대조 ✓/✗)</figcaption></figure><figure><img src="img/demo_team_plan.png" alt="코디네이터가 나눈 과제 목록과 시간 막대"><figcaption>코디네이터가 나눈 과제 목록과 시간 막대</figcaption></figure><figure><img src="img/demo_team_workers.png" alt="워커마다 받은 지시, 돌려준 결과, 점검 결과, 다시 맡긴 이유"><figcaption>워커마다 받은 지시, 돌려준 결과, 점검 결과, 다시 맡긴 이유</figcaption></figure><figure><img src="img/demo_team_redo.png" alt="점검이 워커의 실패(표를 돌려주지 않음)를 잡아 다시 맡긴 실제 사례 — 누출 감시 입력 1회차"><figcaption>점검이 워커의 실패(표를 돌려주지 않음)를 잡아 다시 맡긴 실제 사례 — 누출 감시 입력 1회차</figcaption></figure><figure><img src="img/demo_single.png" alt="같은 입력의 단일 에이전트 결과"><figcaption>같은 입력의 단일 에이전트 결과</figcaption></figure><figure><img src="img/demo_compare.png" alt="팀 vs 단일 비교 탭"><figcaption>팀 vs 단일 비교 탭</figcaption></figure></section>
 <footer>모두의강의 · 에이전트 팀 꾸리기 노드05 [프로젝트] 나만의 에이전트 팀 만들기 · make_report.py 로 실행 기록에서 자동 생성</footer></main></body></html>

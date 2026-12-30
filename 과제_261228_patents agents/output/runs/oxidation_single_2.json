@@ -1,0 +1,742 @@
+{
+ "run_id": "oxidation-single-2",
+ "system": "single",
+ "question": "전기분해·전기화학 산화와 오존·자외선·펜톤 같은 고도산화로 침출수의 난분해성 COD와 암모니아성 질소를 줄이는 특허를 모아, 처리 방식별 운전 조건(전압·전류밀도·체류시간·pH·주입량)과 제거율을 표로 정리해 줘.",
+ "started": 1798596938.2334945,
+ "seconds": 39.6,
+ "models": {
+  "single": "gpt-5.6-terra"
+ },
+ "mock": false,
+ "budget": {
+  "search": 4,
+  "read": 15
+ },
+ "single": {
+  "summary": "전기산화는 CODcr 68.8∼77.7%, 평균 72.8% 및 암모니아성 질소 99.9% 이상, UV·펜톤/펜톤은 CODcr 최대 60% 또는 난분해성 유기물질 98% 이상 처리 근거가 확인되었다.\n기술 묶음별 핵심: 전기산화는 MBR/UF 뒤 과산화수소 10~50mg/L를 보조하거나 8분 연속 전해산화로 적용되었고, UV·펜톤은 Fe2+ 1,000mg/L·과산화수소 2,000mg/L·30분, 펜톤은 pH2 내지 3·60분 조건이 제시되었다. 오존·UV·TiO2 복합은 오존 200mg/l 이상 조건이 제시되었다.\n시뮬레이터에 넣을 운전 조건 후보: 전기산화 체류시간 8분, pH 7.6, 과산화수소 10~50mg/L; UV·펜톤 공기폭기 30 ～ 60분, 반응시간 30분, Fe2+ 1,000mg/L, 과산화수소 2,000mg/L; 펜톤 pH2 내지 3, 체류시간 60분; 오존 1mg O3/L공기·1L/분 또는 200mg/l 이상.\n근거가 부족한 점: 확인 특허에는 전압·전류밀도가 제시되지 않았고, 다수 고도산화 특허는 암모니아성 질소 단독 제거율 또는 COD 제거율을 제시하지 않았다.",
+  "error": null,
+  "search_calls": 4,
+  "read_calls": 4,
+  "read_ids": [
+   "KR100225693B1",
+   "KR100242666B1",
+   "KR100384390B1",
+   "KR100400054B1",
+   "KR100492471B1",
+   "KR100621650B1",
+   "KR100934350B1",
+   "KR20060079172A"
+  ],
+  "usage": {
+   "in": 25090,
+   "out": 3362,
+   "by_model": {
+    "gpt-5.6-terra": {
+     "in": 25090,
+     "out": 3362
+    }
+   }
+  },
+  "cost": 0.1132,
+  "start": 0.0,
+  "end": 39.64
+ },
+ "final": {
+  "summary": "전기산화는 CODcr 68.8∼77.7%, 평균 72.8% 및 암모니아성 질소 99.9% 이상, UV·펜톤/펜톤은 CODcr 최대 60% 또는 난분해성 유기물질 98% 이상 처리 근거가 확인되었다.\n기술 묶음별 핵심: 전기산화는 MBR/UF 뒤 과산화수소 10~50mg/L를 보조하거나 8분 연속 전해산화로 적용되었고, UV·펜톤은 Fe2+ 1,000mg/L·과산화수소 2,000mg/L·30분, 펜톤은 pH2 내지 3·60분 조건이 제시되었다. 오존·UV·TiO2 복합은 오존 200mg/l 이상 조건이 제시되었다.\n시뮬레이터에 넣을 운전 조건 후보: 전기산화 체류시간 8분, pH 7.6, 과산화수소 10~50mg/L; UV·펜톤 공기폭기 30 ～ 60분, 반응시간 30분, Fe2+ 1,000mg/L, 과산화수소 2,000mg/L; 펜톤 pH2 내지 3, 체류시간 60분; 오존 1mg O3/L공기·1L/분 또는 200mg/l 이상.\n근거가 부족한 점: 확인 특허에는 전압·전류밀도가 제시되지 않았고, 다수 고도산화 특허는 암모니아성 질소 단독 제거율 또는 COD 제거율을 제시하지 않았다.",
+  "summary_check": {
+   "numbers": 39,
+   "unmatched": [],
+   "ok_ratio": 1.0
+  },
+  "matrix": [
+   {
+    "patent_id": "KR100621650B1",
+    "relevant": true,
+    "method": "MBR 후 과산화수소 보조 전기산화",
+    "process": "무산소조 → MBR/UF → 과산화수소 주입 → 전기산화 → 숙성조",
+    "conditions": [
+     {
+      "name": "과산화수소 주입농도",
+      "value": "10~50",
+      "unit": "mg/L",
+      "ok": true
+     },
+     {
+      "name": "숙성조 체류시간",
+      "value": "10~40",
+      "unit": "분",
+      "ok": true
+     },
+     {
+      "name": "운전 유량",
+      "value": "8",
+      "unit": "m3/day",
+      "ok": true
+     },
+     {
+      "name": "MLSS",
+      "value": "8,000-15,000",
+      "unit": "mg/L",
+      "ok": true
+     }
+    ],
+    "targets": [
+     {
+      "substance": "CODcr",
+      "result": "77.6%"
+     },
+     {
+      "substance": "암모니아성 질소",
+      "result": "99.9% 이상"
+     }
+    ],
+    "evidence": "영양염류의 경우 총질소는 평균 1,510mg/L로 유입되어 185mg/L로 배출되 어 87.7%의 처리효율을 나타내었으며, 총질소중 96%이상을 차지하고 있는 암모니아성 질소는 처리수중에 평균 1mg/L 이하 농도로, 99.9%이상의 높은 처리효율을 보여주었다",
+    "evidence_section": "conditions",
+    "missing": [
+     "전압",
+     "전류밀도",
+     "전기산화조 체류시간",
+     "pH"
+    ],
+    "title": "MBR 및 전기산화공정을 이용한 침출수 처리 장치",
+    "source": "single",
+    "quote_ok": true,
+    "num_ok": 4,
+    "num_total": 4
+   },
+   {
+    "patent_id": "KR100492471B1",
+    "relevant": true,
+    "method": "염소계 매개 연속식 전기분해 산화",
+    "process": "Air stripping → 화학처리 → 연속식 전해산화",
+    "conditions": [
+     {
+      "name": "체류시간",
+      "value": "8",
+      "unit": "분",
+      "ok": true
+     },
+     {
+      "name": "원수 염분",
+      "value": "3,000",
+      "unit": "㎎/l",
+      "ok": true
+     },
+     {
+      "name": "반응 pH",
+      "value": "7.6",
+      "unit": "",
+      "ok": true
+     }
+    ],
+    "targets": [
+     {
+      "substance": "CODcr",
+      "result": "68.8∼77.7%, 평균 72.8%"
+     },
+     {
+      "substance": "총질소",
+      "result": "77.3%"
+     }
+    ],
+    "evidence": "CODCr 의 경우 940∼1,010㎎/l 유입수가 전해반응 후 210∼300㎎/l로 배출되어 처리효율이 68.8∼77.7%로 평균 72.8%를 나타내어 회분식 처리효율인 74.4%와 유사한 결과를 나타내었다",
+    "evidence_section": "conditions",
+    "missing": [
+     "전압",
+     "전류밀도",
+     "암모니아성 질소 단독 제거율",
+     "주입량"
+    ],
+    "title": "고농도 질소함유 폐수처리를 위한 연속식 전기분해장치",
+    "source": "single",
+    "quote_ok": true,
+    "num_ok": 3,
+    "num_total": 3
+   },
+   {
+    "patent_id": "KR100384390B1",
+    "relevant": true,
+    "method": "공기폭기 전처리-UV/펜톤 산화",
+    "process": "pH 조정 → 공기폭기 → UV 펜톤산화 → pH 조정·완속교반 → 침전",
+    "conditions": [
+     {
+      "name": "공기폭기 시간",
+      "value": "30 ～ 60",
+      "unit": "분",
+      "ok": true
+     },
+     {
+      "name": "UV 펜톤 반응시간",
+      "value": "30",
+      "unit": "분",
+      "ok": true
+     },
+     {
+      "name": "Fe2+ 주입농도",
+      "value": "1,000",
+      "unit": "mg/L",
+      "ok": true
+     },
+     {
+      "name": "과산화수소 주입농도",
+      "value": "2,000",
+      "unit": "mg/L",
+      "ok": true
+     },
+     {
+      "name": "Fe2+:과산화수소 무게비",
+      "value": "1:2",
+      "unit": "",
+      "ok": true
+     }
+    ],
+    "targets": [
+     {
+      "substance": "유기물",
+      "result": "공기폭기 5 ～ 10% 상승, UV 펜톤 10% 상승"
+     }
+    ],
+    "evidence": "2가 철 기준으로 과산화수소와 무게비 1:2에서 1,000mg/L:2,000mg/L로 투입했을 때, 가장 처리효율이 좋았다",
+    "evidence_section": "conditions",
+    "missing": [
+     "COD 제거율",
+     "암모니아성 질소 제거율",
+     "pH",
+     "전압",
+     "전류밀도"
+    ],
+    "title": "자외선 조사를 동반하는 침출수 처리방법 및장치",
+    "source": "single",
+    "quote_ok": true,
+    "num_ok": 5,
+    "num_total": 5
+   },
+   {
+    "patent_id": "KR100400054B1",
+    "relevant": true,
+    "method": "용존산소 제어 UV-펜톤 산화",
+    "process": "펜톤산화 → UV 광반응·용존산소 제어",
+    "conditions": [
+     {
+      "name": "광섬유 직경",
+      "value": "0.1~10",
+      "unit": "mm",
+      "ok": true
+     },
+     {
+      "name": "광섬유 간격",
+      "value": "1 mm~10",
+      "unit": "cm",
+      "ok": true
+     }
+    ],
+    "targets": [
+     {
+      "substance": "CODcr",
+      "result": "최대 60 %"
+     }
+    ],
+    "evidence": "COD cr 제거효율은 최대 60 %까지 얻을 수 있어 기존의 펜톤산화반응의 결과인 42 %에 비해 뛰어난 성능을 보였다.",
+    "evidence_section": "conditions",
+    "missing": [
+     "펜톤 시약 주입량",
+     "반응시간",
+     "pH",
+     "암모니아성 질소 제거율",
+     "전압",
+     "전류밀도"
+    ],
+    "title": "자외선조사및용존산소량제어를이용한매립지침출수처리장치",
+    "source": "single",
+    "quote_ok": true,
+    "num_ok": 2,
+    "num_total": 2
+   },
+   {
+    "patent_id": "KR100934350B1",
+    "relevant": true,
+    "method": "생물처리 후 펜톤 산화·중화응집",
+    "process": "SBR 생물처리 → 황산 주입 → 과산화수소·황산제일철 주입 → 중화·응집·침전",
+    "conditions": [
+     {
+      "name": "초기 pH",
+      "value": "3.5",
+      "unit": "",
+      "ok": true
+     },
+     {
+      "name": "유효 pH 범위",
+      "value": "3 ~ 5",
+      "unit": "",
+      "ok": true
+     },
+     {
+      "name": "과산화수소 주입농도",
+      "value": "300",
+      "unit": "mg/L",
+      "ok": true
+     },
+     {
+      "name": "Fe 주입농도",
+      "value": "180, 240",
+      "unit": "mg/L",
+      "ok": true
+     },
+     {
+      "name": "산화반응 교반속도",
+      "value": "150",
+      "unit": "rpm",
+      "ok": true
+     }
+    ],
+    "targets": [
+     {
+      "substance": "DOC",
+      "result": "약 17%, 약 40%"
+     }
+    ],
+    "evidence": "DOC(Dissolved Organic Carbon)의 경우, H2O2의 주입농도를 300 mg/L으로 하여 Fe 의 주입농도를 180, 240 mg/L 으로 하였을 때 각각의 제거효율은 약 17%, 약 40% 정도로 주입농도 240 mg/L이 2배 정도 높은 것으로 나타났다",
+    "evidence_section": "conditions",
+    "missing": [
+     "COD 제거율",
+     "암모니아성 질소 제거율",
+     "반응시간",
+     "전압",
+     "전류밀도"
+    ],
+    "title": "이동 가능한 침출수 처리장치",
+    "source": "single",
+    "quote_ok": true,
+    "num_ok": 5,
+    "num_total": 5
+   },
+   {
+    "patent_id": "KR100225693B1",
+    "relevant": true,
+    "method": "응집침전 결합 펜톤 산화",
+    "process": "FeCl3 응집 → pH 조정 → 침전 → 펜톤산화 → pH 조정 → 침전",
+    "conditions": [
+     {
+      "name": "응집 pH",
+      "value": "pH5",
+      "unit": "",
+      "ok": true
+     },
+     {
+      "name": "펜톤조 교반속도",
+      "value": "200",
+      "unit": "rpm",
+      "ok": true
+     },
+     {
+      "name": "펜톤조 체류시간",
+      "value": "60",
+      "unit": "분",
+      "ok": true
+     },
+     {
+      "name": "펜톤조 pH",
+      "value": "pH2 내지 3",
+      "unit": "",
+      "ok": true
+     },
+     {
+      "name": "과산화수소:황산철염 무게비",
+      "value": "1 : 1.25",
+      "unit": "",
+      "ok": true
+     }
+    ],
+    "targets": [
+     {
+      "substance": "분자량 500 이상 난분해성 유기물질(TOC 기준)",
+      "result": "98% 이상"
+     }
+    ],
+    "evidence": "상기와 같은 본 발명의 난분해성 유기물질 처리공법에 따르면 고령화된 매립지의 침출수나 산업폐수에 포 함되어 있는 분자량 500 이상의 난분해성 유기물질이 총유기탄소(TOC)를 기준으로 98% 이상 처리되어 우 수한 제거양상을 나타낸다.",
+    "evidence_section": "effects",
+    "missing": [
+     "COD 제거율",
+     "암모니아성 질소 제거율",
+     "과산화수소 및 철 절대 주입량",
+     "전압",
+     "전류밀도"
+    ],
+    "title": "난분해성 유기물질 처리공법",
+    "source": "single",
+    "quote_ok": true,
+    "num_ok": 5,
+    "num_total": 5
+   },
+   {
+    "patent_id": "KR20060079172A",
+    "relevant": true,
+    "method": "TiO2/UV/펜톤/가압오존 복합 고도산화",
+    "process": "펜톤액 주입 → 가압오존 접촉조(TiO2·UV) → 마이크로기포 접촉 → 배오존 분해",
+    "conditions": [
+     {
+      "name": "처리수 내 오존 농도",
+      "value": "200",
+      "unit": "mg/l 이상",
+      "ok": true
+     }
+    ],
+    "targets": [],
+    "evidence": "종래기술이 오존의 처리수내 농도를 40mg/l 정도까지 밖에 만들지 못했으나 본 기술에 의해서 200mg/l 이상을 어렵지 않 게 만들 수 있고, 고압의 높은 에너지를 가지고 있는 오존수를 마이크로 기포를 만드는 에너지로 사용하여 접촉면적을 높 임으로써 처리 효율도 극대화 시키고, 안전하게 유출시키게 된다",
+    "evidence_section": "conditions",
+    "missing": [
+     "COD 제거율",
+     "암모니아성 질소 제거율",
+     "펜톤 주입량",
+     "체류시간",
+     "pH",
+     "전압",
+     "전류밀도"
+    ],
+    "title": "이산화티타늄이 코팅된 광촉매의 충진재와 자외선,펜톤산화 및 고농도의 오존을 동시에 이용한고급가압오존산화 공정의 수처리 장치 및 방법",
+    "source": "single",
+    "quote_ok": true,
+    "num_ok": 1,
+    "num_total": 1
+   },
+   {
+    "patent_id": "KR100242666B1",
+    "relevant": true,
+    "method": "TiO2 광촉매-UV-오존 산화",
+    "process": "침출수 저류 → TiO2 광촉매 반응조 → UV·오존 주입",
+    "conditions": [
+     {
+      "name": "촉매 함량",
+      "value": "0.98",
+      "unit": "mL/cm",
+      "ok": true
+     },
+     {
+      "name": "오존 농도",
+      "value": "1",
+      "unit": "mg O3/L공기",
+      "ok": true
+     },
+     {
+      "name": "공기 유량",
+      "value": "1",
+      "unit": "L/분",
+      "ok": true
+     }
+    ],
+    "targets": [],
+    "evidence": "도 3은 촉매는 0.98mL/cm 를 함유하고 1mg O3/L공기의 오존 농도에서 공기를 1L/분의 속도로 흐르게 하 여, 증류수에서 촉매(TiO2)와 오존 및 자외선을 가했을 경우",
+    "evidence_section": "conditions",
+    "missing": [
+     "침출수 COD 제거율",
+     "암모니아성 질소 제거율",
+     "침출수 기준 체류시간",
+     "pH",
+     "전압",
+     "전류밀도"
+    ],
+    "title": "정수처리 시스템",
+    "source": "single",
+    "quote_ok": true,
+    "num_ok": 3,
+    "num_total": 3
+   }
+  ],
+  "ranges": [
+   {
+    "param": "체류·반응 시간",
+    "unit": "분",
+    "min": 8.0,
+    "max": 60.0,
+    "n_values": 7,
+    "n_patents": 4,
+    "patents": [
+     "KR100225693B1",
+     "KR100384390B1",
+     "KR100492471B1",
+     "KR100621650B1"
+    ]
+   },
+   {
+    "param": "pH",
+    "unit": "",
+    "min": 2.0,
+    "max": 7.6,
+    "n_values": 7,
+    "n_patents": 3,
+    "patents": [
+     "KR100225693B1",
+     "KR100492471B1",
+     "KR100934350B1"
+    ]
+   },
+   {
+    "param": "주입량·농도",
+    "unit": "mg/L",
+    "min": 10.0,
+    "max": 2000.0,
+    "n_values": 7,
+    "n_patents": 3,
+    "patents": [
+     "KR100384390B1",
+     "KR100621650B1",
+     "KR100934350B1"
+    ]
+   },
+   {
+    "param": "Fe2+:과산화수소 무",
+    "unit": "",
+    "min": 1.0,
+    "max": 2.0,
+    "n_values": 2,
+    "n_patents": 1,
+    "patents": [
+     "KR100384390B1"
+    ]
+   },
+   {
+    "param": "MLSS",
+    "unit": "mg/L",
+    "min": 8000.0,
+    "max": 15000.0,
+    "n_values": 2,
+    "n_patents": 1,
+    "patents": [
+     "KR100621650B1"
+    ]
+   },
+   {
+    "param": "과산화수소:황산철염 무",
+    "unit": "",
+    "min": 1.0,
+    "max": 1.25,
+    "n_values": 2,
+    "n_patents": 1,
+    "patents": [
+     "KR100225693B1"
+    ]
+   },
+   {
+    "param": "광섬유 간격",
+    "unit": "cm",
+    "min": 1.0,
+    "max": 10.0,
+    "n_values": 2,
+    "n_patents": 1,
+    "patents": [
+     "KR100400054B1"
+    ]
+   },
+   {
+    "param": "광섬유 직경",
+    "unit": "mm",
+    "min": 0.1,
+    "max": 10.0,
+    "n_values": 2,
+    "n_patents": 1,
+    "patents": [
+     "KR100400054B1"
+    ]
+   },
+   {
+    "param": "산화반응 교반속도",
+    "unit": "rpm",
+    "min": 150.0,
+    "max": 150.0,
+    "n_values": 1,
+    "n_patents": 1,
+    "patents": [
+     "KR100934350B1"
+    ]
+   },
+   {
+    "param": "원수 염분",
+    "unit": "㎎/l",
+    "min": 3000.0,
+    "max": 3000.0,
+    "n_values": 1,
+    "n_patents": 1,
+    "patents": [
+     "KR100492471B1"
+    ]
+   },
+   {
+    "param": "유량·유속",
+    "unit": "m3/day",
+    "min": 8.0,
+    "max": 8.0,
+    "n_values": 1,
+    "n_patents": 1,
+    "patents": [
+     "KR100621650B1"
+    ]
+   },
+   {
+    "param": "유량·유속",
+    "unit": "L/분",
+    "min": 1.0,
+    "max": 1.0,
+    "n_values": 1,
+    "n_patents": 1,
+    "patents": [
+     "KR100242666B1"
+    ]
+   },
+   {
+    "param": "주입량·농도",
+    "unit": "mg/l 이상",
+    "min": 200.0,
+    "max": 200.0,
+    "n_values": 1,
+    "n_patents": 1,
+    "patents": [
+     "KR20060079172A"
+    ]
+   },
+   {
+    "param": "주입량·농도",
+    "unit": "mg O3/L공기",
+    "min": 1.0,
+    "max": 1.0,
+    "n_values": 1,
+    "n_patents": 1,
+    "patents": [
+     "KR100242666B1"
+    ]
+   },
+   {
+    "param": "촉매 함량",
+    "unit": "mL/cm",
+    "min": 0.98,
+    "max": 0.98,
+    "n_values": 1,
+    "n_patents": 1,
+    "patents": [
+     "KR100242666B1"
+    ]
+   },
+   {
+    "param": "펜톤조 교반속도",
+    "unit": "rpm",
+    "min": 200.0,
+    "max": 200.0,
+    "n_values": 1,
+    "n_patents": 1,
+    "patents": [
+     "KR100225693B1"
+    ]
+   }
+  ],
+  "ranges_note": "운전 조건 범위는 천 단위 쉼표(1,000)를 하나의 수로 읽도록 checks.param_ranges를 고친 뒤 표에서 다시 계산했다."
+ },
+ "tool_calls": {
+  "search": 4,
+  "read": 4
+ },
+ "tokens": {
+  "in": 25090,
+  "out": 3362
+ },
+ "cost": 0.1132,
+ "events": [
+  {
+   "t": 1798596938.233,
+   "kind": "run",
+   "who": "single",
+   "question": "전기분해·전기화학 산화와 오존·자외선·펜톤 같은 고도산화로 침출수의 난분해성 COD와 암모니아성 질소를 줄이는 특허를 모아, 처리 방식별 운전 조건(전압·전류밀도·체류시간·pH·주입량)과 제거율을 표로 정리해 줘."
+  },
+  {
+   "t": 1798596938.233,
+   "kind": "start",
+   "who": "single",
+   "title": "단일 에이전트"
+  },
+  {
+   "t": 1798596942.549,
+   "kind": "tool",
+   "who": "single",
+   "tool": "search_patents",
+   "query": "침출수 전기분해 전기화학 산화 COD 암모니아성 질소 전압 전류밀도 제거율"
+  },
+  {
+   "t": 1798596942.564,
+   "kind": "tool",
+   "who": "single",
+   "tool": "search_patents",
+   "query": "침출수 오존 산화 자외선 UV 고도산화 COD 암모니아성 질소 제거율"
+  },
+  {
+   "t": 1798596942.574,
+   "kind": "tool",
+   "who": "single",
+   "tool": "search_patents",
+   "query": "침출수 펜톤 Fenton 고도산화 난분해성 COD 암모니아성 질소 pH 과산화수소"
+  },
+  {
+   "t": 1798596942.584,
+   "kind": "tool",
+   "who": "single",
+   "tool": "search_patents",
+   "query": "매립지 침출수 전기산화 전해 오존 UV Fenton 처리방법"
+  },
+  {
+   "t": 1798596947.384,
+   "kind": "tool",
+   "who": "single",
+   "tool": "read_patents",
+   "section": "conditions",
+   "ids": [
+    "KR100621650B1",
+    "KR100492471B1",
+    "KR100384390B1",
+    "KR100400054B1"
+   ]
+  },
+  {
+   "t": 1798596947.384,
+   "kind": "tool",
+   "who": "single",
+   "tool": "read_patents",
+   "section": "conditions",
+   "ids": [
+    "KR100242666B1",
+    "KR20060079172A",
+    "KR100934350B1",
+    "KR100225693B1"
+   ]
+  },
+  {
+   "t": 1798596947.384,
+   "kind": "tool",
+   "who": "single",
+   "tool": "read_patents",
+   "section": "effects",
+   "ids": [
+    "KR100621650B1",
+    "KR100492471B1",
+    "KR100384390B1",
+    "KR100400054B1"
+   ]
+  },
+  {
+   "t": 1798596947.384,
+   "kind": "tool",
+   "who": "single",
+   "tool": "read_patents",
+   "section": "effects",
+   "ids": [
+    "KR100242666B1",
+    "KR20060079172A",
+    "KR100934350B1",
+    "KR100225693B1"
+   ]
+  },
+  {
+   "t": 1798596977.874,
+   "kind": "end",
+   "who": "single",
+   "rows": 8,
+   "error": null
+  }
+ ]
+}

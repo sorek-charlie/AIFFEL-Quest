@@ -72,6 +72,15 @@ def evaluate(rec: dict, inp: dict) -> dict:
     }
 
 
+def say(*parts):
+    """화면과 output/run_log.txt 에 함께 남긴다(창을 닫아도 진행 상황을 볼 수 있게)."""
+    msg = " ".join(str(x) for x in parts)
+    print(msg, flush=True)
+    C.OUTPUT.mkdir(exist_ok=True)
+    with open(C.OUTPUT / "run_log.txt", "a", encoding="utf-8") as f:
+        f.write(time.strftime("%H:%M:%S ") + msg + "\n")
+
+
 def save(rec: dict, name: str):
     C.RUNS.mkdir(parents=True, exist_ok=True)
     (C.RUNS / f"{name}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1, default=list), encoding="utf-8")
@@ -160,24 +169,28 @@ def main():
                 if not a.redo and all(f.exists() and json.loads(f.read_text(encoding="utf-8")).get("mock") == C.MOCK for f in done):
                     print(f"=== {inp['id']} #{r} 이미 있음, 건너뜀 (--redo 로 다시)", flush=True)
                     continue
-                print(f"\n=== {inp['id']} #{r} 팀 ===", flush=True)
+                say(f"=== {inp['id']} #{r} 팀 ===")
                 try:
                     team = run_team(inp["question"], run_id=f"{inp['id']}-team-{r}")
                 except Exception as e:
                     msg = C.safe_error(e)
                     if "Authentication" in msg or "401" in msg:
-                        print("API 키가 거절되었습니다(401). 이 폴더의 .env 에 올바른 OPENAI_API_KEY 를 넣고 다시 실행하세요.", flush=True)
-                    else:
-                        print("팀 실행 오류:", msg, flush=True)
-                    return 1
+                        say("API 키가 거절되었습니다(401). 이 폴더의 .env 에 올바른 OPENAI_API_KEY 를 넣고 다시 실행하세요.")
+                        return 1
+                    say("팀 실행 오류, 다음으로 넘어갑니다:", msg)
+                    continue
                 save(team, f"{inp['id']}_team_{r}")
                 e = evaluate(team, inp)
-                print(json.dumps({k: e[k] for k in ("relevant", "evidence_ok", "number_ok", "tokens", "seconds", "tool_calls", "redo")}, ensure_ascii=False), flush=True)
-                print(f"=== {inp['id']} #{r} 단일 (검색 {team['tool_calls']['search']}번, 읽기 {team['tool_calls']['read']}번) ===", flush=True)
-                single = run_baseline(inp["question"], team["tool_calls"]["search"], team["tool_calls"]["read"], run_id=f"{inp['id']}-single-{r}")
+                say(json.dumps({k: e[k] for k in ("relevant", "evidence_ok", "number_ok", "tokens", "seconds", "tool_calls", "redo")}, ensure_ascii=False))
+                say(f"=== {inp['id']} #{r} 단일 (검색 {team['tool_calls']['search']}번, 읽기 {team['tool_calls']['read']}번) ===")
+                try:
+                    single = run_baseline(inp["question"], team["tool_calls"]["search"], team["tool_calls"]["read"], run_id=f"{inp['id']}-single-{r}")
+                except Exception as e:
+                    say("단일 실행 오류, 다음으로 넘어갑니다:", C.safe_error(e))
+                    continue
                 save(single, f"{inp['id']}_single_{r}")
                 e = evaluate(single, inp)
-                print(json.dumps({k: e[k] for k in ("relevant", "evidence_ok", "number_ok", "tokens", "seconds", "tool_calls")}, ensure_ascii=False), flush=True)
+                say(json.dumps({k: e[k] for k in ("relevant", "evidence_ok", "number_ok", "tokens", "seconds", "tool_calls")}, ensure_ascii=False))
     out = report()
     print("\n비교표:", C.OUTPUT / "compare.md")
     try:

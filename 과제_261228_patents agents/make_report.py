@@ -102,6 +102,7 @@ th{white-space:nowrap}
 .wrap table{margin:0}.wrap thead th{position:sticky;top:0}
 .box{background:var(--bg2);border-radius:12px;padding:12px 14px;margin:8px 0}
 .quote{border-left:4px solid var(--accent);background:var(--bg2);padding:10px 14px;border-radius:0 10px 10px 0;margin:8px 0;white-space:pre-wrap}
+.quote.md{white-space:normal}.quote.md h4{margin:14px 0 4px;font-size:15px}.quote.md p{margin:4px 0}.quote.md table{margin:6px 0 10px;font-size:13px;background:#fff}.quote.md .li{margin:2px 0}
 .tag{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:1px 9px;background:var(--hair);color:var(--ink2);margin-right:4px}
 .tag.ok{background:var(--okbg);color:var(--ok)}.tag.bad{background:var(--badbg);color:var(--bad)}.tag.warn{background:var(--warnbg);color:var(--warn)}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:10px 0}
@@ -145,6 +146,34 @@ def page(no, title, body, mock, extra_head=""):
 <nav class="pages" aria-label="과제결과 쪽">{nav}</nav>
 <main><header class="doc"><p>{E(SUBTITLE)}</p><h1>과제결과{no} · {E(title)}</h1></header>{banner}{body}
 <footer>모두의강의 · 에이전트 팀 꾸리기 노드05 [프로젝트] 나만의 에이전트 팀 만들기 · make_report.py 로 실행 기록에서 자동 생성</footer></main></body></html>"""
+
+
+def md_html(src):
+    """최종 답의 마크다운(제목·표·목록·굵게)을 HTML로. 먼저 이스케이프한다."""
+    inl = lambda t: re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", E(t))
+    is_row = lambda l: bool(re.match(r"^\s*\|.*\|\s*$", l))
+    is_sep = lambda l: bool(re.match(r"^\s*\|[\s:|-]+\|\s*$", l))
+    cells = lambda r: [inl(c.strip()) for c in r.strip().strip("|").split("|")]
+    L, out, i = str(src or "").splitlines(), [], 0
+    while i < len(L):
+        if is_row(L[i]):
+            rows = []
+            while i < len(L) and is_row(L[i]):
+                rows.append(L[i]); i += 1
+            rows = [r for r in rows if not is_sep(r)]
+            if rows:
+                out.append("<table><thead><tr>" + "".join(f"<th>{c}</th>" for c in cells(rows[0])) + "</tr></thead><tbody>"
+                           + "".join("<tr>" + "".join(f"<td>{c}</td>" for c in cells(r)) + "</tr>" for r in rows[1:]) + "</tbody></table>")
+            continue
+        l = L[i]; i += 1
+        m = re.match(r"^#{1,4}\s+(.*)$", l)
+        if m:
+            out.append(f"<h4>{inl(m.group(1))}</h4>")
+        elif re.match(r"^\s*[-*]\s+", l):
+            out.append(f"<div class='li'>• {inl(re.sub(r'^\s*[-*]\s+', '', l))}</div>")
+        elif l.strip():
+            out.append(f"<p>{inl(l)}</p>")
+    return "".join(out)
 
 
 def table(head, rows, num_cols=(), cls=""):
@@ -197,10 +226,30 @@ def chart(title, note, key, sm, unit=""):
         if not n:
             continue
         t, s = row.get((key, "team")), row.get((key, "single"))
+        cv = lambda v: fmt(round(v)) if isinstance(v, (int, float)) and abs(v) >= 100 else fmt(v)  # 막대 옆 글자가 넘치지 않게
         rows += (f'<div class="g">{sz}<br><small>{n}건</small></div><div class="pair">'
-                 f'<div class="bar t" title="팀 · {sz} · {fmt(t)}{unit}"><i style="width:{(t or 0) / top * 82:.1f}%"></i><span>{fmt(t)}{unit}</span></div>'
-                 f'<div class="bar s" title="단일 · {sz} · {fmt(s)}{unit}"><i style="width:{(s or 0) / top * 82:.1f}%"></i><span>{fmt(s)}{unit}</span></div></div>')
+                 f'<div class="bar t" title="팀 · {sz} · {fmt(t)}{unit}"><i style="width:{(t or 0) / top * 82:.1f}%"></i><span>{cv(t)}{unit}</span></div>'
+                 f'<div class="bar s" title="단일 · {sz} · {fmt(s)}{unit}"><i style="width:{(s or 0) / top * 82:.1f}%"></i><span>{cv(s)}{unit}</span></div></div>')
     return f'<div class="chart"><h4>{E(title)}</h4><p>{E(note)}</p><div class="bars">{rows}</div></div>'
+
+
+def run_plan(inputs, runs):
+    """실제로 돌린 입력과 횟수를 글로 (준비만 하고 돌리지 않은 입력도 밝힌다)."""
+    cnt = Counter(k[0] for k in runs if k[1] == "team")
+    core = [i for i in inputs if i.get("set", "core") == "core"]
+    demo = [i for i in inputs if i.get("set", "core") != "core"]
+    ran_core = [i for i in core if cnt.get(i["id"])]
+    ran_demo = [i for i in demo if cnt.get(i["id"])]
+    parts = []
+    if ran_core:
+        parts.append(f"핵심 입력 {len(ran_core)}개 × {max(cnt[i['id']] for i in ran_core)}회")
+    if ran_demo:
+        parts.append(f"추가 데모 입력 {len(ran_demo)}개 × {max(cnt[i['id']] for i in ran_demo)}회")
+    txt = ", ".join(parts) or "아직 실행 기록 없음"
+    left = len(demo) - len(ran_demo)
+    if left:
+        txt += f" (추가 데모 입력 {left}개는 data/inputs.json에 만들어 두었고 이번에는 실제 실행하지 않았다 — 실행_비교.bat --set demo 로 돌릴 수 있다)"
+    return txt
 
 
 def team_runs(runs):
@@ -213,7 +262,16 @@ def p00(ctx):
     tr = team_runs(runs)
     core = [i for i in inputs if i.get("set", "core") == "core"]
     core_runs = Counter(k[0] for k in tr if k[0] in {i["id"] for i in core})
-    errors = [r for r in cmp.get("runs", []) if r.get("error")]
+    def failed(rec):
+        # 끝까지 실패한 실행만 센다. 워커 오류를 점검 단계가 다시 맡겨 회복한 경우는 실패가 아니다
+        if rec.get("system") == "single":
+            return bool(rec.get("single", {}).get("error")) or not rec.get("final", {}).get("matrix")
+        last = {}
+        for w in sorted(rec.get("workers", []), key=lambda w: w.get("attempt", 1)):
+            last[w.get("tid")] = w
+        return any(w.get("error") for w in last.values()) or not rec.get("final", {}).get("matrix")
+    errors = [k for k, r in runs.items() if failed(r)]
+    recovered = sum(1 for r in tr.values() for w in r.get("workers", []) if w.get("error"))
     tot_tok = sum(r["tokens"] for r in cmp.get("runs", []))
     tot_cost = sum(r["cost"] or 0 for r in cmp.get("runs", []))
     n_inputs = len({k[0] for k in runs})
@@ -224,7 +282,7 @@ def p00(ctx):
         return '<span class="tag ok">충족</span>' if ok else ('<span class="tag warn">실제 실행 후 충족</span>' if partial else '<span class="tag bad">미충족</span>')
     crit = [
         ("엔드투엔드 구동 및 제출물의 완결성",
-         f"데모 화면에 입력을 넣으면 기획→워커(동시)→점검→종합이 끝까지 돌고, 화면에 워커마다 받은 과제와 돌려준 결과가 보인다. 실행 기록 {len(runs)}개, 오류 {len(errors)}개, 화면 캡처 {len(imgs)}장, REPORT.md 있음.",
+         f"데모 화면에 입력을 넣으면 기획→워커(동시)→점검→종합이 끝까지 돌고, 화면에 워커마다 받은 과제와 돌려준 결과가 보인다. 실행 기록 {len(runs)}개, 끝까지 실패한 실행 {len(errors)}개(워커 오류 {recovered}건은 점검 단계가 다시 맡겨 회복), 화면 캡처 {len(imgs)}장, REPORT.md 있음.",
          st(c1 and not mock, c1), "06"),
         ("분업 구조 설계의 타당성",
          "판별 질문 3개를 입력 근거로 답하고, 나누는 기준·워커가 읽는 것과 돌려주는 것·코드로 막는 것·점검 기준을 표로 정리했다. 워커는 LangGraph Send로 동시에 실행되고, 호출 상한(ToolCallLimitMiddleware)과 다시 맡기기 상한(MAX_REDO=1)이 코드에 있다.",
@@ -276,7 +334,8 @@ def p01(ctx):
     inrows = []
     from compare import reference
     for i in inputs:
-        inrows.append([E(i["id"]), E(i["label"]), E(i["size"]), E("핵심" if i.get("set", "core") == "core" else "추가"), E(i["question"]),
+        ran = any(k[0] == i["id"] for k in runs)
+        inrows.append([E(i["id"]), E(i["label"]), E(i["size"]), E(("핵심" if i.get("set", "core") == "core" else "추가") + ("" if ran else " · 미실행")), E(i["question"]),
                        fmt(len(reference(i))), E(" / ".join(i.get("human_split", [])))])
     sec = stats.get("sections_found", {})
     body = f"""<section><h2>주제</h2>
@@ -291,8 +350,8 @@ def p01(ctx):
                         ["출처와 무결성", "KIPRIS 검색 결과에서 선별, PDF는 Google Patents 535 · KIPRIS Plus 465. CSV의 SHA256과 PDF 1,000개 모두 일치"]])}
 <p>글자 수가 컨텍스트를 크게 넘으므로 '나눠 읽을 이유'가 분명하다. 공보 PDF는 LLM 없이 코드(build_corpus.py)로 청구항·효과·실시예·도면 설명·운전 조건 문장으로 미리 나눠 두었다.</p></section>
 <section><h2>판별 질문 세 개</h2>{table(["판별 질문", "답", "입력으로 본 근거"], rows)}</section>
-<section><h2>넣어 본 입력 {len(inputs)}개와 사람이 나눠 본 분업</h2>
-<p>핵심 입력 4개는 2회씩, 추가 데모 입력 20개는 1회씩 돌렸다. 작은 입력(특허 한두 건)은 나누지 않아도 되는 경우로 일부러 넣었다. 참조 집합은 청구항·요약 키워드로 코드가 미리 만든 '관련 특허' 목록이다.</p>
+<section><h2>만들어 둔 입력 {len(inputs)}개와 사람이 나눠 본 분업</h2>
+<p>실제로 돌린 것: {E(run_plan(inputs, runs))}. 작은 입력(특허 한두 건)은 나누지 않아도 되는 경우로 일부러 넣었다. 참조 집합은 청구항·요약 키워드로 코드가 미리 만든 '관련 특허' 목록이다.</p>
 {table(["id", "이름", "크기", "구분", "질문", "참조 집합", "사람이 나눈 분업"], inrows, num_cols=(5,), cls="wrap inputs")}</section>"""
     return body
 
@@ -402,7 +461,17 @@ def p04(ctx):
     reasons = Counter()
     for v in redo:
         for x in v.get("reasons", []):
-            reasons[x.split(" ")[0] + " " + (x.split(" ")[1] if len(x.split(" ")) > 1 else "")] += 1
+            if x.startswith("실행 오류"):
+                key = "워커 실행 오류 — " + (x.split("RuntimeError:")[-1].strip() if "RuntimeError:" in x else x[6:60])
+            elif x.startswith("근거 문장"):
+                key = "근거 문장이 원문에 없음(불일치율 상한 초과)"
+            elif x.startswith("맡은 특허"):
+                key = "맡은 특허 중 행이 없는 것이 있음(커버율 부족)"
+            elif x.startswith("원문에 없는 숫자"):
+                key = "원문에 없는 숫자"
+            else:
+                key = x[:40]
+            reasons[key] += 1
     ex = ""
     for r in tr.values():
         rv = {(v["tid"], v["attempt"]): v for v in r.get("reviews", [])}
@@ -417,13 +486,14 @@ def p04(ctx):
             break
     checks = [r["summary_num_ok"] for r in cmp.get("runs", []) if r["system"] == "team" and r.get("summary_num_ok") is not None]
     samp = None
-    for iid in ("oxidation", "membrane", "monitoring"):
+    for iid in ("membrane", "oxidation", "monitoring"):
         if (iid, "team", 1) in tr:
-            samp = tr[(iid, "team", 1)]; break
+            samp = tr[(iid, "team", 1)]; samp_id = iid; break
     sm_txt, rg = "", ""
     if samp:
         f = samp["final"]
-        sm_txt = f"<div class='quote'>{E(f.get('summary', '')[:1800])}</div><p>요약 숫자 대조: {f.get('summary_check', {}).get('numbers', 0)}개 중 표·범위에 없는 숫자 {len(f.get('summary_check', {}).get('unmatched', []))}개 {E(', '.join(f.get('summary_check', {}).get('unmatched', [])))}</p>"
+        lab = next((i["label"] for i in inputs if i["id"] == samp_id), samp_id)
+        sm_txt = f"<p>코디네이터가 워커 표와 코드가 계산한 범위만 보고 쓴 최종 답을 그대로 옮겼다 ({E(lab)} 입력, 1회차).</p><div class='quote md'>{md_html(f.get('summary', ''))}</div><p>요약 숫자 대조: {f.get('summary_check', {}).get('numbers', 0)}개 중 표·범위에 없는 숫자 {len(f.get('summary_check', {}).get('unmatched', []))}개 {E(', '.join(f.get('summary_check', {}).get('unmatched', [])))}</p>"
         rg = table(["항목", "단위", "최소", "최대", "특허 수"], [[E(g["param"]), E(g["unit"]), fmt(g["min"]), fmt(g["max"]), fmt(g["n_patents"])] for g in f.get("ranges", [])[:12]], num_cols=(2, 3, 4))
     split = [
         ["근거 문장이 원문에 그대로 있나", "코드", "공백·문장부호를 뺀 문자열로 공보 전문과 대조"],
@@ -489,7 +559,7 @@ def p05(ctx):
         ["모델", f"팀: 코디네이터 {cmp.get('models', {}).get('coordinator', C.BIG_MODEL)} · 워커 {cmp.get('models', {}).get('worker', C.SMALL_MODEL)} / 단일: {cmp.get('models', {}).get('single', C.BASELINE_MODEL)} (팀의 큰 모델을 줘 단일 쪽에 불리하지 않게)"],
         ["도구", "search_patents(BM25, 15건), read_patents(최대 4건, 부분 선택) — 팀과 같은 함수"],
         ["호출 예산", "같은 입력 실행에서 팀이 실제로 쓴 검색 횟수와 읽기 횟수(다시 맡긴 것 포함)를 그대로. ToolCallLimitMiddleware로 도구마다 막는다"],
-        ["입력과 반복", f"핵심 입력 4개 × 2회, 추가 데모 입력 20개 × 1회 (실행마다 결과가 달라지므로 핵심은 두 번씩)"],
+        ["입력과 반복", run_plan(inputs, runs) + " — 실행마다 결과가 달라지므로 핵심은 두 번씩"],
         ["같은 채점", "두 구조 모두 최종 표를 같은 코드(build_matrix)로 원문 대조하고 같은 지표로 센다"],
     ]
     overall = judg.get("overall", "")
@@ -513,9 +583,12 @@ def p06(ctx):
         "demo_team_result.png": "팀 실행 결과: 최종 답, 운전 조건 범위, 특허 표(원문 대조 ✓/✗)",
         "demo_team_plan.png": "코디네이터가 나눈 과제 목록과 시간 막대",
         "demo_team_workers.png": "워커마다 받은 지시, 돌려준 결과, 점검 결과, 다시 맡긴 이유",
+        "demo_team_redo.png": "점검이 워커의 실패(표를 돌려주지 않음)를 잡아 다시 맡긴 실제 사례 — 누출 감시 입력 1회차",
         "demo_single.png": "같은 입력의 단일 에이전트 결과",
         "demo_compare.png": "팀 vs 단일 비교 탭",
     }
+    order = list(cap)
+    imgs = sorted(imgs, key=lambda n: (order.index(n) if n in order else len(order), n))
     figs = "".join(f'<figure><img src="img/{E(n)}" alt="{E(cap.get(n, n))}"><figcaption>{E(cap.get(n, n))}</figcaption></figure>' for n in imgs) or "<p>화면 캡처가 아직 없다.</p>"
     body = f"""<section><h2>실행 방법</h2><ol>
 <li>폴더에 <code>.env</code>를 만들고 <code>OPENAI_API_KEY=</code>를 넣는다(.env.example 참고). 키는 저장소와 화면 코드에 넣지 않는다.</li>
@@ -570,7 +643,7 @@ def report_md(ctx):
               "## 1. 만든 것", "",
               f"- 주제: 환경 엔지니어의 침출수 처리 특허 조사를 에이전트 팀에 맡긴다. 코디네이터는 처리 방식으로 나누고, 워커는 맡은 특허의 운전 조건·제거율 표 행을 만든다.",
               f"- 데이터: 국내 침출수 특허 {stats.get('patents')}건, {stats.get('pages')}쪽, 공백 뺀 {fmt(stats.get('chars_no_space'))}자 — 모델 하나의 컨텍스트에 들어가지 않는다.",
-              f"- 넣어 본 입력 {len(inputs)}개(핵심 4개 × 2회, 추가 20개 × 1회): `data/inputs.json`",
+              f"- 만들어 둔 입력 {len(inputs)}개(`data/inputs.json`), 실제로 돌린 것: {run_plan(inputs, runs)}",
               "- 판별 질문: ① 나눌 일이 입력마다 달라진다(예) ② 워커끼리 결과를 보지 않는다(예) ③ 점검·종합이 필요하다(예) — 근거는 과제결과01", "",
               "## 2. 분업 구조", "",
               "| 정할 것 | 내용 |", "|---|---|",

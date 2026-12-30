@@ -105,7 +105,8 @@ def param_ranges(matrix: list[dict]) -> list[dict]:
         for c in r["conditions"]:
             if not c.get("ok"):
                 continue
-            nums = [float(x) for x in re.findall(r"\d+(?:\.\d+)?", c["value"])]
+            # 1,000 처럼 천 단위 쉼표가 든 수를 하나로 읽는다 (쉼표에서 끊으면 1과 0이 된다)
+            nums = [float(x.replace(",", "")) for x in re.findall(r"\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?", c["value"])]
             if not nums:
                 continue
             key = (canon(c["name"]), (c.get("unit") or "").strip())

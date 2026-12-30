@@ -1,0 +1,165 @@
+{
+ "run_id": "one_patent-single-1",
+ "system": "single",
+ "question": "KR101324274B1 가축 매몰지 오염 침출수 처리장치의 처리 단계와 단계별 구성 요소를 표로 정리해 줘.",
+ "started": 1798596319.8555326,
+ "seconds": 18.2,
+ "models": {
+  "single": "gpt-5.6-terra"
+ },
+ "mock": false,
+ "budget": {
+  "search": 4,
+  "read": 10
+ },
+ "single": {
+  "summary": "이 장치는 널말뚝으로 침출수를 차단·유도한 뒤 정화처리모듈, 양수·배출, 막분리 및 소독처리모듈을 거쳐 방류하도록 구성된다.\n기술 묶음별 핵심: 차수·집수는 널말뚝과 취수공간, 생물학적 정화는 투수막·산기관·다공성 세라믹 매질·자갈·활성탄·균류투입관, 이송·순환은 양수공간·순환펌프·배출펌프, 고도처리는 막분리처리모듈·소독처리모듈이다.\n시뮬레이터에 넣을 운전 조건 후보: 원문에는 수치 운전 조건이 없다.\n근거가 부족한 점: 유량, 체류시간, 공기 공급량, 균류 투입량, 막분리·소독 조건 및 제거율이 없다.",
+  "error": null,
+  "search_calls": 1,
+  "read_calls": 5,
+  "read_ids": [
+   "KR101324274B1"
+  ],
+  "usage": {
+   "in": 8771,
+   "out": 1069,
+   "by_model": {
+    "gpt-5.6-terra": {
+     "in": 8771,
+     "out": 1069
+    }
+   }
+  },
+  "cost": 0.038,
+  "start": 0.0,
+  "end": 18.21
+ },
+ "final": {
+  "summary": "이 장치는 널말뚝으로 침출수를 차단·유도한 뒤 정화처리모듈, 양수·배출, 막분리 및 소독처리모듈을 거쳐 방류하도록 구성된다.\n기술 묶음별 핵심: 차수·집수는 널말뚝과 취수공간, 생물학적 정화는 투수막·산기관·다공성 세라믹 매질·자갈·활성탄·균류투입관, 이송·순환은 양수공간·순환펌프·배출펌프, 고도처리는 막분리처리모듈·소독처리모듈이다.\n시뮬레이터에 넣을 운전 조건 후보: 원문에는 수치 운전 조건이 없다.\n근거가 부족한 점: 유량, 체류시간, 공기 공급량, 균류 투입량, 막분리·소독 조건 및 제거율이 없다.",
+  "summary_check": {
+   "numbers": 0,
+   "unmatched": [],
+   "ok_ratio": 1.0
+  },
+  "matrix": [
+   {
+    "patent_id": "KR101324274B1",
+    "relevant": true,
+    "method": "차수·유도 → 생물학적 정화 → 양수·순환 → 막분리·소독(선택 연결) → 방류",
+    "process": "널말뚝 → 취수공간 → 정화처리모듈 → 양수공간 → 배출펌프 → 막분리처리모듈 → 소독처리모듈 → 하천 또는 강",
+    "conditions": [],
+    "targets": [
+     {
+      "substance": "가축 매몰지 오염 침출수",
+      "result": "정화 처리 후 외부로 배출하여 하천이나 강으로 방류"
+     }
+    ],
+    "evidence": "상기 정화처리모듈은 선단과 후단에 각각 설치된 투수막; 상기 투수막의 사이에서 산기관과 다공성 세라믹 매질 과 자갈 및 활성탄이 기반암의 상부에 차례대로 설치된 정화수단;",
+    "evidence_section": "solution",
+    "missing": [
+     "유량",
+     "체류시간",
+     "산기관의 공기 공급량",
+     "호기성 균류의 종류·투입량",
+     "막분리 방식·막 사양",
+     "소독 방식·약품·주입량",
+     "각 단계별 제거율"
+    ],
+    "title": "가축 매몰지의 오염 침출수 처리장치",
+    "source": "single",
+    "quote_ok": true,
+    "num_ok": 0,
+    "num_total": 0
+   }
+  ],
+  "ranges": [],
+  "ranges_note": "운전 조건 범위는 천 단위 쉼표(1,000)를 하나의 수로 읽도록 checks.param_ranges를 고친 뒤 표에서 다시 계산했다."
+ },
+ "tool_calls": {
+  "search": 1,
+  "read": 5
+ },
+ "tokens": {
+  "in": 8771,
+  "out": 1069
+ },
+ "cost": 0.038,
+ "events": [
+  {
+   "t": 1798596319.856,
+   "kind": "run",
+   "who": "single",
+   "question": "KR101324274B1 가축 매몰지 오염 침출수 처리장치의 처리 단계와 단계별 구성 요소를 표로 정리해 줘."
+  },
+  {
+   "t": 1798596319.856,
+   "kind": "start",
+   "who": "single",
+   "title": "단일 에이전트"
+  },
+  {
+   "t": 1798596321.658,
+   "kind": "tool",
+   "who": "single",
+   "tool": "search_patents",
+   "query": "KR101324274B1"
+  },
+  {
+   "t": 1798596324.988,
+   "kind": "tool",
+   "who": "single",
+   "tool": "read_patents",
+   "section": "abstract",
+   "ids": [
+    "KR101324274B1"
+   ]
+  },
+  {
+   "t": 1798596324.99,
+   "kind": "tool",
+   "who": "single",
+   "tool": "read_patents",
+   "section": "claims",
+   "ids": [
+    "KR101324274B1"
+   ]
+  },
+  {
+   "t": 1798596324.993,
+   "kind": "tool",
+   "who": "single",
+   "tool": "read_patents",
+   "section": "embodiment",
+   "ids": [
+    "KR101324274B1"
+   ]
+  },
+  {
+   "t": 1798596324.995,
+   "kind": "tool",
+   "who": "single",
+   "tool": "read_patents",
+   "section": "drawings",
+   "ids": [
+    "KR101324274B1"
+   ]
+  },
+  {
+   "t": 1798596329.837,
+   "kind": "tool",
+   "who": "single",
+   "tool": "read_patents",
+   "section": "solution",
+   "ids": [
+    "KR101324274B1"
+   ]
+  },
+  {
+   "t": 1798596338.065,
+   "kind": "end",
+   "who": "single",
+   "rows": 1,
+   "error": null
+  }
+ ]
+}
