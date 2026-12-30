@@ -375,7 +375,10 @@ def p02(ctx):
         ["REDO_QUOTE_FAIL · REDO_MIN_COVERAGE", f"{C.REDO_QUOTE_FAIL} · {C.REDO_MIN_COVERAGE}", "근거가 셋 중 하나 넘게 틀리거나, 맡은 특허의 40% 넘게 빠지면 다시 맡김"],
     ]
     from agents import Row
-    fields = [[E(k), E(v.description or "")] for k, v in Row.model_fields.items()]
+    fill = {"patent_id": "맡은 특허 번호 가운데 하나 (예: KR100621650B1)",
+            "conditions": "운전 조건 목록 — 항목(name)·값(value)·단위(unit). 값은 원문 숫자 그대로",
+            "targets": "대상 물질과 결과 목록 — 예: CODcr 77.6% 제거, 총질소 1,510 → 185 mg/L"}
+    fields = [[E(k), E(v.description or fill.get(k, ""))] for k, v in Row.model_fields.items()]
     body = f"""<section><h2>2단계 분업 구조 표</h2>{table(["정할 것", "침출수 특허 매트릭스"], [[f"<b>{E(a)}</b>", E(b)] for a, b in rows])}</section>
 <section><h2>코드로 정한 상한과 그 값을 고른 이유</h2>{table(["상한", "값", "이유"], [[E(a), fmt(b) if not isinstance(b, str) else E(b), E(c)] for a, b, c in limits], num_cols=(1,))}</section>
 <section><h2>워커가 돌려주는 한 행 (구조화 출력)</h2>{table(["칸", "설명"], fields)}
@@ -398,12 +401,9 @@ MERMAID = """flowchart LR
 def p03(ctx):
     inputs, stats, cmp, runs, judg, imgs, mock = ctx
     tr = team_runs(runs)
-    sample = None
-    for iid in ("oxidation", "monitoring", "membrane"):
-        if (iid, "team", 1) in tr:
-            sample = tr[(iid, "team", 1)]; break
-    if sample is None and tr:
-        sample = max(tr.values(), key=lambda r: len(r.get("workers", [])))
+    # 워커가 가장 많고 다시 맡긴 시도도 있는 실행을 예로 든다 (동시 출발과 다시 맡기기를 한 그림에서 보이게)
+    sample = max(tr.values(), key=lambda r: (len([w for w in r.get("workers", []) if w["attempt"] == 1]),
+                                             any(w["attempt"] > 1 for w in r.get("workers", [])), -r["seconds"])) if tr else None
     tl = ""
     conc = ""
     if sample:
@@ -444,7 +444,7 @@ def p03(ctx):
 {table(["노드", "누가", "하는 일"], [[f"<b>{E(a)}</b>", E(b), E(c)] for a, b, c in nodes])}</section>
 <section><h2>State</h2>{table(["필드", "담는 것"], [[f"<code>{E(a)}</code>", E(b)] for a, b in state])}</section>
 <section><h2>워커가 동시에 일했나 — 시간 막대</h2>{conc}<div>{tl or '<p>실행 뒤 채워짐</p>'}</div>
-<p>파란 막대는 워커(첫 시도), 주황 막대는 다시 맡긴 시도, 검은 막대는 기획·점검·종합이다.</p></section>
+<p class="hint">파란 막대는 워커(첫 시도), 주황 막대는 다시 맡긴 시도, 검은 막대는 기획·점검·종합이다.</p></section>
 <section><h2>모델과 실패 처리</h2><ul>
 <li>판단(나누기·종합)은 큰 모델 gpt-5.6-terra, 많이 읽는 워커는 작은 모델 gpt-5.6-luna에서 출발했다.</li>
 <li>워커 한 명이 실패해도(오류·빈 결과) 나머지 워커 결과는 그대로 쓰이고, 점검 단계가 그 과제만 한 번 더 맡긴다. 두 번째도 실패하면 그 과제는 빈칸으로 남기고 '빈 곳'에 적는다.</li>
@@ -566,7 +566,7 @@ def p05(ctx):
     body = f"""<section><h2>공정한 비교를 위해 똑같이 준 것</h2>{table(["항목", "내용"], [[E(a), E(b)] for a, b in cond])}</section>
 <section><h2>지표와 고른 이유</h2>{table(["지표", "왜 보나"], [[E(m["label"]), E(m["why"])] for m in metrics])}</section>
 <section><h2>입력 크기별 평균</h2><div class="legend"><span><i style="background:var(--team)"></i>에이전트 팀</span><span><i style="background:var(--single)"></i>단일 에이전트</span></div>
-<div class="charts">{charts}</div><p>막대에 마우스를 올리면 값이 나온다. 아래 표가 같은 값의 표 보기다.</p>
+<div class="charts">{charts}</div><p class="hint">막대에 마우스를 올리면 값이 나온다. 아래 표가 같은 값의 표 보기다.</p>
 {table(["크기", "입력 수"] + [f"{lab.get(k, k)} ({x})" for k in ("relevant", "evidence_ok", "tokens", "seconds") for x in ("팀", "단일")],
        [[E(sz), fmt(sm[sz][0])] + [fmt(sm[sz][1].get((k, x))) for k in ("relevant", "evidence_ok", "tokens", "seconds") for x in ("team", "single")] for sz in SIZE_ORDER if sm[sz][0]], num_cols=tuple(range(1, 10)))}</section>
 <section><h2>지표마다 어느 쪽이 나았나 (입력 {len(mean)}개)</h2>{table(["지표", "팀 우세", "단일 우세", "같음", "왜 보나"], wrows, num_cols=(1, 2, 3))}
@@ -670,18 +670,75 @@ def report_md(ctx):
     return "\n".join(lines)
 
 
+# ── README.md: 과제제출 8쪽을 GitHub에서 그대로 읽히는 마크다운으로 ─────────
+README_INTRO = """모두의강의 「에이전트 팀 꾸리기」 노드05 딥리서치 에이전트 만들기 [프로젝트] 과제입니다.
+실습의 리서처 자리에 **특허 공보를 읽고 표를 채우는 워커**를 두고, 국내 침출수 특허 1,000건(11,392쪽, 공백 뺀 1,032만 자)에서
+처리 방식별 운전 조건·제거율 매트릭스를 만드는 에이전트 팀을 LangGraph로 만들었습니다. 같은 조건의 단일 에이전트와도 비교합니다."""
+
+README_TAIL = """## 폴더
+
+| 파일 | 하는 일 |
+|---|---|
+| `build_corpus.py` | 공보 PDF 1,000건 → `data/corpus.jsonl` (청구항·효과·실시예·도면 설명·운전 조건 문장으로 나눔, LLM 안 씀) |
+| `corpus.py` | BM25 검색, 부분 읽기, 근거 문장·숫자 원문 대조 |
+| `agents.py` | 도구(`search_patents`, `read_patents`), 구조화 출력 형식, 프롬프트, 코디네이터·워커·단일 에이전트 |
+| `checks.py` | 점검과 종합의 코드 계산: 대조, 다시 맡길지 판정, 운전 조건 범위, 요약 숫자 대조 |
+| `graph.py` | 기획·워커·점검·종합 노드 (LangGraph `Send`로 워커 동시 실행) |
+| `baseline.py` | 같은 도구·호출 예산의 단일 에이전트 |
+| `compare.py` | 팀과 단일 에이전트를 입력마다 돌리고 지표 계산 → `output/compare.json`, `output/compare.md` |
+| `make_report.py`, `html_to_md.py` | 실행 기록 → `과제제출/과제결과00~07_*.html`, `REPORT.md`, 이 `README.md` |
+| `app.py`, `web/` | 데모 화면 (FastAPI + HTML) |
+| `data/inputs.json` | 입력 24개(핵심 4 + 추가 데모 20)와 입력마다 사람이 나눠 본 분업 |
+| `output/runs/` | 실제 실행 기록 (팀·단일 × 입력 × 회차) |
+| `config.py` | 모델과 코드로 막는 상한 |
+| `tests/` | 가짜 모델로 create_agent·ToolCallLimitMiddleware·구조화 출력 연결 시험 |
+
+## 실행 (Windows)
+
+1. 이 폴더에 `.env`를 만들고 `OPENAI_API_KEY=`를 넣습니다 (`.env.example` 참고). 키는 저장소에 올리지 않습니다.
+2. `실행_비교.bat` — 처음 한 번 `.venv`를 만들고, 팀과 단일 에이전트를 돌려 `output/`에 기록한 뒤 `과제제출/` HTML, `REPORT.md`, 이 README를 다시 만듭니다. 끝난 실행은 건너뜁니다. 추가 데모 입력만 돌리려면 `실행_비교.bat --set demo`.
+3. `실행_데모.bat` — http://127.0.0.1:8765 데모 화면. 저장된 실행을 불러오거나 새 질문을 넣어 실행합니다.
+
+말뭉치(`data/corpus.jsonl`)와 공보 PDF는 저장소에 올리지 않았습니다. `침출수_데이터셋_1000건/`(metadata.jsonl + PDF/)를 이 폴더에 두고 `python build_corpus.py`를 돌리면 다시 만들어집니다.
+LLM 없이 구조만 시험하려면 `MOCK_LLM=1`을 켜고 `python compare.py --runs 1` 또는 `python -m pytest -q tests`.
+"""
+
+
+def readme_md(bodies, mock, runs):
+    from html_to_md import convert, gh_slug
+    heads = {no: f"과제결과{no} · {title}" for no, title in PAGES}
+    link_map = {fname(no, title): "#" + gh_slug(heads[no]) for no, title in PAGES}
+    lines = [f"# {TITLE}", "", f"> {SUBTITLE}", "", README_INTRO, ""]
+    if mock:
+        lines += ["> ⚠️ 아래 수치는 규칙 모드(MOCK) 시험 결과입니다. LLM을 쓰지 않았으므로 실제 성능이 아닙니다.", ""]
+    else:
+        lines += [f"> 아래는 실제 LLM(OpenAI API) 실행 기록 {len(runs)}개로 만든 과제제출 결과 8쪽(과제결과00~07)을 쪽마다 그대로 옮긴 것입니다. "
+                  "같은 내용의 HTML은 `과제제출/` 폴더에, 요약본은 [REPORT.md](REPORT.md)에 있습니다.", ""]
+    lines += ["## 목차", ""]
+    lines += [f"- [{heads[no]}]({link_map[fname(no, title)]})" for no, title in PAGES]
+    lines += [f"- [폴더와 실행 방법](#{gh_slug('폴더')})", ""]
+    for no, title in PAGES:
+        lines += ["---", "", f"## {heads[no]}", "", convert(bodies[no], link_map, img_prefix="과제제출/", hshift=1).rstrip(), "",
+                  f"<sub>원본 쪽: `과제제출/{fname(no, title)}` · [목차로](#목차)</sub>", ""]
+    lines += ["---", "", README_TAIL]
+    return "\n".join(lines)
+
+
 def main():
     inputs, stats, cmp, runs, judg, imgs = load()
     mock = any(r.get("mock") for r in runs.values()) or not runs
     ctx = (inputs, stats, cmp, runs, judg, imgs, mock)
     SUB.mkdir(exist_ok=True)
     makers = {"00": p00, "01": p01, "02": p02, "03": p03, "04": p04, "05": p05, "06": p06, "07": p07}
+    bodies = {}
     for no, title in PAGES:
         out = makers[no](ctx)
         body, head = out if isinstance(out, tuple) else (out, "")
+        bodies[no] = body
         (SUB / fname(no, title)).write_text(page(no, title, body, mock, head), encoding="utf-8")
     (C.ROOT / "REPORT.md").write_text(report_md(ctx), encoding="utf-8")
-    print("과제제출:", ", ".join(fname(n, t) for n, t in PAGES), "| REPORT.md", "| MOCK" if mock else "| 실제 실행")
+    (C.ROOT / "README.md").write_text(readme_md(bodies, mock, runs), encoding="utf-8")
+    print("과제제출:", ", ".join(fname(n, t) for n, t in PAGES), "| REPORT.md | README.md", "| MOCK" if mock else "| 실제 실행")
 
 
 if __name__ == "__main__":
