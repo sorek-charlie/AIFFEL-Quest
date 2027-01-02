@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+# 체크포인터 파일: 요청 원문(가린 이름)이 들어 있다. 대기 건은 각자 PC에서 이어 간다
+data/*.sqlite
+data/*.sqlite-*
+# 견본 모드(키 없이 규칙으로 흉내) 결과는 평가 결과가 아니라 올리지 않는다
+output/judgments_mock/
+output/eval_mock.*
+output/run_log_mock.json
+# 서버 실행 기록(PC 경로가 찍힌다)
+output/app_log.txt

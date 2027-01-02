@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>서류 발급 계획 승인</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--ink:#1f2430;--sub:#5b6373;--rule:#d9dce2;--panel:#f4f5f7;--paper:#fff;--pink:#c2255c;--pink-soft:#fde8ef;--navy:#1f3a68;--navy-soft:#e8eef8;--ok:#2f7d4f;--ok-soft:#e5f3ea}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{font:15px/1.6 Pretendard,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;color:var(--ink);background:var(--panel);word-break:keep-all}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
+.top{display:flex;align-items:center;gap:16px;padding:12px 22px;background:var(--paper);border-bottom:1px solid var(--rule)}
+.top h1{font-size:18px;margin:0;font-weight:700}
+.top .mode{font-size:13px;color:var(--sub)}
+.top .mode b{color:var(--ink);font-weight:600}
+.top .mode.mock b{color:var(--pink)}
+.wrap{display:grid;grid-template-columns:330px minmax(0,1fr);height:calc(100% - 53px)}
+aside{background:var(--paper);border-right:1px solid var(--rule);display:flex;flex-direction:column;min-height:0}
+.newbtn{margin:14px;padding:10px 12px;border:1px solid var(--ink);background:var(--ink);color:#fff;border-radius:6px;font-weight:600}
+.tabs{display:flex;border-bottom:1px solid var(--rule);padding:0 14px}
+.tabs button{border:0;background:none;padding:8px 10px;font-weight:600;color:var(--sub);border-bottom:2px solid transparent}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--ink)}
+.count{display:inline-block;min-width:20px;padding:0 6px;border-radius:10px;background:var(--pink);color:#fff;font-size:12px;text-align:center;margin-left:4px}
+.list{overflow:auto;flex:1;padding:6px 0}
+.item{display:block;width:100%;text-align:left;border:0;border-left:3px solid transparent;background:none;padding:10px 14px 10px 13px;border-bottom:1px solid #eceef2}
+.item:hover{background:#fafbfc}
+.item[aria-current=true]{background:var(--navy-soft);border-left-color:var(--navy)}
+.item.wait{border-left-color:var(--pink)}
+.item .t{font-weight:600;font-size:14px;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.item .m{font-size:12px;color:var(--sub)}
+.empty{padding:18px 16px;color:var(--sub);font-size:14px}
+main{overflow:auto;padding:22px 26px 120px}
+.card{background:var(--paper);border:1px solid var(--rule);border-radius:8px;padding:16px 18px;margin-bottom:14px}
+.card h2{font-size:15px;margin:0 0 10px;font-weight:700}
+.head{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;margin-bottom:12px}
+.head .st{font-size:22px;font-weight:700}
+.head .st.wait{color:var(--pink)}.head .st.done{color:var(--ok)}.head .st.rej{color:var(--sub)}
+.head .id{font-size:13px;color:var(--sub);font-variant-numeric:tabular-nums}
+.reasons{border:2px solid var(--pink);background:var(--pink-soft);border-radius:8px;padding:12px 16px;margin-bottom:14px}
+.reasons h2{color:var(--pink);font-size:15px;margin:0 0 6px}
+.reasons li{margin:2px 0}
+.reasons ul{margin:0;padding-left:18px}
+.reasons .cid{font-weight:700}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+dl{margin:0;display:grid;grid-template-columns:72px 1fr;gap:4px 10px}
+dt{color:var(--sub);font-size:13px;padding-top:1px}dd{margin:0}
+.quote{background:var(--panel);border-radius:6px;padding:8px 10px;margin:0}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid #eceef2;vertical-align:top}
+th{font-size:12.5px;color:var(--sub);font-weight:600;border-bottom-color:var(--rule)}
+td.code{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.route{display:inline-block;min-width:22px;text-align:center;border-radius:4px;font-size:12px;font-weight:700;padding:0 5px}
+.route.A{background:#e9f0ff;color:#2b4a8c}.route.B{background:#eef0f3;color:#39414f}.route.C{background:var(--pink-soft);color:var(--pink)}.route.D{background:#f3eee3;color:#7a5a1d}
+.sens{color:var(--pink);font-size:12px}
+.why{color:var(--sub);font-size:13px}
+.effects{border:1px solid var(--navy);border-radius:8px;background:var(--navy-soft);padding:12px 16px}
+.effects h2{color:var(--navy)}
+.effects ul{margin:0;padding-left:18px}
+.effects .big{font-size:18px;font-weight:700}
+.conf{font-weight:600}.conf.no{color:var(--pink)}
+.actions{position:fixed;left:330px;right:0;bottom:0;background:var(--paper);border-top:1px solid var(--rule);padding:12px 26px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.actions button{padding:9px 16px;border-radius:6px;border:1px solid var(--rule);background:#fff;font-weight:600}
+.actions .approve{background:var(--ok);border-color:var(--ok);color:#fff}
+.actions .edit{border-color:var(--navy);color:var(--navy)}
+.actions .reject{color:var(--sub)}
+.actions .rejudge{border-color:var(--pink);color:var(--pink)}
+.actions input{flex:1;min-width:220px;padding:8px 10px;border:1px solid var(--rule);border-radius:6px}
+.actions .left{font-size:13px;color:var(--sub)}
+.timeline{list-style:none;margin:0;padding:0;font-size:13.5px}
+.timeline li{display:grid;grid-template-columns:70px 72px 1fr;gap:8px;padding:3px 0}
+.timeline .n{color:var(--sub)}
+.receipt{border-left:3px solid var(--ok);background:var(--ok-soft);padding:10px 14px;border-radius:0 6px 6px 0}
+form .row{display:grid;grid-template-columns:110px 1fr;gap:8px 12px;align-items:start;margin-bottom:10px}
+form label{font-size:13px;color:var(--sub);padding-top:7px}
+form input,form textarea,form select{width:100%;padding:7px 9px;border:1px solid var(--rule);border-radius:6px;background:#fff}
+form textarea{min-height:64px;resize:vertical}
+.subj{display:grid;grid-template-columns:44px 110px 130px 1fr 28px;gap:6px;margin-bottom:6px}
+.subj input[readonly]{background:var(--panel);text-align:center}
+.small{font-size:12.5px;color:var(--sub)}
+.primary{padding:9px 18px;border-radius:6px;border:1px solid var(--ink);background:var(--ink);color:#fff;font-weight:600}
+.ghost{padding:6px 10px;border-radius:6px;border:1px solid var(--rule);background:#fff}
+.toast{position:fixed;right:20px;top:64px;max-width:420px;background:var(--ink);color:#fff;padding:10px 14px;border-radius:6px;display:none;z-index:9}
+.busy{opacity:.55;pointer-events:none}
+@media (max-width:900px){.wrap{grid-template-columns:1fr;height:auto}aside{max-height:40vh}.actions{left:0}.grid2{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="top"><h1>서류 발급 계획 승인</h1><span class="mode" id="mode"></span></div>
+<div class="wrap">
+<aside>
+  <button class="newbtn" id="newbtn">새 요청 넣기</button>
+  <div class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-tab="wait">승인 대기<span class="count" id="nwait">0</span></button>
+    <button role="tab" aria-selected="false" data-tab="done">처리 끝</button>
+  </div>
+  <div class="list" id="list"></div>
+</aside>
+<main id="main"></main>
+</div>
+<div class="actions" id="actions" hidden></div>
+<div class="toast" id="toast" role="status"></div>
+<script>
+const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+let META=null, ITEMS=[], TAB='wait', CUR=null;
+const api=async(p,o={})=>{const r=await fetch(p,{headers:{'Content-Type':'application/json'},...o});const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.detail||('오류 '+r.status));return j};
+const toast=t=>{const e=$('#toast');e.textContent=t;e.style.display='block';clearTimeout(e._t);e._t=setTimeout(()=>e.style.display='none',4200)};
+const doc=c=>META.catalog.find(d=>d.code===c)||{name:'(표에 없음)',route:'?'};
+const won=n=>n.toLocaleString('ko-KR')+'원';
+
+async function init(){
+  META=await api('/api/meta');
+  $('#mode').className='mode'+(META.mock?' mock':'');
+  $('#mode').innerHTML=`<b>${esc(META.mode)}</b> · 멈춤 기준 ${esc(META.preset)} ${esc(META.preset_name)} (${META.preset_rules.join(' ')}) · 키: ${esc(META.key_source)}`;
+  document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{TAB=b.dataset.tab;document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));drawList()});
+  $('#newbtn').onclick=showForm;
+  await refresh();
+  const w=ITEMS.find(i=>i.waiting); w?open(w.thread_id):showForm();
+}
+async function refresh(){ITEMS=await api('/api/requests');$('#nwait').textContent=ITEMS.filter(i=>i.waiting).length;drawList()}
+function drawList(){
+  const xs=ITEMS.filter(i=>TAB==='wait'?i.waiting:!i.waiting);
+  $('#list').innerHTML=xs.length?xs.map(i=>`<button class="item${i.waiting?' wait':''}" data-id="${esc(i.thread_id)}" aria-current="${i.thread_id===CUR}">
+    <span class="t">${esc(i.purpose_text)}</span>
+    <span class="m">${esc(i.status)} · 서류 ${i.docs}종${i.reasons.length?' · 멈춘 이유 '+esc(i.reasons.join(' ')):''} · ${esc((i.received||'').slice(5,16))}</span></button>`).join('')
+    :`<p class="empty">${TAB==='wait'?'승인을 기다리는 요청이 없습니다.':'아직 끝난 요청이 없습니다.'}</p>`;
+  document.querySelectorAll('.item').forEach(b=>b.onclick=()=>open(b.dataset.id));
+}
+
+async function open(id){
+  CUR=id;drawList();
+  const v=await api('/api/requests/'+encodeURIComponent(id));
+  const req=v.request, plan=v.plan||{docs:[]}, p=v.payload;
+  const st=v.waiting?['wait','승인 대기']:v.status==='반려'?['rej','반려']:['done',v.status];
+  const docs=(v.waiting?plan.docs:(v.final_docs||plan.docs));
+  const subj=Object.fromEntries(req.subjects.map(s=>[s.token,s]));
+  let h=`<div class="head"><span class="st ${st[0]}">${esc(st[1])}</span><span class="id">${esc(id)} · 접수 ${esc(req.received||'')} · LLM 호출 ${v.llm_calls}번${v.rejudge?` · 다시 판정 ${v.rejudge}번`:''}</span></div>`;
+  if(v.waiting){
+    h+=`<section class="reasons" aria-label="멈춘 이유"><h2>멈춘 이유</h2><ul>${p.reasons.map(r=>`<li><span class="cid">${esc(r.id)} ${esc(r.name)}</span> — ${esc(r.detail)}</li>`).join('')}</ul></section>`;
+  }
+  const e=p?p.effects:null;
+  h+=`<div class="grid2"><section class="card"><h2>입력 원문</h2><dl>
+      <dt>요청</dt><dd><p class="quote">${esc(req.purpose_text)}</p></dd>
+      <dt>메모</dt><dd>${esc(req.memo)||'<span class="small">없음</span>'}</dd>
+      <dt>대행자</dt><dd>${esc(req.requester)||'-'}</dd>
+      <dt>대상</dt><dd>${req.subjects.map(s=>`<div><b>${esc(s.token)}</b> ${esc(s.label)} <span class="small">${esc(s.kind)} · ${esc(s.relation)}</span></div>`).join('')}</dd></dl></section>`;
+  if(e){
+    h+=`<section class="effects card"><h2>승인하면 일어날 일</h2><ul>
+      <li>인증 요청 <span class="big">${e.auth_requests.length}명</span>${e.auth_requests.length?': '+e.auth_requests.map(a=>`${esc(a.who)} <span class="small">(${esc(a.relation)}, ${a.docs.join('·')})</span>`).join(', '):''}</li>
+      <li>결제 <span class="big">${won(e.payment_won)}</span>${e.unknown_fee.length?` + 금액 미정 ${e.unknown_fee.join(', ')}`:''}</li>
+      <li>기관에 발급 요청 <span class="big">${e.issue_docs.length}종</span>${e.guide_docs.length?` · 창구 안내 ${e.guide_docs.join(', ')}`:''}</li></ul>
+      <p class="small">인증 요청과 결제는 보내고 나면 되돌릴 수 없습니다. (이 데모는 가짜 기관 서버로 보냅니다)</p></section></div>`;
+  } else if(v.receipt){
+    const r=v.receipt;
+    h+=`<section class="card"><h2>보낸 것 (${esc(r.approved_by)})</h2><div class="receipt">인증 요청 ${r.auth_requests.length}명${r.auth_requests.length?': '+esc(r.auth_requests.join(', ')):''}<br>결제 ${won(r.payment_won)}${r.unknown_fee.length?' + 금액 미정 '+esc(r.unknown_fee.join(', ')):''} · 발급 요청 ${r.issue_docs.length}종<br><span class="small">${esc(r.time)} · 가짜 기관 서버 outbox.jsonl</span></div></section></div>`;
+  } else h+=`<section class="card"><h2>결과</h2><p>${esc(v.status)}</p></section></div>`;
+  h+=`<section class="card"><h2>LLM 계획 ${v.waiting?'· 빼려면 체크를 끄고 "수정 후 승인"':''}</h2>
+    <p>${esc(plan.summary||'')} · <span class="conf${plan.confident?'':' no'}">${plan.confident?'확신 있음':'확신 없음 — '+esc(plan.unsure_reason)}</span> · 목적 ${esc((plan.purposes||[]).join(', '))}</p>
+    <table><thead><tr>${v.waiting?'<th></th>':''}<th>서류</th><th>길</th><th>대상</th><th>수수료</th><th>근거</th></tr></thead><tbody>
+    ${docs.map(d=>{const c=doc(d.code),s=subj[d.subject]||{};return `<tr>${v.waiting?`<td><input type="checkbox" checked data-code="${esc(d.code)}" aria-label="${esc(d.code)} 포함"></td>`:''}
+      <td class="code">${esc(d.code)} <span style="font-weight:400">${esc(c.name)}</span>${c.sensitive?`<div class="sens">민감: ${esc(c.sensitive)}</div>`:''}</td>
+      <td><span class="route ${esc(c.route)}">${esc(c.route)}</span></td>
+      <td>${esc(d.subject)} <span class="small">${esc(s.label||'')}</span></td>
+      <td>${c.route==='C'?(c.fee_won<0?'미정':won(c.fee_won)):'-'}</td>
+      <td class="why">${esc(d.source)}: ${esc(d.reason)}</td></tr>`}).join('')}</tbody></table>
+    ${(plan.excluded||[]).length?`<p class="small">묶음에서 뺀 서류: ${plan.excluded.map(x=>esc(x.code+' ('+x.reason+')')).join(', ')}</p>`:''}
+    ${(plan.not_in_catalog||[]).length?`<p class="small" style="color:var(--pink)">표에 없는 서류 요청: ${esc(plan.not_in_catalog.join(', '))}</p>`:''}
+    ${v.waiting?`<p class="small">서류 추가: <input id="addcode" placeholder="코드 (예: T02)" style="width:110px;padding:4px 6px;border:1px solid var(--rule);border-radius:4px"> 대상 <select id="addsubj">${req.subjects.map(s=>`<option>${esc(s.token)}</option>`).join('')}</select></p>`:''}
+  </section>`;
+  if((v.instructions||[]).length) h+=`<section class="card"><h2>다시 판정 지시</h2><ol>${v.instructions.map(t=>`<li>${esc(t)}</li>`).join('')}</ol></section>`;
+  h+=`<section class="card"><h2>지나온 길</h2><ul class="timeline">${(v.events||[]).map(x=>`<li><span class="n">${esc(x.t)}</span><b>${esc(x.node)}</b><span>${esc(x.text)}</span></li>`).join('')}</ul></section>`;
+  $('#main').innerHTML=h;
+  const A=$('#actions');
+  if(v.waiting){
+    A.hidden=false;
+    A.innerHTML=`<button class="approve" data-a="approve">승인</button><button class="edit" data-a="edit">수정 후 승인</button><button class="reject" data-a="reject">반려</button>
+      <input id="note" placeholder="반려 사유 또는 다시 판정 지시 (예: 재무제표는 빼고 3년치 부가세만)" aria-label="사유 또는 지시">
+      <button class="rejudge" data-a="rejudge">다시 판정</button><span class="left">다시 판정 ${p.rejudge_left}번 남음</span>`;
+    A.querySelectorAll('button').forEach(b=>b.onclick=()=>send(id,b.dataset.a,plan));
+  } else A.hidden=true;
+}
+
+async function send(id,a,plan){
+  const note=($('#note')||{}).value||'';
+  const body={action:a,note:a==='reject'?note:'',instruction:a==='rejudge'?note:''};
+  if(a==='edit'){
+    body.remove=[...document.querySelectorAll('input[data-code]')].filter(x=>!x.checked).map(x=>x.dataset.code);
+    const c=($('#addcode').value||'').trim().toUpperCase();
+    body.add=c?[{code:c,subject:$('#addsubj').value}]:[];
+    if(!body.remove.length&&!body.add.length){toast('뺄 서류의 체크를 끄거나 추가할 코드를 적어 주세요');return}
+    body.note='뺌 '+(body.remove.join(',')||'-')+' / 더함 '+(c||'-');
+  }
+  if(a==='rejudge'&&!note.trim()){toast('다시 판정에는 지시를 적어 주세요');$('#note').focus();return}
+  $('#main').classList.add('busy');$('#actions').classList.add('busy');
+  try{await api('/api/requests/'+encodeURIComponent(id)+'/answer',{method:'POST',body:JSON.stringify(body)});
+    toast(a==='rejudge'?'다시 판정했습니다. 새 계획을 확인해 주세요':'처리했습니다');await refresh();await open(id)}
+  catch(e){toast(e.message)}
+  finally{$('#main').classList.remove('busy');$('#actions').classList.remove('busy')}
+}
+
+let SAMPLES=null;
+async function showForm(){
+  CUR=null;drawList();$('#actions').hidden=true;
+  SAMPLES=SAMPLES||await api('/api/samples');
+  $('#main').innerHTML=`<section class="card"><h2>새 요청</h2>
+  <form id="f"><div class="row"><label for="sample">예시</label><select id="sample"><option value="">직접 쓰기</option>${SAMPLES.map(s=>`<option value="${esc(s.id)}">${esc(s.id)} ${esc(s.purpose_text.slice(0,40))}</option>`).join('')}</select></div>
+  <div class="row"><label for="pt">요청 문장</label><textarea id="pt" required placeholder="예: 법인 운전자금 대출 신청이라 은행에 낼 서류 일체 부탁드립니다."></textarea></div>
+  <div class="row"><label for="memo">메모</label><input id="memo" placeholder="예: 재무제표는 3년치, 등기는 빼 주세요"></div>
+  <div class="row"><label for="rq">대행자</label><input id="rq" placeholder="예: 세무사무소 김○○"></div>
+  <div class="row"><label>대상</label><div><div id="subs"></div><button type="button" class="ghost" id="addsub">대상 추가</button>
+    <p class="small">주민번호·사업자번호 같은 원래 번호는 넣지 않습니다. 화면과 LLM은 토큰(S1)과 가린 이름만 봅니다.</p></div></div>
+  <div class="row"><span></span><div><button class="primary" type="submit">계획 세우기</button> <span class="small">LLM이 계획을 짜고, 멈춤 기준에 걸리면 승인 대기로, 아니면 바로 발급 요청까지 갑니다.</span></div></div></form></section>`;
+  const subs=$('#subs');
+  const addRow=(s={})=>{const n=subs.children.length+1;const d=document.createElement('div');d.className='subj';
+    d.innerHTML=`<input readonly value="${esc(s.token||'S'+n)}" aria-label="토큰"><select aria-label="종류">${META.kinds.map(k=>`<option${k===s.kind?' selected':''}>${k}</option>`).join('')}</select>
+    <select aria-label="관계">${META.relations.map(k=>`<option${k===s.relation?' selected':''}>${k}</option>`).join('')}</select><input aria-label="이름(가린 것)" placeholder="이름·상호 (가린 것)" value="${esc(s.label||'')}"><button type="button" class="ghost" aria-label="이 대상 빼기">×</button>`;
+    d.querySelector('button').onclick=()=>{d.remove();[...subs.children].forEach((x,i)=>x.querySelector('input').value='S'+(i+1))};subs.appendChild(d)};
+  addRow();$('#addsub').onclick=()=>subs.children.length<6&&addRow();
+  $('#sample').onchange=()=>{const s=SAMPLES.find(x=>x.id===$('#sample').value);if(!s)return;$('#pt').value=s.purpose_text;$('#memo').value=s.memo;$('#rq').value=s.requester;subs.innerHTML='';
+    s.subjects.split(';').forEach(p=>{const[t,k,r,l]=p.split('|');addRow({token:t,kind:k,relation:r,label:l})})};
+  $('#f').onsubmit=async ev=>{ev.preventDefault();
+    const body={purpose_text:$('#pt').value.trim(),memo:$('#memo').value.trim(),requester:$('#rq').value.trim(),
+      subjects:[...subs.children].map(d=>{const i=d.querySelectorAll('input,select');return{token:i[0].value,kind:i[1].value,relation:i[2].value,label:i[3].value}})};
+    $('#main').classList.add('busy');
+    try{const v=await api('/api/requests',{method:'POST',body:JSON.stringify(body)});toast(v.waiting?'멈춤 기준에 걸려 승인 대기로 갔습니다':'기준에 걸리지 않아 자동으로 발급 요청까지 갔습니다');
+      await refresh();TAB=v.waiting?'wait':'done';document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x.dataset.tab===TAB));await open(v.thread_id)}
+    catch(e){toast(e.message)}finally{$('#main').classList.remove('busy')}};
+}
+init().catch(e=>toast(e.message));
+</script>
+</body>
+</html>

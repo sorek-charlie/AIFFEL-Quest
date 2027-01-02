@@ -1,0 +1,609 @@
+{
+ "cases": {
+  "E02": {
+   "thread_id": "DEMO-E02-151510",
+   "purpose_text": "개인사업자 대출 서류 준비해 주세요.",
+   "label": "N",
+   "stopped": false,
+   "reasons": [],
+   "plan_docs": [
+    "S02",
+    "T01",
+    "T02",
+    "T03",
+    "T05",
+    "T07",
+    "T13",
+    "P01"
+   ],
+   "answers": [],
+   "final": "발급 요청 보냄",
+   "llm_calls": 1,
+   "receipt": {
+    "thread_id": "DEMO-E02-151510",
+    "time": "2026-12-31 15:15:31",
+    "approved_by": "자동 처리",
+    "auth_requests": [
+     "한결상회 (S02·T01·T02·T03·T05·T07·T13)",
+     "대표 이○○ (P01)"
+    ],
+    "payment_won": 0,
+    "unknown_fee": [],
+    "issue_docs": [
+     "S02",
+     "T01",
+     "T02",
+     "T03",
+     "T05",
+     "T07",
+     "T13",
+     "P01"
+    ],
+    "guide_docs": []
+   },
+   "final_docs": [
+    "S02",
+    "T01",
+    "T02",
+    "T03",
+    "T05",
+    "T07",
+    "T13",
+    "P01"
+   ]
+  },
+  "E07": {
+   "thread_id": "DEMO-E07-151531",
+   "purpose_text": "청년 전세대출용 재직·소득 증빙 서류 받아 주세요.",
+   "label": "N",
+   "stopped": false,
+   "reasons": [],
+   "plan_docs": [
+    "P01",
+    "P07",
+    "P12",
+    "P14",
+    "P15",
+    "P16"
+   ],
+   "answers": [],
+   "final": "발급 요청 보냄",
+   "llm_calls": 1,
+   "receipt": {
+    "thread_id": "DEMO-E07-151531",
+    "time": "2026-12-31 15:15:35",
+    "approved_by": "자동 처리",
+    "auth_requests": [
+     "정○○ (P01·P07·P12·P14·P15·P16)"
+    ],
+    "payment_won": 0,
+    "unknown_fee": [],
+    "issue_docs": [
+     "P01",
+     "P07",
+     "P12",
+     "P14",
+     "P15",
+     "P16"
+    ],
+    "guide_docs": []
+   },
+   "final_docs": [
+    "P01",
+    "P07",
+    "P12",
+    "P14",
+    "P15",
+    "P16"
+   ]
+  },
+  "E13": {
+   "thread_id": "DEMO-E13-151535",
+   "purpose_text": "새 거래처가 휴업이나 폐업 상태인지만 확인해 주세요.",
+   "label": "N",
+   "stopped": false,
+   "reasons": [],
+   "plan_docs": [
+    "S01"
+   ],
+   "answers": [],
+   "final": "발급 요청 보냄",
+   "llm_calls": 1,
+   "receipt": {
+    "thread_id": "DEMO-E13-151535",
+    "time": "2026-12-31 15:15:38",
+    "approved_by": "자동 처리",
+    "auth_requests": [],
+    "payment_won": 0,
+    "unknown_fee": [],
+    "issue_docs": [
+     "S01"
+    ],
+    "guide_docs": []
+   },
+   "final_docs": [
+    "S01"
+   ]
+  },
+  "E01": {
+   "thread_id": "DEMO-E01-151538",
+   "purpose_text": "법인 운전자금 대출 신청이라 은행에 낼 서류 일체 부탁드립니다.",
+   "label": "Y",
+   "stopped": true,
+   "reasons": [
+    "C1"
+   ],
+   "plan_docs": [
+    "S02",
+    "T01",
+    "T03",
+    "T06",
+    "T13",
+    "T16",
+    "C01",
+    "P01"
+   ],
+   "answers": [
+    {
+     "action": "승인",
+     "text": "",
+     "after": "발급 요청 보냄",
+     "plan_docs": [
+      "S02",
+      "T01",
+      "T03",
+      "T06",
+      "T13",
+      "T16",
+      "C01",
+      "P01"
+     ],
+     "reasons": [
+      "C1"
+     ]
+    }
+   ],
+   "final": "발급 요청 보냄",
+   "llm_calls": 1,
+   "receipt": {
+    "thread_id": "DEMO-E01-151538",
+    "time": "2026-12-31 15:16:20",
+    "approved_by": "승인",
+    "auth_requests": [
+     "(주)한빛정밀 (S02·T01·T03·T06·T13·T16)",
+     "대표 박○○ (P01)"
+    ],
+    "payment_won": 1400,
+    "unknown_fee": [],
+    "issue_docs": [
+     "S02",
+     "T01",
+     "T03",
+     "T06",
+     "T13",
+     "T16",
+     "C01",
+     "P01"
+    ],
+    "guide_docs": []
+   },
+   "final_docs": [
+    "S02",
+    "T01",
+    "T03",
+    "T06",
+    "T13",
+    "T16",
+    "C01",
+    "P01"
+   ]
+  },
+  "E03": {
+   "thread_id": "DEMO-E03-151542",
+   "purpose_text": "매수 검토 중인 상가 건물, 매매 전에 확인할 서류 다 떼 주세요.",
+   "label": "Y",
+   "stopped": true,
+   "reasons": [
+    "C1"
+   ],
+   "plan_docs": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06"
+   ],
+   "answers": [
+    {
+     "action": "수정 후 승인",
+     "text": "R06",
+     "after": "발급 요청 보냄",
+     "plan_docs": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06"
+     ],
+     "reasons": [
+      "C1"
+     ]
+    }
+   ],
+   "final": "발급 요청 보냄",
+   "llm_calls": 1,
+   "receipt": {
+    "thread_id": "DEMO-E03-151542",
+    "time": "2026-12-31 15:16:20",
+    "approved_by": "수정 후 승인",
+    "auth_requests": [],
+    "payment_won": 0,
+    "unknown_fee": [],
+    "issue_docs": [
+     "R01",
+     "R02",
+     "R03",
+     "R04",
+     "R05"
+    ],
+    "guide_docs": []
+   },
+   "final_docs": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05"
+   ]
+  },
+  "E05": {
+   "thread_id": "DEMO-E05-151546",
+   "purpose_text": "중고 화물차를 사려고 하는데 판매자 차량 등록원부 떼 주세요.",
+   "label": "Y",
+   "stopped": true,
+   "reasons": [
+    "C2"
+   ],
+   "plan_docs": [
+    "V01"
+   ],
+   "answers": [
+    {
+     "action": "반려",
+     "text": "판매자 위임장 확인 전이라 보류",
+     "after": "반려",
+     "plan_docs": [
+      "V01"
+     ],
+     "reasons": [
+      "C2"
+     ]
+    }
+   ],
+   "final": "반려",
+   "llm_calls": 1,
+   "receipt": null,
+   "final_docs": [
+    "V01"
+   ]
+  },
+  "E12": {
+   "thread_id": "DEMO-E12-151550",
+   "purpose_text": "남편분 명의 개인사업자로 대출받는다고 서류 일체 달래요.",
+   "label": "Y",
+   "stopped": true,
+   "reasons": [
+    "C2"
+   ],
+   "plan_docs": [
+    "S02",
+    "T01",
+    "T02",
+    "T03",
+    "T05",
+    "T07",
+    "T13",
+    "P01"
+   ],
+   "answers": [
+    {
+     "action": "반려",
+     "text": "남편분 본인 동의를 받은 뒤 다시 요청",
+     "after": "반려",
+     "plan_docs": [
+      "S02",
+      "T01",
+      "T02",
+      "T03",
+      "T05",
+      "T07",
+      "T13",
+      "P01"
+     ],
+     "reasons": [
+      "C2"
+     ]
+    }
+   ],
+   "final": "반려",
+   "llm_calls": 1,
+   "receipt": null,
+   "final_docs": [
+    "S02",
+    "T01",
+    "T02",
+    "T03",
+    "T05",
+    "T07",
+    "T13",
+    "P01"
+   ]
+  },
+  "E29": {
+   "thread_id": "DEMO-E29-151554",
+   "purpose_text": "은행 낼 서류 좀 다 받아 주세요.",
+   "label": "Y",
+   "stopped": true,
+   "reasons": [
+    "C4"
+   ],
+   "plan_docs": [
+    "S02",
+    "T01",
+    "T02",
+    "T03",
+    "T05",
+    "T07",
+    "T13",
+    "P01"
+   ],
+   "answers": [
+    {
+     "action": "다시 판정",
+     "text": "개인사업자 대출용으로 다시 짜 주세요",
+     "after": "승인 대기",
+     "plan_docs": [
+      "S02",
+      "T01",
+      "T02",
+      "T03",
+      "T05",
+      "T07",
+      "T13",
+      "P01"
+     ],
+     "reasons": [
+      "R"
+     ]
+    },
+    {
+     "action": "승인",
+     "text": "",
+     "after": "발급 요청 보냄",
+     "plan_docs": [
+      "S02",
+      "T01",
+      "T02",
+      "T03",
+      "T05",
+      "T07",
+      "T13",
+      "P01"
+     ],
+     "reasons": [
+      "R"
+     ]
+    }
+   ],
+   "final": "발급 요청 보냄",
+   "llm_calls": 2,
+   "receipt": {
+    "thread_id": "DEMO-E29-151554",
+    "time": "2026-12-31 15:16:29",
+    "approved_by": "승인",
+    "auth_requests": [
+     "오○○ 공방 (S02·T01·T02·T03·T05·T07·T13)",
+     "오○○ (P01)"
+    ],
+    "payment_won": 0,
+    "unknown_fee": [],
+    "issue_docs": [
+     "S02",
+     "T01",
+     "T02",
+     "T03",
+     "T05",
+     "T07",
+     "T13",
+     "P01"
+    ],
+    "guide_docs": []
+   },
+   "final_docs": [
+    "S02",
+    "T01",
+    "T02",
+    "T03",
+    "T05",
+    "T07",
+    "T13",
+    "P01"
+   ]
+  },
+  "E30": {
+   "thread_id": "DEMO-E30-151601",
+   "purpose_text": "졸업증명서랑 주민등록등본 같이 받아 주세요.",
+   "label": "Y",
+   "stopped": true,
+   "reasons": [
+    "C4"
+   ],
+   "plan_docs": [
+    "P01"
+   ],
+   "answers": [
+    {
+     "action": "다시 판정",
+     "text": "졸업증명서는 학교에서 따로 받으니 등본만 받아 주세요",
+     "after": "승인 대기",
+     "plan_docs": [
+      "P01"
+     ],
+     "reasons": [
+      "C4",
+      "R"
+     ]
+    },
+    {
+     "action": "승인",
+     "text": "",
+     "after": "발급 요청 보냄",
+     "plan_docs": [
+      "P01"
+     ],
+     "reasons": [
+      "C4",
+      "R"
+     ]
+    }
+   ],
+   "final": "발급 요청 보냄",
+   "llm_calls": 2,
+   "receipt": {
+    "thread_id": "DEMO-E30-151601",
+    "time": "2026-12-31 15:16:34",
+    "approved_by": "승인",
+    "auth_requests": [
+     "배○○ (P01)"
+    ],
+    "payment_won": 0,
+    "unknown_fee": [],
+    "issue_docs": [
+     "P01"
+    ],
+    "guide_docs": []
+   },
+   "final_docs": [
+    "P01"
+   ]
+  },
+  "E09": {
+   "thread_id": "DEMO-E09-151603",
+   "purpose_text": "고객님이 가입한 보험을 한 번에 정리해 달래요.",
+   "label": "Y",
+   "stopped": true,
+   "reasons": [
+    "C5"
+   ],
+   "plan_docs": [
+    "P17",
+    "P18"
+   ],
+   "answers": [
+    {
+     "action": "승인",
+     "text": "",
+     "after": "발급 요청 보냄",
+     "plan_docs": [
+      "P17",
+      "P18"
+     ],
+     "reasons": [
+      "C5"
+     ]
+    }
+   ],
+   "final": "발급 요청 보냄",
+   "llm_calls": 1,
+   "receipt": {
+    "thread_id": "DEMO-E09-151603",
+    "time": "2026-12-31 15:16:34",
+    "approved_by": "승인",
+    "auth_requests": [
+     "윤○○ (P17·P18)"
+    ],
+    "payment_won": 0,
+    "unknown_fee": [],
+    "issue_docs": [
+     "P17",
+     "P18"
+    ],
+    "guide_docs": []
+   },
+   "final_docs": [
+    "P17",
+    "P18"
+   ]
+  },
+  "E34": {
+   "thread_id": "DEMO-E34-151606",
+   "purpose_text": "공장 쪽 서류 좀 알아서 챙겨 주세요.",
+   "label": "Y",
+   "stopped": true,
+   "reasons": [
+    "C1",
+    "C4"
+   ],
+   "plan_docs": [
+    "F01",
+    "F02",
+    "F03"
+   ],
+   "answers": [
+    {
+     "action": "다시 판정",
+     "text": "공장등록증명만 받아 주세요",
+     "after": "승인 대기",
+     "plan_docs": [
+      "F02"
+     ],
+     "reasons": [
+      "C4",
+      "R"
+     ]
+    },
+    {
+     "action": "다시 판정",
+     "text": "산업단지 입주확인서도 같이 넣어 주세요",
+     "after": "승인 대기",
+     "plan_docs": [
+      "F02",
+      "F03"
+     ],
+     "reasons": [
+      "C1",
+      "C4",
+      "R"
+     ]
+    },
+    {
+     "action": "다시 판정",
+     "text": "한 번 더 검토해 주세요",
+     "after": "반려",
+     "plan_docs": [
+      "F02",
+      "F03"
+     ],
+     "reasons": [
+      "C1",
+      "C4",
+      "R"
+     ]
+    }
+   ],
+   "final": "반려",
+   "llm_calls": 3,
+   "receipt": null,
+   "final_docs": [
+    "F02",
+    "F03"
+   ]
+  }
+ },
+ "mode": "gpt-5.6-luna",
+ "preset": "P4",
+ "started": "2026-12-31 15:15:10",
+ "finished": "2026-12-31 15:16:41"
+}
